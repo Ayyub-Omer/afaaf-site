@@ -19,7 +19,7 @@
     <h1>A phone that helps you guard your gaze, and keeps helping when it is hard.</h1>
     <p>Afaaf already works as an app. We are planning a phone where it is built in and cannot be switched off.</p>
     <p><span class="status">A plan, not a product: we are collecting interest. Nothing is on sale.</span></p>
-    <p><a class="button" href="#waitlist">The waitlist (opening soon)</a></p>
+    <p><a class="button" href="#waitlist">Join the waitlist</a></p>
   </div>
 </header>
 
@@ -71,32 +71,36 @@
 
   <section id="waitlist">
     <h2>The waitlist</h2>
-    <p>We will only build the phone if enough people want it. When the sign-up opens, you can leave your e-mail address
+    <p>We will only build the phone if enough people want it. Leave your e-mail address below
     and we will write to you when there is real news: a design, a price, a date. Nothing else, and you can leave the list
     at any time.</p>
 
     <!-- ===================== MAILING-LIST SLOT START =====================
-         To open the sign-up: replace everything between SLOT START and SLOT END with the mailing-list service's sign-up
-         embed (or a plain link to its hosted sign-up page). This is the ONLY place on the site where outside code may go.
-         The form should ask the planned question shown below (fields optional except e-mail).
-         Then update privacy.html and ar/privacy.html ("Links to this website") with the service's name, and the same
-         slot in ar/index.html. -->
-    <div class="slot">
-      <strong>Sign-up opens soon</strong>
-      <p>The sign-up form is not open yet. Until it is, you can write to us at
-      <a href="mailto:contact@afaaf.app">contact@afaaf.app</a>.</p>
-      <p>When it opens, we will ask one question:</p>
-      <blockquote class="question">
-        <p><strong>A phone with Afaaf built in, which cannot be turned off or removed, would cost about $1,000 (plus local
-        tax and delivery). Would you consider buying one?</strong></p>
-        <ul>
-          <li>Yes, at about $1,000</li>
-          <li>Only if it cost about $700</li>
-          <li>No</li>
-        </ul>
-        <p>(optional) How many would you buy? 1 / 2 or more (for my family)</p>
-      </blockquote>
-    </div>
+         Sign-up form for the Kit (kit.com) form "Afaaf phone waitlist" (form 10252735). Plain HTML, no script: the browser
+         posts straight to Kit, which stores the answers, sends the confirmation e-mail and shows its thank-you page.
+         Field names must match the form's custom fields in Kit (price_answer, how_many, country). Answer values are kept in
+         English on both language pages so the list can be counted in one place. -->
+    <form class="signup" action="https://app.kit.com/forms/10252735/subscriptions" method="post" accept-charset="UTF-8">
+      <p><label for="wl-email"><strong>Your e-mail address</strong> (required)</label>
+      <input id="wl-email" type="email" name="email_address" required autocomplete="email" inputmode="email"></p>
+      <fieldset>
+        <legend><strong>A phone with Afaaf built in, which cannot be turned off or removed, would cost about $1,000 (plus
+        local tax and delivery). Would you consider buying one?</strong> (optional)</legend>
+        <label><input type="radio" name="fields[price_answer]" value="Yes, at about $1,000"> Yes, at about $1,000</label>
+        <label><input type="radio" name="fields[price_answer]" value="Only if it cost about $700"> Only if it cost about $700</label>
+        <label><input type="radio" name="fields[price_answer]" value="No"> No</label>
+      </fieldset>
+      <fieldset>
+        <legend><strong>How many would you buy?</strong> (optional)</legend>
+        <label><input type="radio" name="fields[how_many]" value="1"> 1</label>
+        <label><input type="radio" name="fields[how_many]" value="2 or more"> 2 or more (for my family)</label>
+      </fieldset>
+      <p><label for="wl-country"><strong>Country</strong> (optional)</label>
+      <input id="wl-country" type="text" name="fields[country]" autocomplete="country-name"></p>
+      <p><button type="submit" class="button">Join the waitlist</button></p>
+      <p class="muted">We will send one e-mail to confirm your address; you are on the list only after you confirm. The list
+      is kept by Kit (kit.com). You can also write to <a href="mailto:contact@afaaf.app">contact@afaaf.app</a>.</p>
+    </form>
     <!-- ===================== MAILING-LIST SLOT END ===================== -->
     <p class="muted">The answers tell us whether to go ahead; they are not orders. See the
     <a href="privacy.html">privacy policy</a>.</p>

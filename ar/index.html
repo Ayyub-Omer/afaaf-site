@@ -18,7 +18,7 @@
     <h1>هاتف يعينك على غض البصر، ويبقى معك حين يصعب الأمر.</h1>
     <p>عفاف يعمل اليوم تطبيقًا على الهاتف. ونخطط لهاتف يكون عفاف مدمجًا فيه فلا يمكن إيقافه.</p>
     <p><span class="status">فكرة وليست منتجًا: نجمع الاهتمام الآن، ولا شيء معروض للبيع.</span></p>
-    <p><a class="button" href="#waitlist">قائمة الانتظار (تُفتح قريبًا)</a></p>
+    <p><a class="button" href="#waitlist">انضم إلى قائمة الانتظار</a></p>
   </div>
 </header>
 
@@ -67,29 +67,33 @@
 
   <section id="waitlist">
     <h2>قائمة الانتظار</h2>
-    <p>لن نصنع الهاتف إلا إذا أراده عدد كافٍ من الناس. حين يُفتح الاشتراك يمكنك ترك بريدك الإلكتروني وسنكتب إليك حين تكون
+    <p>لن نصنع الهاتف إلا إذا أراده عدد كافٍ من الناس. اترك بريدك الإلكتروني أدناه وسنكتب إليك حين تكون
     هناك أخبار حقيقية: تصميم، أو سعر، أو موعد. لا شيء غير ذلك، ويمكنك ترك القائمة متى شئت.</p>
 
     <!-- ===================== MAILING-LIST SLOT START =====================
-         لفتح الاشتراك: استبدل كل ما بين SLOT START و SLOT END بشيفرة نموذج الاشتراك من خدمة القائمة البريدية (أو رابط
-         صفحة الاشتراك عندها). هذا هو الموضع الوحيد في الموقع الذي يُسمح فيه بشيفرة خارجية. ينبغي أن يطرح النموذج السؤال
-         المخطط له أدناه. ثم حدّث فقرة «روابط إلى هذا الموقع» في صفحتي الخصوصية باسم الخدمة. -->
-    <div class="slot">
-      <strong>الاشتراك يُفتح قريبًا</strong>
-      <p>نموذج الاشتراك غير متاح بعد. وإلى أن يُفتح يمكنك مراسلتنا على
-      <a href="mailto:contact@afaaf.app" dir="ltr">contact@afaaf.app</a>.</p>
-      <p>وحين يُفتح سنطرح سؤالًا واحدًا:</p>
-      <blockquote class="question">
-        <p><strong>هاتف مدمج فيه عفاف، لا يمكن إيقافه ولا إزالته، سيكلّف نحو 1000 دولار (إضافة إلى الضرائب المحلية والتوصيل).
-        هل تفكر في شرائه؟</strong></p>
-        <ul>
-          <li>نعم، بنحو 1000 دولار</li>
-          <li>فقط إن كان سعره نحو 700 دولار</li>
-          <li>لا</li>
-        </ul>
-        <p>(اختياري) كم هاتفًا ستشتري؟ واحدًا / اثنين أو أكثر (لأسرتي)</p>
-      </blockquote>
-    </div>
+         نموذج الاشتراك في نموذج Kit ‏(kit.com) «Afaaf phone waitlist» (رقم 10252735). HTML عادي بلا سكربت: يرسل المتصفح
+         الإجابات مباشرة إلى Kit. أسماء الحقول تطابق الحقول المخصصة في Kit، وقيم الإجابات بالإنجليزية في الصفحتين ليُعدّ الجميع معًا. -->
+    <form class="signup" action="https://app.kit.com/forms/10252735/subscriptions" method="post" accept-charset="UTF-8">
+      <p><label for="wl-email"><strong>بريدك الإلكتروني</strong> (مطلوب)</label>
+      <input id="wl-email" type="email" name="email_address" required autocomplete="email" inputmode="email" dir="ltr"></p>
+      <fieldset>
+        <legend><strong>هاتف مدمج فيه عفاف، لا يمكن إيقافه ولا إزالته، سيكلّف نحو 1000 دولار (إضافة إلى الضرائب المحلية
+        والتوصيل). هل تفكر في شرائه؟</strong> (اختياري)</legend>
+        <label><input type="radio" name="fields[price_answer]" value="Yes, at about $1,000"> نعم، بنحو 1000 دولار</label>
+        <label><input type="radio" name="fields[price_answer]" value="Only if it cost about $700"> فقط إن كان سعره نحو 700 دولار</label>
+        <label><input type="radio" name="fields[price_answer]" value="No"> لا</label>
+      </fieldset>
+      <fieldset>
+        <legend><strong>كم هاتفًا ستشتري؟</strong> (اختياري)</legend>
+        <label><input type="radio" name="fields[how_many]" value="1"> واحدًا</label>
+        <label><input type="radio" name="fields[how_many]" value="2 or more"> اثنين أو أكثر (لأسرتي)</label>
+      </fieldset>
+      <p><label for="wl-country"><strong>البلد</strong> (اختياري)</label>
+      <input id="wl-country" type="text" name="fields[country]" autocomplete="country-name"></p>
+      <p><button type="submit" class="button">انضم إلى قائمة الانتظار</button></p>
+      <p class="muted">سنرسل رسالة واحدة لتأكيد بريدك، ولا تدخل القائمة إلا بعد التأكيد. تحفظ القائمةَ خدمةُ Kit ‏(kit.com).
+      ويمكنك أيضًا مراسلتنا على <a href="mailto:contact@afaaf.app" dir="ltr">contact@afaaf.app</a>.</p>
+    </form>
     <!-- ===================== MAILING-LIST SLOT END ===================== -->
     <p class="muted">الإجابات تخبرنا هل نمضي في المشروع، وليست طلبات شراء. انظر
     <a href="privacy.html">سياسة الخصوصية</a>.</p>
