@@ -58,3 +58,16 @@ footer { padding: 2rem 0 3rem; font-size: .9rem; color: var(--muted); }
 .signup input[type=radio] { margin-inline-end: .4rem; }
 .signup button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 .signup :focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 2px; }
+/* language switch (rc11, 24 languages): a plain <details> list, no script */
+.langs { text-align: end; font-size: .9rem; margin: .4rem 0; }
+.langs summary { cursor: pointer; display: inline-block; list-style: none; padding: .2rem .7rem; border: 1px solid currentColor;
+  border-radius: 999px; opacity: .9; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary::after { content: " \25BE"; }
+.langs ul { list-style: none; margin: .5rem 0 0; padding: .5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0 .6rem; text-align: start; background: var(--panel); border: 1px solid var(--line); border-radius: .7rem; }
+.langs li { margin: 0; }
+.langs ul a, header.hero .langs ul a { display: block; padding: .35rem .3rem; color: var(--text); text-decoration: none; }
+.langs ul a[aria-current] { font-weight: 700; color: var(--emerald); }
+@media (prefers-color-scheme: dark) { .langs ul a[aria-current] { color: var(--gold-bright); } }
+.page .langs { margin-top: 1rem; }
