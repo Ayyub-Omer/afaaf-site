@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="72" height="72" role="img" aria-label="Afaaf emblem">
+  <defs>
+    <linearGradient id="afaafGold" x1="54" y1="22" x2="54" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0D678"/>
+      <stop offset="100%" stop-color="#C9A436"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#afaafGold)" d="M54.00,22.00 L60.96,28.04 L70.00,26.29 L73.01,34.99 L81.71,38.00 L79.96,47.04 L86.00,54.00 L79.96,60.96 L81.71,70.00 L73.01,73.01 L70.00,81.71 L60.96,79.96 L54.00,86.00 L47.04,79.96 L38.00,81.71 L34.99,73.01 L26.29,70.00 L28.04,60.96 L22.00,54.00 L28.04,47.04 L26.29,38.00 L34.99,34.99 L38.00,26.29 L47.04,28.04 Z"/>
+  <path fill="none" stroke="#062C23" stroke-opacity="0.25" stroke-width="0.6" d="M54.00,28.50 L59.81,32.32 L66.75,31.92 L69.87,38.13 L76.08,41.25 L75.68,48.19 L79.50,54.00 L75.68,59.81 L76.08,66.75 L69.87,69.87 L66.75,76.08 L59.81,75.68 L54.00,79.50 L48.19,75.68 L41.25,76.08 L38.13,69.87 L31.92,66.75 L32.32,59.81 L28.50,54.00 L32.32,48.19 L31.92,41.25 L38.13,38.13 L41.25,31.92 L48.19,32.32 Z"/>
+  <path fill="none" stroke="#062C23" stroke-width="2.72" stroke-linecap="round" d="M36.08,47.60 Q54.00,65.52 71.92,47.60"/>
+  <path fill="none" stroke="#062C23" stroke-width="1.92" stroke-linecap="round" d="M41.10,51.92 L38.56,55.44 M47.55,55.40 L45.86,60.09 M54.00,56.56 L54.00,62.19 M60.45,55.40 L62.14,60.09 M66.90,51.92 L69.44,55.44"/>
+</svg>

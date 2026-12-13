@@ -16,9 +16,9 @@ a { color: var(--emerald); }
 header.hero { background: linear-gradient(180deg, var(--emerald), var(--deep)); color: #f7f1e3; padding: 1rem 0 2.6rem; }
 header.hero a { color: #f7f1e3; }
 .lang { text-align: end; font-size: .9rem; opacity: .85; }
-.name { font-size: 3.2rem; line-height: 1.1; color: var(--gold-bright); margin: 1.2rem 0 0; font-weight: 700; }
-.latin { letter-spacing: .25em; font-size: .9rem; opacity: .8; margin: .2rem 0 1.4rem; }
-.hero h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .8rem; }
+.brand { margin: 1.1rem 0 1.5rem; }
+.brand img { display: block; height: 4.5rem; width: auto; max-width: 100%; }
+.hero h1 { font-size: 1.85rem; line-height: 1.22; font-weight: 600; letter-spacing: -0.02em; color: #fbf8ef; margin: 0 0 .8rem; }
 .hero p { margin: 0 0 1rem; opacity: .92; }
 .status { display: inline-block; border: 1px solid var(--gold-bright); color: var(--gold-bright); border-radius: 999px;
           padding: .2rem .8rem; font-size: .9rem; }
@@ -26,7 +26,7 @@ header.hero a { color: #f7f1e3; }
           border-radius: .7rem; padding: .7rem 1.2rem; margin-top: .6rem; }
 main section { padding: 1.6rem 0 .4rem; border-bottom: 1px solid var(--line); }
 main section:last-child { border-bottom: 0; }
-h2 { font-size: 1.3rem; margin: 0 0 .6rem; color: var(--emerald); }
+h2 { font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 .6rem; color: var(--emerald); }
 @media (prefers-color-scheme: dark) { h2 { color: var(--gold-bright); } }
 .cards { display: grid; grid-template-columns: 1fr; gap: .8rem; margin: .4rem 0 1rem; }
 @media (min-width: 40rem) { .cards { grid-template-columns: 1fr 1fr; } }
