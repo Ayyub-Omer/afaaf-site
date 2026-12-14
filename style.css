@@ -71,3 +71,19 @@ footer { padding: 2rem 0 3rem; font-size: .9rem; color: var(--muted); }
 .langs ul a[aria-current] { font-weight: 700; color: var(--emerald); }
 @media (prefers-color-scheme: dark) { .langs ul a[aria-current] { color: var(--gold-bright); } }
 .page .langs { margin-top: 1rem; }
+/* setup guide & tips page */
+.toc { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0 1.4rem; }
+.toc a { display: inline-block; padding: .3rem .75rem; font-size: .9rem; text-decoration: none; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 999px; color: var(--text); }
+.toc a:hover, .toc a:focus-visible { border-color: var(--gold); color: var(--emerald); }
+@media (prefers-color-scheme: dark) { .toc a:hover, .toc a:focus-visible { color: var(--gold-bright); } }
+.page .tip-section { padding: 1.3rem 0 1.2rem; border-top: 1px solid var(--line); border-bottom: 0; }
+.page .tip-section h2 { margin-top: 0; }
+.page .tip-section h3 { margin: 1.1rem 0 .45rem; font-size: 1rem; font-weight: 600; color: var(--text); }
+.card .oem { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin: 0 0 .45rem; }
+.card .oem h4 { margin: 0; font-size: 1rem; font-weight: 600; color: var(--emerald); }
+@media (prefers-color-scheme: dark) { .card .oem h4 { color: var(--gold-bright); } }
+.card .oem span { font-size: .82rem; color: var(--muted); white-space: nowrap; }
+.tip-note { margin: .9rem 0 .2rem; padding: .7rem .95rem; border-inline-start: 4px solid var(--gold); background: var(--panel);
+  border-radius: .5rem; font-size: .95rem; }
+.tip-note p { margin: 0; }

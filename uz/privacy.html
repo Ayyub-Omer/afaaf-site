@@ -41,11 +41,11 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Afaaf maxfiylik siyosati</h1>
-<p class="date">Oxirgi yangilanish: 2026-yil 28-noyabr</p>
+<p class="date">Oxirgi yangilanish: 2026-yil 14-dekabr</p>
 
 <p>Afaaf — nigohingizni saqlashga yordam berish uchun ekraningizdagi ayollarni (yuz va qo'llardan tashqari) va yalang'ochlikni yopadigan Android ilovasi. Bu siyosat Afaaf ma'lumotlaringiz bilan nima qilishini tushuntiradi. Qisqasi: <strong>Afaaf hech narsa yig'maydi. Siz ko'rgan hech narsa va siz haqingizdagi hech narsa telefoningizdan chiqmaydi.</strong></p>
 
-<h2>Kim uchun</h2>
+<h2>Biz kimmiz</h2>
 <p>Afaaf'ni Afaaf App (Google Play'dagi dasturchi nomi) yaratadi. Maxfiylik bo'yicha savollar: <a href="mailto:contact@afaaf.app">contact@afaaf.app</a>.</p>
 
 <h2>Afaaf nimalarni yig'adi va ulashadi</h2>
@@ -58,6 +58,14 @@
 <li><strong>Telefonda, xotirada qayta ishlanadi va tashlab yuboriladi.</strong> Ekranning har bir tasviri telefoningizning o'z protsessorida ishlaydigan aniqlash modeliga beriladi. Model qaysi qismlarni yopishni hal qiladi, Afaaf ular ustiga qora to'siqlar chizadi va tasvir tashlab yuboriladi. Afaaf ekran tasvirlarini saqlamaydi, video yozmaydi va nimani ko'rganingiz tarixini yuritmaydi.</li>
 <li><strong>Maxsus imkoniyatlar xizmati.</strong> Afaaf Android'ning maxsus imkoniyatlar funksiyasidan to'siqlarini boshqa ilovalar ustiga chizish (bosish va aylantirishlaringiz ular orqali o'tib turadi) hamda ekranda qaysi ilova turganini bilish uchun (masalan, “Bu ilova filtrlansinmi?” deb so'rash uchun) foydalanadi. Shu maqsadda ekrandagi oynalarning tasviri va joylashuvini ko'ra oladi. U ekrandagi matnni o'qimaydi, o'rningizga yozmaydi yoki bosmaydi va sozlamalaringizni o'zgartirmaydi.</li>
 <li><strong>Bildirishnomalar.</strong> Afaaf filtrlayotganda bildirishnoma ko'rsatadi, shunda uning yoqiqligini doim bilasiz va uni to'xtata olasiz.</li>
+</ul>
+
+<h2>Afaaf musiqani qanday filtrlaydi (ixtiyoriy Musiqa filtri)</h2>
+<p>Agar ixtiyoriy Musiqa filtrini yoqsangiz, Afaaf telefoningizda ijro etilayotgan video va audiolardan fon musiqasini olib tashlaydi, ovozlar va tabiiy tovushlarni esa saqlab qoladi:</p>
+<ul>
+<li><strong>Faqat qurilmadagi media ijrosi — hech qachon mikrofoningiz emas.</strong> Musiqa filtri filtrlash paytida boshqa ilovalar ijro etayotgan media tovushini olish uchun Android’ning <code>AudioPlaybackCapture</code> API’sidan foydalanadi. Android ijroni tutish uchun ekranni ulashish (<code>mediaProjection</code>) bilan birga <code>RECORD_AUDIO</code> ruxsatini va <code>FOREGROUND_SERVICE_MICROPHONE</code> oldingi reja xizmati turini talab qiladi. Afaaf telefoningiz mikrofonini hech qachon yoqmaydi va yozmaydi.</li>
+<li><strong>100% mahalliy ravishda xotirada qayta ishlanadi, hech qanday audio saqlanmaydi va uzatilmaydi.</strong> Audio kadrlari telefoningiz protsessoridagi xotirada ishlaydigan qurilma ichidagi modeldan o‘tadi va ijro etilgandan so‘ng darhol o‘chiriladi. Afaaf xotiraga audio yozmaydi, tinglash tarixini saqlamaydi va internet ruxsatiga ega emas — hech qanday audio telefoningizdan tashqariga chiqa olmaydi.</li>
+<li><strong>Faqat siz yoqqaningizda.</strong> Musiqa filtri ixtiyoriy bo‘lib, boshlashdan oldin aniq ruxsatingizni so‘raydi va uni o‘chirganingizda yoki filtrlashni to‘xtatganingizda darhol to‘xtaydi.</li>
 </ul>
 
 <h2>Afaaf telefoningizda nimani saqlaydi</h2>

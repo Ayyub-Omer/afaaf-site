@@ -41,7 +41,7 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Politique de confidentialité d’Afaaf</h1>
-<p class="date">Dernière mise à jour : 28 novembre 2026</p>
+<p class="date">Dernière mise à jour : 14 décembre 2026</p>
 
 <p>Afaaf est une application Android qui masque les femmes (sauf le visage et les mains) et la nudité sur votre écran, pour vous aider à baisser le regard. Cette politique explique ce qu’Afaaf fait de vos informations. En bref : <strong>Afaaf ne collecte rien. Rien de ce que vous voyez, et rien sur vous, ne quitte votre téléphone.</strong></p>
 
@@ -58,6 +58,14 @@
 <li><strong>Traité sur le téléphone, en mémoire, puis jeté.</strong> Chaque image de l’écran est envoyée à un modèle de reconnaissance qui s’exécute sur le processeur de votre téléphone. Le modèle décide quelles zones masquer, Afaaf dessine des caches noirs dessus, et l’image est supprimée. Afaaf n’enregistre pas d’images de l’écran, ne filme pas et ne garde pas d’historique de ce que vous avez regardé.</li>
 <li><strong>Service d’accessibilité.</strong> Afaaf utilise la fonction d’accessibilité d’Android pour dessiner ses caches par-dessus les autres applications tout en laissant passer vos appuis et vos défilements, et pour savoir quelle application est à l’écran (par exemple pour proposer « Filtrer cette application ? »). Dans le même but, il peut voir l’image et la position des fenêtres à l’écran. Il ne lit pas le texte de votre écran, ne tape ni ne touche à votre place, et ne modifie pas vos réglages.</li>
 <li><strong>Notifications.</strong> Afaaf affiche une notification pendant qu’il filtre, pour que vous sachiez toujours qu’il est actif et puissiez l’arrêter.</li>
+</ul>
+
+<h2>Comment Afaaf filtre la musique (Filtre musical facultatif)</h2>
+<p>Si vous activez le Filtre musical facultatif, Afaaf retire la musique de fond tout en conservant les voix et les sons naturels des vidéos et contenus audio lus sur votre téléphone :</p>
+<ul>
+<li><strong>Uniquement la lecture multimédia de l’appareil — jamais votre micro.</strong> Le Filtre musical utilise l’API Android <code>AudioPlaybackCapture</code> pour recevoir le son multimédia lu par d’autres applications pendant le filtrage. Android exige l’autorisation <code>RECORD_AUDIO</code> et le type de service au premier plan <code>FOREGROUND_SERVICE_MICROPHONE</code> aux côtés du partage d’écran (<code>mediaProjection</code>) pour la capture de lecture. Afaaf n’active ni n’enregistre jamais le micro de votre téléphone.</li>
+<li><strong>Traitement 100&nbsp;% local en mémoire, aucun audio stocké ni transmis.</strong> Les trames audio passent par un modèle embarqué en mémoire sur le processeur de votre téléphone et sont immédiatement supprimées après la lecture. Afaaf n’écrit aucun audio sur le stockage, ne conserve aucun historique d’écoute et n’a aucune autorisation Internet — aucun son ne peut jamais quitter votre appareil.</li>
+<li><strong>Uniquement lorsque vous l’activez.</strong> Le Filtre musical est facultatif, demande votre accord explicite avant de démarrer et s’arrête immédiatement lorsque vous le désactivez ou arrêtez le filtrage.</li>
 </ul>
 
 <h2>Ce qu’Afaaf conserve sur votre téléphone</h2>

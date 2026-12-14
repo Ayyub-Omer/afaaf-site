@@ -41,11 +41,11 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Afaaf gizlilik politikası</h1>
-<p class="date">Son güncelleme: 28 Kasım 2026</p>
+<p class="date">Son güncelleme: 14 Aralık 2026</p>
 
 <p>Afaaf, bakışınızı korumanıza yardımcı olmak için ekranınızdaki kadınları (yüz ve eller hariç) ve çıplaklığı kapatan bir Android uygulamasıdır. Bu politika, Afaaf'ın bilgilerinizle ne yaptığını açıklar. Kısacası: <strong>Afaaf hiçbir şey toplamaz. Gördüğünüz hiçbir şey ve sizinle ilgili hiçbir şey telefonunuzdan çıkmaz.</strong></p>
 
-<h2>Kimler için</h2>
+<h2>Biz kimiz</h2>
 <p>Afaaf, Afaaf App (Google Play'deki geliştirici adı) tarafından yapılır. Gizlilikle ilgili sorular: <a href="mailto:contact@afaaf.app">contact@afaaf.app</a>.</p>
 
 <h2>Afaaf neleri toplar ve paylaşır</h2>
@@ -58,6 +58,14 @@
 <li><strong>Telefonda, bellekte işlenir ve atılır.</strong> Ekranın her görüntüsü, telefonunuzun kendi işlemcisinde çalışan bir tanıma modeline gider. Model hangi bölümlerin kapatılacağına karar verir, Afaaf onların üzerine siyah örtüler çizer ve görüntü atılır. Afaaf ekran görüntülerini kaydetmez, video kaydetmez ve ne izlediğinize dair bir geçmiş tutmaz.</li>
 <li><strong>Erişilebilirlik hizmeti.</strong> Afaaf, dokunuşlarınız ve kaydırmalarınız içinden geçerken örtülerini diğer uygulamaların üzerine çizmek ve ekranda hangi uygulamanın olduğunu bilmek için (örneğin “Bu uygulama filtrelensin mi?” diye sormak için) Android'in erişilebilirlik özelliğini kullanır. Aynı amaçla ekrandaki pencerelerin görüntüsünü ve konumunu görebilir. Ekranınızdaki metni okumaz, sizin yerinize yazmaz ya da dokunmaz ve ayarlarınızı değiştirmez.</li>
 <li><strong>Bildirimler.</strong> Afaaf filtre uygularken bir bildirim gösterir; böylece açık olduğunu her zaman bilir ve durdurabilirsiniz.</li>
+</ul>
+
+<h2>Afaaf müziği nasıl filtreler (isteğe bağlı Müzik filtresi)</h2>
+<p>İsteğe bağlı Müzik filtresini açtığınızda Afaaf, telefonunuzda çalan video ve seslerdeki arka plan müziğini kaldırır; insan seslerini ve doğal sesleri korur:</p>
+<ul>
+<li><strong>Yalnızca cihaz medya oynatması — asla mikrofonunuz değil.</strong> Müzik filtresi, filtreleme sırasında diğer uygulamaların çaldığı medya sesini almak için Android’in <code>AudioPlaybackCapture</code> API’sini kullanır. Android, oynatma yakalama için ekran paylaşımının (<code>mediaProjection</code>) yanında <code>RECORD_AUDIO</code> iznini ve <code>FOREGROUND_SERVICE_MICROPHONE</code> ön plan hizmeti türünü zorunlu kılar. Afaaf telefonunuzun mikrofonunu asla etkinleştirmez veya kaydetmez.</li>
+<li><strong>%100 yerel olarak bellekte işlenir, hiçbir ses saklanmaz veya gönderilmez.</strong> Ses kareleri telefonunuzun işlemcisinde yalnızca bellekte çalışan cihaz içi modelden geçer ve oynatmanın hemen ardından atılır. Afaaf depolama alanına hiçbir ses yazmaz, dinleme geçmişi tutmaz ve internet iznine sahip değildir — hiçbir ses telefonunuzdan dışarı çıkamaz.</li>
+<li><strong>Yalnızca siz etkinleştirdiğinizde.</strong> Müzik filtresi isteğe bağlıdır, başlamadan önce açık izninizi ister ve kapattığınızda ya da filtrelemeyi durdurduğunuzda hemen durur.</li>
 </ul>
 
 <h2>Afaaf telefonunuzda neleri saklar</h2>

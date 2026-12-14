@@ -41,11 +41,12 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Afaaf privacy policy</h1>
-<p class="date">Last updated: 28 November 2026</p>
+<p class="date">Last updated: 14 December 2026</p>
 
-<p>Afaaf is an Android app that covers women (except face and hands) and nudity on your screen, to help you guard your
-gaze. This policy explains what Afaaf does with your information. The short version: <strong>Afaaf collects nothing.
-Nothing you see, and nothing about you, leaves your phone.</strong></p>
+<p>Afaaf is an Android app that covers women (except face and hands) and nudity on your screen, and optionally removes
+background music from media playing on your phone, to help you guard your gaze and focus. This policy explains what
+Afaaf does with your information. The short version: <strong>Afaaf collects nothing. Nothing you see, nothing you hear,
+and nothing about you leaves your phone.</strong></p>
 
 <h2>Who we are</h2>
 <p>Afaaf is made by Afaaf App (the developer name on Google Play). Questions about privacy: <a href="mailto:contact@afaaf.app">contact@afaaf.app</a>.</p>
@@ -71,6 +72,22 @@ this app?"). It can see the image and position of the windows on screen for the 
 on your screen, does not type or tap for you, and does not change your settings.</li>
 <li><strong>Notifications.</strong> Afaaf shows a notification while it is filtering, so you always know it is on and
 can stop it.</li>
+</ul>
+
+<h2>How Afaaf filters music (optional Music Filter)</h2>
+<p>If you turn on the optional Music Filter, Afaaf removes background music while keeping voices and natural sound from
+videos and audio playing on your phone:</p>
+<ul>
+<li><strong>Device media playback only — never your microphone.</strong> Music Filter uses Android's
+<code>AudioPlaybackCapture</code> API to receive media audio played by other apps while you are filtering. Android
+requires the <code>RECORD_AUDIO</code> permission and the <code>FOREGROUND_SERVICE_MICROPHONE</code> foreground service
+type alongside screen sharing (<code>mediaProjection</code>) to use playback capture. Afaaf never activates or records
+your phone's microphone.</li>
+<li><strong>Processed 100% locally in memory, zero audio stored or transmitted.</strong> Audio frames pass through an
+on-device model in memory on your phone's processor and are discarded immediately after playback. Afaaf never writes
+audio to storage, keeps no listening history, and has no internet permission — no audio can ever leave your phone.</li>
+<li><strong>Only when you enable it.</strong> Music Filter is optional, asks for your explicit permission before
+starting, and stops immediately when you turn it off or stop filtering.</li>
 </ul>
 
 <h2>What Afaaf stores on your phone</h2>
