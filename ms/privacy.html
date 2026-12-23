@@ -41,7 +41,7 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Dasar privasi Afaaf</h1>
-<p class="date">Kemas kini terakhir: 14 Disember 2026</p>
+<p class="date">Kemas kini terakhir: 24 Disember 2026</p>
 
 <p>Afaaf ialah aplikasi Android yang menutup wanita (kecuali muka dan tangan) dan ketelanjangan pada skrin anda, untuk membantu anda menjaga pandangan. Dasar ini menerangkan apa yang Afaaf lakukan dengan maklumat anda. Ringkasnya: <strong>Afaaf tidak mengumpul apa-apa. Tiada apa yang anda lihat, dan tiada apa tentang anda, meninggalkan telefon anda.</strong></p>
 
@@ -56,7 +56,7 @@
 <ul>
 <li><strong>Rakaman skrin, hanya selepas anda bersetuju.</strong> Apabila anda menekan Mula, Android meminta anda membenarkan perkongsian skrin, sama ada untuk satu aplikasi atau seluruh skrin. Afaaf hanya boleh melihat skrin anda semasa perkongsian itu aktif. Anda boleh menghentikannya pada bila-bila masa dengan Henti, daripada pemberitahuan, atau dengan mengunci telefon anda.</li>
 <li><strong>Diproses dalam telefon, dalam memori, dan dibuang.</strong> Setiap gambar skrin dihantar kepada model pengecaman yang berjalan pada pemproses telefon anda sendiri. Model itu menentukan bahagian yang perlu ditutup, Afaaf melukis penutup hitam padanya, dan gambar itu dibuang. Afaaf tidak menyimpan gambar skrin, tidak merakam video, dan tidak menyimpan sejarah apa yang anda tonton.</li>
-<li><strong>Perkhidmatan kebolehcapaian.</strong> Afaaf menggunakan ciri kebolehcapaian Android untuk melukis penutupnya di atas aplikasi lain sementara ketikan dan leretan anda melaluinya, dan untuk mengetahui aplikasi mana yang berada pada skrin (contohnya, untuk menawarkan “Tapis aplikasi ini?”). Ia boleh melihat imej dan kedudukan tetingkap pada skrin untuk tujuan yang sama. Ia tidak membaca teks pada skrin anda, tidak menaip atau mengetik bagi pihak anda, dan tidak mengubah tetapan anda.</li>
+<li><strong>Perkhidmatan kebolehcapaian.</strong> Afaaf menggunakan ciri kebolehcapaian Android untuk melukis penutupnya di atas aplikasi lain sementara ketikan dan leretan anda melaluinya, dan untuk mengetahui aplikasi mana yang berada pada skrin (contohnya, untuk menawarkan “Tapis aplikasi ini?”). Ia boleh melihat imej dan kedudukan tetingkap pada skrin untuk tujuan yang sama. Ia tidak membaca teks pada skrin anda, tidak menaip atau mengetik bagi pihak anda, dan tidak mengubah tetapan peranti anda.</li>
 <li><strong>Pemberitahuan.</strong> Afaaf menunjukkan pemberitahuan semasa ia menapis, supaya anda sentiasa tahu ia sedang berjalan dan boleh menghentikannya.</li>
 </ul>
 
@@ -66,6 +66,7 @@
 <li><strong>Main balik media peranti sahaja — bukan mikrofon anda.</strong> Penapis muzik menggunakan API <code>AudioPlaybackCapture</code> Android untuk menerima audio media yang dimainkan oleh aplikasi lain semasa anda menapis. Android memerlukan kebenaran <code>RECORD_AUDIO</code> dan jenis perkhidmatan latar depan <code>FOREGROUND_SERVICE_MICROPHONE</code> bersama perkongsian skrin (<code>mediaProjection</code>) untuk tangkapan main balik. Afaaf tidak pernah mengaktifkan atau merakam mikrofon telefon anda.</li>
 <li><strong>Diproses 100% secara setempat dalam memori, tiada audio disimpan atau dihantar.</strong> Bingkai audio melalui model pada peranti di dalam memori pemproses telefon anda dan dibuang serta-merta selepas dimainkan. Afaaf tidak pernah menulis audio ke storan, tidak menyimpan sejarah pendengaran, dan tidak mempunyai kebenaran internet — tiada audio yang boleh meninggalkan telefon anda.</li>
 <li><strong>Hanya apabila anda mengaktifkannya.</strong> Penapis muzik adalah pilihan, meminta kebenaran jelas anda sebelum bermula, dan berhenti serta-merta apabila anda mematikannya atau menghentikan penapisan.</li>
+<li><strong>Penghalaan kelantangan sementara.</strong> Semasa Penapis muzik dihidupkan, Afaaf membisukan kelantangan media buat sementara waktu supaya anda hanya mendengar bunyi yang ditapis, menghalakan butang kelantangan ke audio yang ditapis, dan memulihkan kelantangan media anda apabila anda berhenti.</li>
 </ul>
 
 <h2>Apa yang Afaaf simpan dalam telefon anda</h2>

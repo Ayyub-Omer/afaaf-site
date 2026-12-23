@@ -41,7 +41,7 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Kebijakan privasi Afaaf</h1>
-<p class="date">Terakhir diperbarui: 14 Desember 2026</p>
+<p class="date">Terakhir diperbarui: 24 Desember 2026</p>
 
 <p>Afaaf adalah aplikasi Android yang menutupi perempuan (kecuali wajah dan tangan) serta ketelanjangan di layar Anda, untuk membantu Anda menjaga pandangan. Kebijakan ini menjelaskan apa yang dilakukan Afaaf dengan informasi Anda. Singkatnya: <strong>Afaaf tidak mengumpulkan apa pun. Tidak ada yang Anda lihat, dan tidak ada tentang Anda, yang keluar dari ponsel Anda.</strong></p>
 
@@ -56,7 +56,7 @@
 <ul>
 <li><strong>Perekaman layar, hanya setelah Anda setuju.</strong> Saat Anda menekan Mulai, Android meminta Anda mengizinkan berbagi layar, untuk satu aplikasi atau seluruh layar. Afaaf hanya bisa melihat layar Anda selama berbagi itu aktif. Anda bisa menghentikannya kapan saja dengan Berhenti, dari notifikasi, atau dengan mengunci ponsel.</li>
 <li><strong>Diproses di ponsel, di memori, lalu dibuang.</strong> Setiap gambar layar dikirim ke model pengenalan yang berjalan di prosesor ponsel Anda sendiri. Model menentukan bagian mana yang ditutup, Afaaf menggambar penutup hitam di atasnya, dan gambar itu dibuang. Afaaf tidak menyimpan gambar layar, tidak merekam video, dan tidak menyimpan riwayat apa yang Anda tonton.</li>
-<li><strong>Layanan aksesibilitas.</strong> Afaaf memakai fitur aksesibilitas Android untuk menggambar penutupnya di atas aplikasi lain sementara ketukan dan gulir Anda tetap tembus, dan untuk mengetahui aplikasi mana yang ada di layar (misalnya untuk menawarkan “Filter aplikasi ini?”). Untuk tujuan yang sama, Afaaf dapat melihat gambar dan posisi jendela di layar. Afaaf tidak membaca teks di layar Anda, tidak mengetik atau mengetuk untuk Anda, dan tidak mengubah pengaturan Anda.</li>
+<li><strong>Layanan aksesibilitas.</strong> Afaaf memakai fitur aksesibilitas Android untuk menggambar penutupnya di atas aplikasi lain sementara ketukan dan gulir Anda tetap tembus, dan untuk mengetahui aplikasi mana yang ada di layar (misalnya untuk menawarkan “Filter aplikasi ini?”). Untuk tujuan yang sama, Afaaf dapat melihat gambar dan posisi jendela di layar. Afaaf tidak membaca teks di layar Anda, tidak mengetik atau mengetuk untuk Anda, dan tidak mengubah pengaturan perangkat Anda.</li>
 <li><strong>Notifikasi.</strong> Afaaf menampilkan notifikasi selama menyaring, sehingga Anda selalu tahu ia aktif dan bisa menghentikannya.</li>
 </ul>
 
@@ -66,6 +66,7 @@
 <li><strong>Hanya pemutaran media perangkat — tidak pernah mikrofon Anda.</strong> Filter musik menggunakan API <code>AudioPlaybackCapture</code> Android untuk menerima audio media yang diputar aplikasi lain saat Anda memfilter. Android mewajibkan izin <code>RECORD_AUDIO</code> dan jenis layanan latar depan <code>FOREGROUND_SERVICE_MICROPHONE</code> bersama berbagi layar (<code>mediaProjection</code>) untuk menggunakan tangkapan pemutaran. Afaaf tidak pernah mengaktifkan atau merekam mikrofon ponsel Anda.</li>
 <li><strong>Diproses 100% secara lokal di memori, tidak ada audio yang disimpan atau dikirim.</strong> Bingkai audio melewati model pada perangkat di dalam memori prosesor ponsel Anda dan langsung dibuang setelah diputar. Afaaf tidak pernah menulis audio ke penyimpanan, tidak menyimpan riwayat dengar, dan tidak memiliki izin internet — tidak ada audio yang pernah dapat meninggalkan ponsel Anda.</li>
 <li><strong>Hanya saat Anda mengaktifkannya.</strong> Filter musik bersifat opsional, meminta izin eksplisit Anda sebelum mulai, dan langsung berhenti saat Anda mematikannya atau menghentikan pemfilteran.</li>
+<li><strong>Pengalihan volume sementara.</strong> Saat Filter musik aktif, Afaaf membisukan volume media untuk sementara agar Anda hanya mendengar suara yang sudah difilter, mengarahkan tombol volume ke audio yang difilter, dan memulihkan volume media Anda saat Anda berhenti.</li>
 </ul>
 
 <h2>Apa yang disimpan Afaaf di ponsel Anda</h2>

@@ -41,7 +41,7 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Política de privacidade do Afaaf</h1>
-<p class="date">Última atualização: 14 de dezembro de 2026</p>
+<p class="date">Última atualização: 24 de dezembro de 2026</p>
 
 <p>O Afaaf é um app para Android que cobre mulheres (exceto rosto e mãos) e nudez na sua tela, para ajudar você a proteger o olhar. Esta política explica o que o Afaaf faz com as suas informações. Em resumo: <strong>o Afaaf não coleta nada. Nada do que você vê, e nada sobre você, sai do seu celular.</strong></p>
 
@@ -56,7 +56,7 @@
 <ul>
 <li><strong>Captura de tela, só depois de você concordar.</strong> Quando você toca em Iniciar, o Android pede que você permita o compartilhamento de tela, de um app ou da tela inteira. O Afaaf só enxerga a sua tela enquanto esse compartilhamento estiver ligado. Você pode interrompê-lo a qualquer momento com Parar, pela notificação ou bloqueando o celular.</li>
 <li><strong>Processado no celular, na memória, e descartado.</strong> Cada imagem da tela vai para um modelo de reconhecimento que roda no próprio processador do seu celular. O modelo decide quais partes cobrir, o Afaaf desenha tarjas pretas sobre elas e a imagem é descartada. O Afaaf não salva imagens da tela, não grava vídeo e não guarda histórico do que você assistiu.</li>
-<li><strong>Serviço de acessibilidade.</strong> O Afaaf usa o recurso de acessibilidade do Android para desenhar suas tarjas sobre outros apps enquanto seus toques e rolagens passam por elas, e para saber qual app está na tela (por exemplo, para oferecer “Filtrar este app?”). Ele pode ver a imagem e a posição das janelas na tela com a mesma finalidade. Não lê o texto da sua tela, não digita nem toca por você e não altera suas configurações.</li>
+<li><strong>Serviço de acessibilidade.</strong> O Afaaf usa o recurso de acessibilidade do Android para desenhar suas tarjas sobre outros apps enquanto seus toques e rolagens passam por elas, e para saber qual app está na tela (por exemplo, para oferecer “Filtrar este app?”). Ele pode ver a imagem e a posição das janelas na tela com a mesma finalidade. Não lê o texto da sua tela, não digita nem toca por você e não altera as configurações do seu dispositivo.</li>
 <li><strong>Notificações.</strong> O Afaaf mostra uma notificação enquanto filtra, para que você sempre saiba que ele está ligado e possa pará-lo.</li>
 </ul>
 
@@ -66,6 +66,7 @@
 <li><strong>Somente reprodução de mídia do dispositivo — nunca o seu microfone.</strong> O Filtro de música usa a API <code>AudioPlaybackCapture</code> do Android para receber o áudio de mídia reproduzido por outros aplicativos enquanto você filtra. O Android exige a permissão <code>RECORD_AUDIO</code> e o tipo de serviço em primeiro plano <code>FOREGROUND_SERVICE_MICROPHONE</code> junto ao compartilhamento de tela (<code>mediaProjection</code>) para a captura de reprodução. O Afaaf nunca ativa nem grava o microfone do seu celular.</li>
 <li><strong>Processado 100% localmente na memória, sem armazenar nem transmitir áudio.</strong> Os quadros de áudio passam por um modelo local na memória do processador do seu celular e são descartados imediatamente após a reprodução. O Afaaf nunca grava áudio no armazenamento, não mantém histórico de reprodução e não tem permissão de internet — nenhum áudio pode jamais sair do seu celular.</li>
 <li><strong>Somente quando você ativa.</strong> O Filtro de música é opcional, solicita sua permissão explícita antes de iniciar e para imediatamente quando você o desativa ou encerra a filtragem.</li>
+<li><strong>Roteamento temporário de volume.</strong> Enquanto o Filtro de música está ativado, o Afaaf silencia temporariamente o volume de mídia para que você ouça apenas o som filtrado, direciona os botões de volume para o áudio filtrado e restaura o volume de mídia quando você para.</li>
 </ul>
 
 <h2>O que o Afaaf guarda no seu celular</h2>

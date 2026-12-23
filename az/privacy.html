@@ -41,7 +41,7 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Afaaf məxfilik siyasəti</h1>
-<p class="date">Son yenilənmə: 14 dekabr 2026</p>
+<p class="date">Son yenilənmə: 24 dekabr 2026</p>
 
 <p>Afaaf ekranınızdakı qadınları (üz və əllər istisna) və çılpaqlığı örtən, baxışınızı qorumağa kömək edən Android tətbiqidir. Bu siyasət Afaaf-ın məlumatlarınızla nə etdiyini izah edir. Qısası: <strong>Afaaf heç nə toplamır. Gördüyünüz heç nə və özünüz haqqında heç nə telefonunuzdan çıxmır.</strong></p>
 
@@ -56,7 +56,7 @@
 <ul>
 <li><strong>Ekran çəkilişi, yalnız razılığınızdan sonra.</strong> Başla düyməsinə basanda Android ekran paylaşımına icazə verməyi, bir tətbiq və ya bütün ekran üçün, xahiş edir. Afaaf ekranınızı yalnız bu paylaşım açıq olduğu müddətdə görür. Onu istənilən vaxt Dayandır ilə, bildirişdən və ya telefonu kilidləməklə dayandıra bilərsiniz.</li>
 <li><strong>Telefonda, yaddaşda emal olunur və atılır.</strong> Ekranın hər görüntüsü telefonunuzun öz prosessorunda işləyən tanıma modelinə gedir. Model hansı hissələrin örtüləcəyini müəyyən edir, Afaaf onların üzərinə qara örtüklər çəkir və görüntü atılır. Afaaf ekran görüntülərini saxlamır, video yazmır və nə izlədiyinizin tarixçəsini tutmur.</li>
-<li><strong>Əlçatanlıq xidməti.</strong> Afaaf Android-in əlçatanlıq funksiyasından örtüklərini digər tətbiqlərin üzərinə çəkmək (toxunuş və sürüşdürmələriniz keçsin deyə) və ekranda hansı tətbiqin olduğunu bilmək üçün (məsələn, “Bu tətbiq filtr olunsun?” təklif etmək üçün) istifadə edir. Eyni məqsədlə ekrandakı pəncərələrin görüntüsünü və mövqeyini görə bilər. Ekrandakı mətni oxumur, sizin əvəzinizə yazmır və ya toxunmur, ayarlarınızı dəyişmir.</li>
+<li><strong>Əlçatanlıq xidməti.</strong> Afaaf Android-in əlçatanlıq funksiyasından örtüklərini digər tətbiqlərin üzərinə çəkmək (toxunuş və sürüşdürmələriniz keçsin deyə) və ekranda hansı tətbiqin olduğunu bilmək üçün (məsələn, “Bu tətbiq filtr olunsun?” təklif etmək üçün) istifadə edir. Eyni məqsədlə ekrandakı pəncərələrin görüntüsünü və mövqeyini görə bilər. Ekrandakı mətni oxumur, sizin əvəzinizə yazmır və ya toxunmur, cihazınızın ayarlarını dəyişmir.</li>
 <li><strong>Bildirişlər.</strong> Afaaf filtr edərkən bildiriş göstərir ki, onun işlədiyini həmişə biləsiniz və dayandıra biləsiniz.</li>
 </ul>
 
@@ -66,6 +66,7 @@
 <li><strong>Yalnız cihazın media səsi — heç vaxt mikrofonunuz deyil.</strong> Musiqi filtri filtrləmə zamanı digər tətbiqlərin səsləndirdiyi media səsini almaq üçün Android-in <code>AudioPlaybackCapture</code> API-sindən istifadə edir. Android oxutma tutma üçün ekran paylaşımı (<code>mediaProjection</code>) ilə yanaşı <code>RECORD_AUDIO</code> icazəsini və <code>FOREGROUND_SERVICE_MICROPHONE</code> ön plan xidməti növünü tələb edir. Afaaf telefonunuzun mikrofonunu heç vaxt aktivləşdirmir və yazmır.</li>
 <li><strong>100% yerli olaraq yaddaşda emal edilir, heç bir səs saxlanmır və göndərilmir.</strong> Səs kadrları telefonunuzun prosessorunda yalnız yaddaşda işləyən modeldən keçir və səsləndirmədən dərhal sonra silinir. Afaaf yaddaşa heç bir səs yazmır, dinləmə tarixçəsi saxlamır və internet icazəsinə malik deyil — heç bir səs telefonunuzu tərk edə bilməz.</li>
 <li><strong>Yalnız siz aktiv etdikdə.</strong> Musiqi filtri istəyə bağlıdır, başlamazdan əvvəl açıq icazənizi istəyir və onu söndürdüyünüz və ya filtrləməni dayandırdığınız anda dərhal dayanır.</li>
+<li><strong>Müvəqqəti səs yönləndirilməsi.</strong> Musiqi filtri aktiv olduqda Afaaf yalnız filtrlənmiş səsi eşitməyiniz üçün media səsini müvəqqəti səssizləşdirir, səs düymələrini filtrlənmiş səsə yönləndirir və dayandırdığınız zaman media səsinizi bərpa edir.</li>
 </ul>
 
 <h2>Afaaf telefonunuzda nə saxlayır</h2>
