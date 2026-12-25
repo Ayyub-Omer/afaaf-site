@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afaaf 설정 가이드 및 팁</title>
-<meta name="description" content="스크린샷이 포함된 Samsung Galaxy(One UI / Android 16)용 Afaaf 설정 가이드: 화면 잠금 후 실행 유지, 음악 필터를 위한 필수 Bluetooth 절대 볼륨 설정, 백그라운드 배터리 제한 없음, 전체 화면 공유.">
+<meta name="description" content="스크린샷이 포함된 Samsung Galaxy(One UI 9 / Android 17)용 Afaaf 설정 가이드: 전체 화면 공유, 백그라운드 배터리 제한 없음, 화면 잠금 후 실행 유지, 음악 필터를 위한 필수 Bluetooth 절대 볼륨 설정.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>설정 가이드 및 팁</h1>
 <p class="date">최종 업데이트: 2026년 12월 25일</p>
 
-<p>Afaaf를 최대한 잘 활용하기 위한 단계별 휴대전화 설정입니다. 필요한 항목을 선택하세요.</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> 아래의 모든 단계와 스크린샷은 Android 16(One UI 8.0)이 설치된 Samsung Galaxy S22에서 직접 촬영한 것입니다. OnePlus, Huawei, Xiaomi, Google Pixel 등 삼성 이외의 휴대전화를 사용하는 경우, 설정 앱에서 유사한 이름의 항목을 찾아 주세요. 정확한 메뉴 이름은 제조사마다 다릅니다.</p>
-</div>
+<p>Afaaf를 최대한 잘 활용하기 위한 4가지 빠른 Android 설정입니다. 가장 간단한 항목부터 시작합니다.</p>
 
 <nav class="toc" aria-label="이 페이지의 내용">
-  <a href="#lock">잠금 후 유지</a>
-  <a href="#bluetooth">Bluetooth 헤드셋</a>
-  <a href="#battery">백그라운드 배터리</a>
-  <a href="#entire-screen">전체 화면</a>
+  <a href="#entire-screen">1. 전체 화면 공유</a>
+  <a href="#battery">2. 백그라운드 배터리</a>
+  <a href="#lock">3. 잠금 후 유지</a>
+  <a href="#bluetooth">4. Bluetooth 헤드셋</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 9 / Android 17):</strong> 아래의 단계와 스크린샷은 Android 17(One UI 9.0)이 설치된 Samsung Galaxy 휴대전화에서 촬영한 것입니다. OnePlus, Huawei, Xiaomi, Google Pixel 등 삼성 이외의 휴대전화를 사용하는 경우, 설정 앱에서 유사한 이름의 항목을 찾아 주세요. 정확한 메뉴 이름은 제조사마다 다릅니다.</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. 시작할 때 “Share entire screen” 선택하기</h2>
+  <p>시작을 눌러 Android가 무엇을 공유할지 물으면 드롭다운 메뉴(기본값은 <strong>Share one app</strong>)를 탭하고 <strong>Share entire screen</strong>(전체 화면 공유)을 선택하세요. 그러면 앱을 전환해도 Afaaf가 계속 활성화됩니다.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 화면 공유 대화상자에서 Share entire screen이 강조 표시된 스크린샷" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. 백그라운드에서 Afaaf 실행 유지하기</h2>
+  <p>Samsung의 배터리 절전 기능은 앱을 전환하는 동안 Afaaf를 일시중지하거나 종료할 수 있습니다. Afaaf 아이콘을 길게 누르고 <strong>ⓘ</strong>를 탭한 다음(또는 <strong>Settings → Apps → Afaaf</strong>로 이동), 제한 없는 배터리 사용을 허용하세요.</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Afaaf의 <strong>앱 정보</strong>(<strong>App info</strong>) 화면에서 <strong>사용량</strong>(<strong>Usage</strong>)으로 스크롤하고 <strong>배터리</strong>(<strong>Battery</strong>)를 탭합니다.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung Afaaf App info 화면에서 Battery 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p><strong>제한 없음</strong>(<strong>Unrestricted</strong>)을 선택합니다.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung Afaaf Battery 화면에서 Unrestricted 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. 화면을 잠근 후에도 Afaaf 실행 유지하기</h2>
+  <h2>3. 화면을 잠근 후에도 Afaaf 실행 유지하기</h2>
   <p>기본적으로 Android는 휴대전화를 잠그거나 보호된 화면을 열면 화면 공유를 종료합니다. 내장된 개발자 옵션을 켜면 화면을 잠그고 잠금 해제해도 화면 공유가 계속 유지됩니다.</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>설정</strong>(<strong>Settings</strong>)을 열고 맨 아래로 스크롤한 다음 <strong>휴대전화 정보</strong>(<strong>About phone</strong>)를 탭합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung 설정 화면 맨 아래에서 About phone 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung 설정 화면 맨 아래에서 About phone 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>소프트웨어 정보</strong>(<strong>Software information</strong>)를 탭합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 화면에서 Software information 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 화면에서 Software information 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p><strong>빌드 번호</strong>(<strong>Build number</strong>)를 <strong>7번</strong> 탭하고(요청 시 PIN 입력) “Developer mode has been turned on” 메시지가 나타날 때까지 진행합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 화면에서 Build number 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 화면에서 Build number 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p><strong>설정</strong>(<strong>Settings</strong>) 맨 아래로 돌아가 <strong>개발자 옵션</strong>(<strong>Developer options</strong>)을 탭합니다.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung 설정 화면 맨 아래에서 Developer options 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung 설정 화면 맨 아래에서 Developer options 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p><strong>개발자 옵션</strong>(<strong>Developer options</strong>)에서 아래로 스크롤하여 <strong>Turn off screen share protections</strong>(화면 공유 보호 사용 중지)를 켭니다.</p>
-      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options 화면에서 Turn off screen share protections 옵션이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options 화면에서 Turn off screen share protections 옵션이 강조 표시된 스크린샷" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. 음악 필터와 함께 Bluetooth 헤드셋 사용하기</h2>
+  <h2>4. 음악 필터와 함께 Bluetooth 헤드셋 사용하기</h2>
 
   <div class="req-note">
     <p><strong>Bluetooth 헤드셋 및 이어폰 필수 설정:</strong> Afaaf의 음악 필터에서 Bluetooth 헤드폰이 정상적으로 작동하려면 Bluetooth 절대 볼륨을 <strong>반드시</strong> 꺼야 합니다. 끄지 않으면 원본 앱의 미디어 음량을 줄일 때 Bluetooth 헤드셋도 함께 음소거되어 Afaaf가 필터링한 오디오가 들리지 않습니다.</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>먼저: 개발자 옵션(Developer options) 켜기</h3>
-    <p>1번 항목에서 이미 개발자 옵션을 켰다면 이 상자는 건너뛰세요.</p>
+    <p>3번 항목에서 이미 개발자 옵션을 켰다면 이 상자는 건너뛰세요.</p>
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>설정</strong>(<strong>Settings</strong>)을 열고 맨 아래로 스크롤한 다음 <strong>휴대전화 정보</strong>(<strong>About phone</strong>)를 탭합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung 설정 화면 맨 아래에서 About phone 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung 설정 화면 맨 아래에서 About phone 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>소프트웨어 정보</strong>(<strong>Software information</strong>)를 탭합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 화면에서 Software information 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 화면에서 Software information 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p><strong>빌드 번호</strong>(<strong>Build number</strong>)를 <strong>7번</strong> 탭하고(요청 시 PIN 입력) “Developer mode has been turned on” 메시지가 나타날 때까지 진행합니다.</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 화면에서 Build number 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 화면에서 Build number 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>다음: “Disable absolute volume” 켜기</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p><strong>설정</strong>(<strong>Settings</strong>) 맨 아래로 돌아가 <strong>개발자 옵션</strong>(<strong>Developer options</strong>)을 탭합니다.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung 설정 화면 맨 아래에서 Developer options 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung 설정 화면 맨 아래에서 Developer options 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p><strong>개발자 옵션</strong>(<strong>Developer options</strong>)에서 아래로 스크롤하여 <strong>Disable absolute volume</strong>(절대 볼륨 사용 안 함)을 켠 다음, 변경 사항이 적용되도록 Bluetooth 헤드셋의 연결을 해제했다가 다시 연결합니다.</p>
-      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options 화면에서 Disable absolute volume 옵션이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
+      <p><strong>네트워킹</strong>(<strong>Networking</strong>)으로 스크롤하고 <strong>Bluetooth</strong>를 탭합니다 <em>(이전 One UI 버전에서는 이 단계를 건너뛰세요 — Disable absolute volume이 개발자 옵션에 바로 표시됩니다)</em>.</p>
+      <img class="step-shot" src="../img/tips/bt-1-dev-bluetooth.webp" alt="Developer options의 Networking 섹션에서 Bluetooth가 강조 표시된 스크린샷" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p><strong>Disable absolute volume</strong>(절대 볼륨 사용 안 함)을 켠 다음, 변경 사항이 적용되도록 Bluetooth 헤드셋의 연결을 해제했다가 다시 연결합니다.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Bluetooth 개발자 옵션에서 Disable absolute volume이 강조 표시된 스크린샷" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. 백그라운드에서 Afaaf 실행 유지하기</h2>
-  <p>Samsung의 배터리 절전 기능은 앱을 전환하는 동안 Afaaf를 일시중지하거나 종료할 수 있습니다. Afaaf 아이콘을 길게 누르고 <strong>ⓘ</strong>를 탭한 다음(또는 <strong>Settings → Apps → Afaaf</strong>로 이동), 제한 없는 배터리 사용을 허용하세요.</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>Afaaf의 <strong>앱 정보</strong>(<strong>App info</strong>) 화면에서 <strong>배터리</strong>(<strong>Battery</strong>)를 탭합니다.</p>
-      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung Afaaf App info 화면에서 Battery 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p><strong>제한 없음</strong>(<strong>Unrestricted</strong>)을 선택합니다.</p>
-      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung Afaaf Battery 화면에서 Unrestricted 항목이 강조 표시된 스크린샷" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. 시작할 때 “Share entire screen” 선택하기</h2>
-  <p>시작을 눌러 Android가 무엇을 공유할지 물으면 드롭다운 메뉴(기본값은 <strong>Share one app</strong>)를 탭하고 <strong>Share entire screen</strong>(전체 화면 공유)을 선택하세요. 그러면 앱을 전환해도 Afaaf가 계속 활성화됩니다.</p>
-  <div class="step-single">
-    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 16 화면 공유 대화상자에서 Share entire screen이 강조 표시된 스크린샷" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 

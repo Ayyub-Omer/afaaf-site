@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guide de configuration et conseils Afaaf</title>
-<meta name="description" content="Guide de configuration avec captures d’écran pour Samsung Galaxy (One UI / Android 16) : rester actif après le verrouillage, réglage obligatoire du volume absolu Bluetooth pour le filtre musical, batterie sans restriction en arrière-plan et partage de l’écran entier.">
+<meta name="description" content="Guide de configuration avec captures d’écran pour Samsung Galaxy (One UI 9 / Android 17) : partage de l’écran entier, batterie sans restriction en arrière-plan, rester actif après le verrouillage et réglage obligatoire du volume absolu Bluetooth pour le filtre musical.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>Guide de configuration et conseils</h1>
 <p class="date">Dernière mise à jour : 25 décembre 2026</p>
 
-<p>Réglages étape par étape pour tirer le meilleur parti d’Afaaf. Choisissez les sections dont vous avez besoin.</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy (One UI 8 / Android 16) :</strong> Toutes les étapes et captures ci-dessous proviennent directement d’un Samsung Galaxy S22 sous Android 16 (One UI 8.0). Si vous utilisez un téléphone autre que Samsung — comme OnePlus, Huawei, Xiaomi ou Google Pixel — recherchez des paramètres portant un nom similaire dans l’application Paramètres de votre appareil ; les intitulés exacts des menus varient selon la marque.</p>
-</div>
+<p>Quatre réglages Android rapides pour tirer le meilleur parti d’Afaaf — en commençant par les plus rapides.</p>
 
 <nav class="toc" aria-label="Sur cette page">
-  <a href="#lock">Actif après verrouillage</a>
-  <a href="#bluetooth">Casques Bluetooth</a>
-  <a href="#battery">Batterie en arrière-plan</a>
-  <a href="#entire-screen">Écran entier</a>
+  <a href="#entire-screen">1. Partager l’écran entier</a>
+  <a href="#battery">2. Batterie en arrière-plan</a>
+  <a href="#lock">3. Actif après verrouillage</a>
+  <a href="#bluetooth">4. Casques Bluetooth</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 9 / Android 17) :</strong> Les étapes et captures ci-dessous proviennent d’un téléphone Samsung Galaxy sous Android 17 (One UI 9.0). Si vous utilisez un téléphone autre que Samsung — comme OnePlus, Huawei, Xiaomi ou Google Pixel — recherchez des paramètres portant un nom similaire dans l’application Paramètres de votre appareil ; les intitulés exacts des menus varient selon la marque.</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. Choisir « Share entire screen » au démarrage</h2>
+  <p>Lorsque vous appuyez sur Démarrer (Start) et qu’Android demande quoi partager, ouvrez le menu déroulant (réglé par défaut sur <strong>Share one app</strong>) et choisissez <strong>Share entire screen</strong> (partager l’écran entier) afin qu’Afaaf reste actif lorsque vous changez d’application.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Boîte de dialogue de partage d’écran Android avec Share entire screen mis en évidence" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. Garder Afaaf actif en arrière-plan</h2>
+  <p>L’économiseur de batterie de Samsung peut mettre en pause ou fermer Afaaf lorsque vous changez d’application. Maintenez l’icône Afaaf enfoncée et appuyez sur <strong>ⓘ</strong> (ou ouvrez <strong>Settings → Apps → Afaaf</strong>), puis autorisez l’utilisation sans restriction de la batterie :</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Sur l’écran <strong>Informations sur l’application (App info)</strong> d’Afaaf, faites défiler jusqu’à <strong>Utilisation (Usage)</strong> et appuyez sur <strong>Batterie (Battery)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Écran App info d’Afaaf sur Samsung avec Battery mis en évidence" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p>Sélectionnez <strong>Non restreint (Unrestricted)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Écran Battery d’Afaaf sur Samsung avec Unrestricted mis en évidence" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. Garder Afaaf actif après le verrouillage du téléphone</h2>
+  <h2>3. Garder Afaaf actif après le verrouillage du téléphone</h2>
   <p>Android arrête normalement le partage d’écran lorsque vous verrouillez votre téléphone ou ouvrez un écran protégé. Activer une option intégrée pour les développeurs permet de maintenir le partage d’écran actif entre le verrouillage et le déverrouillage.</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p>Ouvrez <strong>Paramètres (Settings)</strong>, faites défiler tout en bas et appuyez sur <strong>À propos du téléphone (About phone)</strong>.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Paramètres Samsung tout en bas avec About phone mis en évidence" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Paramètres Samsung tout en bas avec About phone mis en évidence" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Appuyez sur <strong>Informations sur le logiciel (Software information)</strong>.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Écran About phone avec Software information mis en évidence" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Écran About phone avec Software information mis en évidence" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Appuyez <strong>7 fois</strong> sur <strong>Numéro de version (Build number)</strong> (saisissez votre code PIN si demandé) jusqu’à voir « Developer mode has been turned on » (Le mode développeur a été activé).</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Écran Software information avec Build number mis en évidence" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Écran Software information avec Build number mis en évidence" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p>Revenez tout en bas des <strong>Paramètres (Settings)</strong> et appuyez sur <strong>Options de développement (Developer options)</strong>.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Paramètres Samsung tout en bas avec Developer options mis en évidence" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Paramètres Samsung tout en bas avec Developer options mis en évidence" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p>Faites défiler vers le bas dans <strong>Developer options</strong> et activez <strong>Turn off screen share protections</strong> (désactiver les protections de partage d’écran).</p>
-      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options avec Turn off screen share protections mis en évidence" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options avec Turn off screen share protections mis en évidence" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Utiliser des casques Bluetooth avec le filtre musical (Music Filter)</h2>
+  <h2>4. Utiliser des casques Bluetooth avec le filtre musical (Music Filter)</h2>
 
   <div class="req-note">
     <p><strong>Obligatoire pour les casques et écouteurs Bluetooth :</strong> Le volume absolu Bluetooth <strong>doit</strong> être désactivé pour que les casques Bluetooth fonctionnent avec le filtre musical d’Afaaf. Sans cela, couper le volume multimédia de l’application source coupe aussi votre casque Bluetooth, empêchant d’entendre l’audio filtré d’Afaaf.</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>D’abord : activez les options pour les développeurs (Developer options)</h3>
-    <p>Ignorez cet encadré si vous avez déjà activé Developer options à la section 1.</p>
+    <p>Ignorez cet encadré si vous avez déjà activé Developer options à la section 3.</p>
     <ol class="steps cols-3">
       <li class="step">
         <p>Ouvrez <strong>Paramètres (Settings)</strong>, faites défiler tout en bas et appuyez sur <strong>À propos du téléphone (About phone)</strong>.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Paramètres Samsung tout en bas avec About phone mis en évidence" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Paramètres Samsung tout en bas avec About phone mis en évidence" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Appuyez sur <strong>Informations sur le logiciel (Software information)</strong>.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Écran About phone avec Software information mis en évidence" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Écran About phone avec Software information mis en évidence" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Appuyez <strong>7 fois</strong> sur <strong>Numéro de version (Build number)</strong> (saisissez votre code PIN si demandé) jusqu’à voir « Developer mode has been turned on » (Le mode développeur a été activé).</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Écran Software information avec Build number mis en évidence" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Écran Software information avec Build number mis en évidence" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>Ensuite : activez « Disable absolute volume »</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p>Revenez tout en bas des <strong>Paramètres (Settings)</strong> et appuyez sur <strong>Options de développement (Developer options)</strong>.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Paramètres Samsung tout en bas avec Developer options mis en évidence" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Paramètres Samsung tout en bas avec Developer options mis en évidence" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p>Faites défiler vers le bas dans <strong>Developer options</strong> et activez <strong>Disable absolute volume</strong> (désactiver le volume absolu), puis déconnectez et reconnectez votre casque Bluetooth pour que le changement prenne effet.</p>
-      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options avec Disable absolute volume mis en évidence" loading="lazy" width="540" height="1044">
+      <p>Faites défiler jusqu’à <strong>Réseaux (Networking)</strong> et appuyez sur <strong>Bluetooth</strong> <em>(sur les versions plus anciennes de One UI, ignorez cette étape — Disable absolute volume apparaît directement dans Developer options)</em>.</p>
+      <img class="step-shot" src="../img/tips/bt-1-dev-bluetooth.webp" alt="Section Networking dans Developer options avec Bluetooth mis en évidence" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p>Activez <strong>Disable absolute volume</strong> (désactiver le volume absolu), puis déconnectez et reconnectez votre casque Bluetooth pour que le changement prenne effet.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Options de développement Bluetooth avec Disable absolute volume mis en évidence" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. Garder Afaaf actif en arrière-plan</h2>
-  <p>L’économiseur de batterie de Samsung peut mettre en pause ou fermer Afaaf lorsque vous changez d’application. Maintenez l’icône Afaaf enfoncée et appuyez sur <strong>ⓘ</strong> (ou ouvrez <strong>Settings → Apps → Afaaf</strong>), puis autorisez l’utilisation sans restriction de la batterie :</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>Sur l’écran <strong>Informations sur l’application (App info)</strong> d’Afaaf, appuyez sur <strong>Batterie (Battery)</strong>.</p>
-      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Écran App info d’Afaaf sur Samsung avec Battery mis en évidence" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p>Sélectionnez <strong>Non restreint (Unrestricted)</strong>.</p>
-      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Écran Battery d’Afaaf sur Samsung avec Unrestricted mis en évidence" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. Choisir « Share entire screen » au démarrage</h2>
-  <p>Lorsque vous appuyez sur Démarrer (Start) et qu’Android demande quoi partager, ouvrez le menu déroulant (réglé par défaut sur <strong>Share one app</strong>) et choisissez <strong>Share entire screen</strong> (partager l’écran entier) afin qu’Afaaf reste actif lorsque vous changez d’application.</p>
-  <div class="step-single">
-    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Boîte de dialogue de partage d’écran Android 16 avec Share entire screen mis en évidence" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 

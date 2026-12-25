@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Руководство по настройке и советы Afaaf</title>
-<meta name="description" content="Руководство по настройке Samsung Galaxy (One UI / Android 16) со скриншотами для Afaaf: работа после блокировки телефона, обязательная настройка абсолютной громкости Bluetooth для Музыкального фильтра, батарея без ограничений в фоне и трансляция всего экрана.">
+<meta name="description" content="Руководство по настройке Samsung Galaxy (One UI 9 / Android 17) со скриншотами для Afaaf: трансляция всего экрана, батарея без ограничений в фоне, работа после блокировки телефона и обязательная настройка абсолютной громкости Bluetooth для Музыкального фильтра.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>Руководство по настройке и советы</h1>
 <p class="date">Последнее обновление: 25 декабря 2026 г.</p>
 
-<p>Пошаговые настройки телефона, чтобы использовать Afaaf максимально эффективно. Выберите нужные разделы.</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Все шаги и скриншоты ниже сделаны непосредственно на Samsung Galaxy S22 с Android 16 (One UI 8.0). Если у вас телефон другой марки — например, OnePlus, Huawei, Xiaomi или Google Pixel — найдите аналогичные пункты в приложении «Настройки» (<strong>Settings</strong>); точные названия меню зависят от производителя.</p>
-</div>
+<p>Четыре быстрые настройки Android, чтобы использовать Afaaf максимально эффективно — начнём с самых простых.</p>
 
 <nav class="toc" aria-label="На этой странице">
-  <a href="#lock">После блокировки</a>
-  <a href="#bluetooth">Bluetooth-гарнитуры</a>
-  <a href="#battery">Батарея в фоне</a>
-  <a href="#entire-screen">Весь экран</a>
+  <a href="#entire-screen">1. Весь экран</a>
+  <a href="#battery">2. Батарея в фоне</a>
+  <a href="#lock">3. После блокировки</a>
+  <a href="#bluetooth">4. Bluetooth-гарнитуры</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 9 / Android 17):</strong> Шаги и скриншоты ниже сделаны на смартфоне Samsung Galaxy с Android 17 (One UI 9.0). Если у вас телефон другой марки — например, OnePlus, Huawei, Xiaomi или Google Pixel — найдите аналогичные пункты в приложении «Настройки» (<strong>Settings</strong>); точные названия меню зависят от производителя.</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. Выбирайте «Share entire screen» при запуске</h2>
+  <p>Когда вы нажимаете «Начать» и Android спрашивает, чем поделиться, откройте выпадающий список (по умолчанию выбрано <strong>Share one app</strong>) и выберите <strong>Share entire screen</strong> (Весь экран), чтобы Afaaf оставался активным при переключении между приложениями.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Диалог трансляции экрана Android с выделенным пунктом Share entire screen" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. Стабильная работа Afaaf в фоновом режиме</h2>
+  <p>Энергосбережение Samsung может приостанавливать или закрывать Afaaf при переключении между приложениями. Удерживайте значок Afaaf и нажмите <strong>ⓘ</strong> (или откройте <strong>Settings → Apps → Afaaf</strong>), затем разрешите использование батареи без ограничений:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>На экране <strong>App info</strong> (О приложении) для Afaaf прокрутите до раздела <strong>Usage</strong> (Использование) и нажмите <strong>Battery</strong> (Батарея).</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Экран App info для Afaaf на Samsung с выделенным пунктом Battery" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p>Выберите <strong>Unrestricted</strong> (Не ограничено).</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Экран Battery для Afaaf на Samsung с выделенным пунктом Unrestricted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. Как не останавливать Afaaf после блокировки телефона</h2>
+  <h2>3. Как не останавливать Afaaf после блокировки телефона</h2>
   <p>Обычно Android завершает трансляцию экрана, когда вы блокируете телефон или открываете защищённый экран. Включение встроенного параметра для разработчиков позволяет сохранять трансляцию активной при блокировке и разблокировке.</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p>Откройте <strong>Settings</strong> (Настройки), прокрутите в самый низ и нажмите <strong>About phone</strong> (Сведения о телефоне).</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Нажмите <strong>Software information</strong> (Сведения о ПО).</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Нажмите <strong>Build number</strong> (Номер сборки) <strong>7 раз</strong> (при запросе введите PIN-код), пока не увидите сообщение «Developer mode has been turned on».</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p>Вернитесь в самый низ <strong>Settings</strong> (Настройки) и нажмите <strong>Developer options</strong> (Параметры разработчика).</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p>Прокрутите вниз в <strong>Developer options</strong> и включите <strong>Turn off screen share protections</strong> (Отключить защиту при демонстрации экрана).</p>
-      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Экран Developer options с выделенным переключателем Turn off screen share protections" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Экран Developer options с выделенным переключателем Turn off screen share protections" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Использование Bluetooth-гарнитур с Музыкальным фильтром</h2>
+  <h2>4. Использование Bluetooth-гарнитур с Музыкальным фильтром</h2>
 
   <div class="req-note">
     <p><strong>Обязательно для Bluetooth-гарнитур и наушников:</strong> абсолютный уровень громкости Bluetooth <strong>необходимо</strong> отключить, чтобы Bluetooth-наушники вообще работали с Музыкальным фильтром Afaaf. Без этого отключение громкости медиа в исходном приложении также приглушает вашу Bluetooth-гарнитуру, и отфильтрованный звук Afaaf не будет слышен.</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>Сначала: включите параметры разработчика (Developer options)</h3>
-    <p>Пропустите этот блок, если вы уже включили параметры разработчика в разделе 1.</p>
+    <p>Пропустите этот блок, если вы уже включили параметры разработчика в разделе 3.</p>
     <ol class="steps cols-3">
       <li class="step">
         <p>Откройте <strong>Settings</strong> (Настройки), прокрутите в самый низ и нажмите <strong>About phone</strong> (Сведения о телефоне).</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Нажмите <strong>Software information</strong> (Сведения о ПО).</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Нажмите <strong>Build number</strong> (Номер сборки) <strong>7 раз</strong> (при запросе введите PIN-код), пока не увидите сообщение «Developer mode has been turned on».</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>Затем: включите «Disable absolute volume»</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p>Вернитесь в самый низ <strong>Settings</strong> (Настройки) и нажмите <strong>Developer options</strong> (Параметры разработчика).</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p>Прокрутите вниз в <strong>Developer options</strong> и включите <strong>Disable absolute volume</strong> (Отключить абсолютный уровень громкости), затем отключите и заново подключите Bluetooth-гарнитуру, чтобы изменение вступило в силу.</p>
-      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Экран Developer options с выделенным переключателем Disable absolute volume" loading="lazy" width="540" height="1044">
+      <p>Прокрутите до раздела <strong>Networking</strong> (Сети) и нажмите <strong>Bluetooth</strong> <em>(в более старых версиях One UI пропустите этот шаг — Disable absolute volume находится прямо в Developer options)</em>.</p>
+      <img class="step-shot" src="../img/tips/bt-1-dev-bluetooth.webp" alt="Раздел Networking в Developer options с выделенным пунктом Bluetooth" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p>Включите <strong>Disable absolute volume</strong> (Отключить абсолютный уровень громкости), затем отключите и заново подключите Bluetooth-гарнитуру, чтобы изменение вступило в силу.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Параметры разработчика Bluetooth с выделенным переключателем Disable absolute volume" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. Стабильная работа Afaaf в фоновом режиме</h2>
-  <p>Энергосбережение Samsung может приостанавливать или закрывать Afaaf при переключении между приложениями. Удерживайте значок Afaaf и нажмите <strong>ⓘ</strong> (или откройте <strong>Settings → Apps → Afaaf</strong>), затем разрешите использование батареи без ограничений:</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>На экране <strong>App info</strong> (О приложении) для Afaaf нажмите <strong>Battery</strong> (Батарея).</p>
-      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Экран App info для Afaaf на Samsung с выделенным пунктом Battery" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p>Выберите <strong>Unrestricted</strong> (Не ограничено).</p>
-      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Экран Battery для Afaaf на Samsung с выделенным пунктом Unrestricted" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. Выбирайте «Share entire screen» при запуске</h2>
-  <p>Когда вы нажимаете «Начать» и Android спрашивает, чем поделиться, откройте выпадающий список (по умолчанию выбрано <strong>Share one app</strong>) и выберите <strong>Share entire screen</strong> (Весь экран), чтобы Afaaf оставался активным при переключении между приложениями.</p>
-  <div class="step-single">
-    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Диалог трансляции экрана Android 16 с выделенным пунктом Share entire screen" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 

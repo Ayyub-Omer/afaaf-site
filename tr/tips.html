@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afaaf kurulum rehberi ve ipuçları</title>
-<meta name="description" content="Afaaf için ekran görüntülü Samsung Galaxy (One UI / Android 16) kurulum rehberi: telefonu kilitledikten sonra çalışmaya devam etme, Müzik Filtresi için zorunlu Bluetooth mutlak ses ayarı, kısıtlanmamış arka plan pili ve tüm ekranı paylaşma.">
+<meta name="description" content="Afaaf için ekran görüntülü Samsung Galaxy (One UI 9 / Android 17) kurulum rehberi: tüm ekranı paylaşma, kısıtlanmamış arka plan pili, telefonu kilitledikten sonra çalışmaya devam etme ve Müzik Filtresi için zorunlu Bluetooth mutlak ses ayarı.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>Kurulum rehberi ve ipuçları</h1>
 <p class="date">Son güncelleme: 25 Aralık 2026</p>
 
-<p>Afaaf'tan en iyi şekilde yararlanmak için adım adım telefon ayarları. İhtiyacınız olan bölümleri seçin.</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Aşağıdaki tüm adımlar ve ekran görüntüleri doğrudan Android 16 (One UI 8.0) çalıştıran bir Samsung Galaxy S22'den alınmıştır. Samsung dışında bir telefon kullanıyorsanız — örneğin OnePlus, Huawei, Xiaomi veya Google Pixel — lütfen telefonunuzun Ayarlar (<strong>Settings</strong>) uygulamasında benzer adlı seçenekleri arayın; tam menü adları markaya göre değişir.</p>
-</div>
+<p>Afaaf'tan en iyi şekilde yararlanmak için dört hızlı Android ayarı — en hızlılarından başlayarak.</p>
 
 <nav class="toc" aria-label="Bu sayfada">
-  <a href="#lock">Kilit sonrası aktif</a>
-  <a href="#bluetooth">Bluetooth kulaklıklar</a>
-  <a href="#battery">Arka plan pili</a>
-  <a href="#entire-screen">Tüm ekran</a>
+  <a href="#entire-screen">1. Tüm ekranı paylaş</a>
+  <a href="#battery">2. Arka plan pili</a>
+  <a href="#lock">3. Kilit sonrası aktif</a>
+  <a href="#bluetooth">4. Bluetooth kulaklıklar</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 9 / Android 17):</strong> Aşağıdaki adımlar ve ekran görüntüleri Android 17 (One UI 9.0) çalıştıran bir Samsung Galaxy telefondan alınmıştır. Samsung dışında bir telefon kullanıyorsanız — örneğin OnePlus, Huawei, Xiaomi veya Google Pixel — lütfen telefonunuzun Ayarlar (<strong>Settings</strong>) uygulamasında benzer adlı seçenekleri arayın; tam menü adları markaya göre değişir.</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. Başlarken “Share entire screen” seçin</h2>
+  <p>Başlat'a bastığınızda Android neyin paylaşılacağını sorduğunda, açılır menüye (varsayılan olarak <strong>Share one app</strong>) dokunun ve uygulamalar arasında geçerken Afaaf'ın aktif kalması için <strong>Share entire screen</strong> (Tüm ekranı paylaş) seçeneğini belirleyin.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android ekran paylaşımı iletişim kutusunda Share entire screen vurgulanmış" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. Afaaf'ı arka planda açık tutma</h2>
+  <p>Samsung'un pil tasarrufu, uygulamalar arasında geçiş yaparken Afaaf'ı duraklatabilir veya kapatabilir. Afaaf simgesine basılı tutun ve <strong>ⓘ</strong> öğesine dokunun (veya <strong>Settings → Apps → Afaaf</strong> yolunu açın), ardından kısıtlanmamış pil kullanımına izin verin:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Afaaf'ın <strong>App info</strong> (Uygulama bilgisi) ekranında <strong>Usage</strong> (Kullanım) bölümüne kaydırın ve <strong>Battery</strong> (Pil) öğesine dokunun.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung'da Afaaf App info ekranı ve vurgulanmış Battery öğesi" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p><strong>Unrestricted</strong> (Kısıtlanmamış) seçeneğini belirleyin.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung'da Afaaf Battery ekranı ve vurgulanmış Unrestricted seçeneği" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. Telefonu kilitledikten sonra Afaaf'ı açık tutma</h2>
+  <h2>3. Telefonu kilitledikten sonra Afaaf'ı açık tutma</h2>
   <p>Android normalde telefonu kilitlediğinizde veya korumalı bir ekran açtığınızda ekran paylaşımını sonlandırır. Yerleşik bir Geliştirici seçeneğini açmak, ekranı kilitleyip açtığınızda da ekran paylaşımını etkin tutar.</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>Settings</strong> (Ayarlar) uygulamasını açın, en alta kaydırın ve <strong>About phone</strong> (Telefon hakkında) öğesine dokunun.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>Software information</strong> (Yazılım bilgileri) öğesine dokunun.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>“Developer mode has been turned on” mesajını görene kadar <strong>Build number</strong> (Yapım numarası) üzerine <strong>7 kez</strong> dokunun (istenirse PIN'inizi girin).</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p><strong>Settings</strong> (Ayarlar) ekranının en altına geri dönün ve <strong>Developer options</strong> (Geliştirici seçenekleri) öğesine dokunun.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p><strong>Developer options</strong> içinde aşağı kaydırın ve <strong>Turn off screen share protections</strong> (Ekran paylaşımı korumalarını kapat) ayarını açın.</p>
-      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options ekranında Turn off screen share protections vurgulanmış" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options ekranında Turn off screen share protections vurgulanmış" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Müzik Filtresi ile Bluetooth kulaklık kullanma</h2>
+  <h2>4. Müzik Filtresi ile Bluetooth kulaklık kullanma</h2>
 
   <div class="req-note">
     <p><strong>Bluetooth kulaklık ve kulak içi kulaklıklar için zorunlu:</strong> Bluetooth kulaklıkların Afaaf'ın Müzik Filtresi ile hiç çalışabilmesi için Bluetooth mutlak ses (absolute volume) ayarının kapatılması <strong>zorunludur</strong>. Bu ayar yapılmazsa kaynak uygulamanın medya sesini kısmak Bluetooth kulaklığınızı da sessize alır ve Afaaf'ın filtrelediği ses duyulamaz.</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>Önce: Geliştirici seçeneklerini (Developer options) açın</h3>
-    <p>Geliştirici seçeneklerini 1. bölümde zaten açtıysanız bu kutuyu atlayın.</p>
+    <p>Geliştirici seçeneklerini 3. bölümde zaten açtıysanız bu kutuyu atlayın.</p>
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>Settings</strong> (Ayarlar) uygulamasını açın, en alta kaydırın ve <strong>About phone</strong> (Telefon hakkında) öğesine dokunun.</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>Software information</strong> (Yazılım bilgileri) öğesine dokunun.</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>“Developer mode has been turned on” mesajını görene kadar <strong>Build number</strong> (Yapım numarası) üzerine <strong>7 kez</strong> dokunun (istenirse PIN'inizi girin).</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>Ardından: “Disable absolute volume” ayarını açın</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p><strong>Settings</strong> (Ayarlar) ekranının en altına geri dönün ve <strong>Developer options</strong> (Geliştirici seçenekleri) öğesine dokunun.</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p><strong>Developer options</strong> içinde aşağı kaydırın ve <strong>Disable absolute volume</strong> (Mutlak sesi devre dışı bırak) ayarını açın, ardından değişikliğin etkili olması için Bluetooth kulaklığınızın bağlantısını kesip yeniden bağlayın.</p>
-      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options ekranında Disable absolute volume vurgulanmış" loading="lazy" width="540" height="1044">
+      <p><strong>Networking</strong> (Ağ) bölümüne kaydırın ve <strong>Bluetooth</strong> öğesine dokunun <em>(eski One UI sürümlerinde bu adımı atlayın — Disable absolute volume doğrudan Developer options içinde görünür)</em>.</p>
+      <img class="step-shot" src="../img/tips/bt-1-dev-bluetooth.webp" alt="Developer options Networking bölümünde Bluetooth vurgulanmış" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p><strong>Disable absolute volume</strong> (Mutlak sesi devre dışı bırak) ayarını açın, ardından değişikliğin etkili olması için Bluetooth kulaklığınızın bağlantısını kesip yeniden bağlayın.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Bluetooth geliştirici seçeneklerinde Disable absolute volume vurgulanmış" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. Afaaf'ı arka planda açık tutma</h2>
-  <p>Samsung'un pil tasarrufu, uygulamalar arasında geçiş yaparken Afaaf'ı duraklatabilir veya kapatabilir. Afaaf simgesine basılı tutun ve <strong>ⓘ</strong> öğesine dokunun (veya <strong>Settings → Apps → Afaaf</strong> yolunu açın), ardından kısıtlanmamış pil kullanımına izin verin:</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>Afaaf'ın <strong>App info</strong> (Uygulama bilgisi) ekranında <strong>Battery</strong> (Pil) öğesine dokunun.</p>
-      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung'da Afaaf App info ekranı ve vurgulanmış Battery öğesi" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p><strong>Unrestricted</strong> (Kısıtlanmamış) seçeneğini belirleyin.</p>
-      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung'da Afaaf Battery ekranı ve vurgulanmış Unrestricted seçeneği" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. Başlarken “Share entire screen” seçin</h2>
-  <p>Başlat'a bastığınızda Android neyin paylaşılacağını sorduğunda, açılır menüye (varsayılan olarak <strong>Share one app</strong>) dokunun ve uygulamalar arasında geçerken Afaaf'ın aktif kalması için <strong>Share entire screen</strong> (Tüm ekranı paylaş) seçeneğini belirleyin.</p>
-  <div class="step-single">
-    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 16 ekran paylaşımı iletişim kutusunda Share entire screen vurgulanmış" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 

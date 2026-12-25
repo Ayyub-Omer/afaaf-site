@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afaaf setup guide &amp; tips</title>
-<meta name="description" content="Samsung Galaxy (One UI / Android 16) setup guide with screenshots for Afaaf: stay running after locking your phone, required Bluetooth absolute volume setting for Music Filter, unrestricted background battery, and sharing your entire screen.">
+<meta name="description" content="Samsung Galaxy (One UI 9 / Android 17) setup guide with screenshots for Afaaf: share your entire screen, unrestricted background battery, stay running after locking your phone, and required Bluetooth absolute volume setting for Music Filter.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>Setup guide &amp; tips</h1>
 <p class="date">Last updated: 25 December 2026</p>
 
-<p>Step-by-step phone settings for getting the most out of Afaaf. Pick the sections you need.</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> All steps and screenshots below are taken directly from a Samsung Galaxy S22 running Android 16 (One UI 8.0). If you use a non-Samsung phone — such as OnePlus, Huawei, Xiaomi, or Google Pixel — please look for similarly named settings in your phone’s Settings app; exact menu names vary by brand.</p>
-</div>
+<p>Four quick Android settings to get the most out of Afaaf — starting with the quickest ones first.</p>
 
 <nav class="toc" aria-label="On this page">
-  <a href="#lock">Stay on after lock</a>
-  <a href="#bluetooth">Bluetooth headsets</a>
-  <a href="#battery">Background battery</a>
-  <a href="#entire-screen">Entire screen</a>
+  <a href="#entire-screen">1. Share entire screen</a>
+  <a href="#battery">2. Background battery</a>
+  <a href="#lock">3. Stay on after lock</a>
+  <a href="#bluetooth">4. Bluetooth headsets</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 9 / Android 17):</strong> The steps and screenshots below come from a Samsung Galaxy phone running Android 17 (One UI 9.0). If you use a non-Samsung phone — such as OnePlus, Huawei, Xiaomi, or Google Pixel — look for similarly named settings in your phone’s Settings app; exact menu names vary by brand.</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. Choose “Share entire screen” when starting</h2>
+  <p>When you press Start and Android asks what to share, tap the dropdown (it defaults to <strong>Share one app</strong>) and choose <strong>Share entire screen</strong> so Afaaf stays active as you switch between apps.</p>
+  <div class="step-single">
+    <img class="step-shot" src="img/tips/share-entire-screen.webp" alt="Android screen sharing dialog with Share entire screen highlighted" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. Keep Afaaf running in the background</h2>
+  <p>Samsung’s battery saver can pause or close Afaaf while you switch apps. Long-press the Afaaf icon and tap <strong>ⓘ</strong> (or open <strong>Settings → Apps → Afaaf</strong>), then allow unrestricted battery usage:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>On Afaaf’s <strong>App info</strong> screen, scroll to <strong>Usage</strong> and tap <strong>Battery</strong>.</p>
+      <img class="step-shot" src="img/tips/bat-1-app-info.webp" alt="Afaaf App info screen on Samsung with Battery highlighted" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p>Select <strong>Unrestricted</strong>.</p>
+      <img class="step-shot" src="img/tips/bat-2-unrestricted.webp" alt="Afaaf Battery screen on Samsung with Unrestricted highlighted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. Keep Afaaf running after locking your phone</h2>
+  <h2>3. Keep Afaaf running after locking your phone</h2>
   <p>Android normally ends screen sharing when you lock your phone or open a protected screen. Turning on a built-in Developer option keeps screen sharing active across lock and unlock.</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p>Open <strong>Settings</strong>, scroll to the bottom, and tap <strong>About phone</strong>.</p>
-        <img class="step-shot" src="img/tips/dev-1-about-phone.webp" alt="Samsung Settings scrolled to the bottom with About phone highlighted" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="img/tips/dev-1-about-phone.webp" alt="Samsung Settings scrolled to the bottom with About phone highlighted" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Tap <strong>Software information</strong>.</p>
-        <img class="step-shot" src="img/tips/dev-2-software-info.webp" alt="About phone screen with Software information highlighted" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="img/tips/dev-2-software-info.webp" alt="About phone screen with Software information highlighted" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Tap <strong>Build number</strong> <strong>7 times</strong> (enter your PIN if asked) until you see “Developer mode has been turned on”.</p>
-        <img class="step-shot" src="img/tips/dev-3-build-number.webp" alt="Software information screen with Build number highlighted" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="img/tips/dev-3-build-number.webp" alt="Software information screen with Build number highlighted" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p>Go back to the bottom of <strong>Settings</strong> and tap <strong>Developer options</strong>.</p>
-      <img class="step-shot" src="img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings scrolled to the bottom with Developer options highlighted" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings scrolled to the bottom with Developer options highlighted" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p>Scroll down in <strong>Developer options</strong> and turn on <strong>Turn off screen share protections</strong>.</p>
-      <img class="step-shot" src="img/tips/lock-disable-protections.webp" alt="Developer options showing Turn off screen share protections highlighted" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="img/tips/lock-disable-protections.webp" alt="Developer options showing Turn off screen share protections highlighted" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Use Bluetooth headsets with Music Filter</h2>
+  <h2>4. Use Bluetooth headsets with Music Filter</h2>
 
   <div class="req-note">
     <p><strong>Required for Bluetooth headsets &amp; earbuds:</strong> Bluetooth absolute volume <strong>must</strong> be turned off for Bluetooth headphones to work with Afaaf’s Music Filter at all. Without it, silencing the source app’s media volume also mutes your Bluetooth headset so Afaaf’s filtered audio cannot be heard.</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>First: turn on Developer options</h3>
-    <p>Skip this box if you already turned on Developer options in section 1.</p>
+    <p>Skip this box if you already turned on Developer options in section 3.</p>
     <ol class="steps cols-3">
       <li class="step">
         <p>Open <strong>Settings</strong>, scroll to the bottom, and tap <strong>About phone</strong>.</p>
-        <img class="step-shot" src="img/tips/dev-1-about-phone.webp" alt="Samsung Settings scrolled to the bottom with About phone highlighted" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="img/tips/dev-1-about-phone.webp" alt="Samsung Settings scrolled to the bottom with About phone highlighted" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p>Tap <strong>Software information</strong>.</p>
-        <img class="step-shot" src="img/tips/dev-2-software-info.webp" alt="About phone screen with Software information highlighted" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="img/tips/dev-2-software-info.webp" alt="About phone screen with Software information highlighted" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>Tap <strong>Build number</strong> <strong>7 times</strong> (enter your PIN if asked) until you see “Developer mode has been turned on”.</p>
-        <img class="step-shot" src="img/tips/dev-3-build-number.webp" alt="Software information screen with Build number highlighted" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="img/tips/dev-3-build-number.webp" alt="Software information screen with Build number highlighted" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>Then: turn on “Disable absolute volume”</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p>Go back to the bottom of <strong>Settings</strong> and tap <strong>Developer options</strong>.</p>
-      <img class="step-shot" src="img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings scrolled to the bottom with Developer options highlighted" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings scrolled to the bottom with Developer options highlighted" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p>Scroll down in <strong>Developer options</strong> and turn on <strong>Disable absolute volume</strong>, then disconnect and reconnect your Bluetooth headset so the change takes effect.</p>
-      <img class="step-shot" src="img/tips/bt-disable-absolute-volume.webp" alt="Developer options showing Disable absolute volume highlighted" loading="lazy" width="540" height="1044">
+      <p>Scroll to <strong>Networking</strong> and tap <strong>Bluetooth</strong> <em>(on older One UI versions, skip this step — Disable absolute volume appears directly in Developer options)</em>.</p>
+      <img class="step-shot" src="img/tips/bt-1-dev-bluetooth.webp" alt="Developer options Networking section with Bluetooth highlighted" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p>Turn on <strong>Disable absolute volume</strong>, then disconnect and reconnect your Bluetooth headset so the change takes effect.</p>
+      <img class="step-shot" src="img/tips/bt-disable-absolute-volume.webp" alt="Bluetooth developer options showing Disable absolute volume highlighted" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. Keep Afaaf running in the background</h2>
-  <p>Samsung’s battery saver can pause or close Afaaf while you switch between apps. Long-press the Afaaf icon and tap <strong>ⓘ</strong> (or open <strong>Settings → Apps → Afaaf</strong>), then allow unrestricted battery usage:</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>On Afaaf’s <strong>App info</strong> screen, tap <strong>Battery</strong>.</p>
-      <img class="step-shot" src="img/tips/bat-1-app-info.webp" alt="Afaaf App info screen on Samsung with Battery highlighted" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p>Select <strong>Unrestricted</strong>.</p>
-      <img class="step-shot" src="img/tips/bat-2-unrestricted.webp" alt="Afaaf Battery screen on Samsung with Unrestricted highlighted" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. Choose “Share entire screen” when starting</h2>
-  <p>When you press Start and Android asks what to share, tap the dropdown (it defaults to <strong>Share one app</strong>) and choose <strong>Share entire screen</strong> so Afaaf stays active as you switch apps.</p>
-  <div class="step-single">
-    <img class="step-shot" src="img/tips/share-entire-screen.webp" alt="Android 16 screen sharing dialog with Share entire screen highlighted" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 

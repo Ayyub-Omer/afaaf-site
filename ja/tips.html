@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>アファーフ 設定ガイドとヒント</title>
-<meta name="description" content="アファーフ向け Samsung Galaxy（One UI / Android 16）スクリーンショット付き設定ガイド：画面ロック後も実行を続ける設定、音楽フィルターに必須の Bluetooth 絶対音量オフ、バックグラウンドバッテリーの制限なし、画面全体の共有。">
+<meta name="description" content="アファーフ向け Samsung Galaxy（One UI 9 / Android 17）スクリーンショット付き設定ガイド：画面全体の共有、バックグラウンドバッテリーの制限なし、画面ロック後も実行を続ける設定、音楽フィルターに必須の Bluetooth 絶対音量オフ。">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -44,21 +44,44 @@
 <h1>設定ガイドとヒント</h1>
 <p class="date">最終更新日: 2026年12月25日</p>
 
-<p>アファーフを最大限に活用するためのスマートフォン設定手順です。必要な項目を選んでください。</p>
-
-<div class="oem-note">
-  <p><strong>Samsung Galaxy（One UI 8 / Android 16）:</strong> 以下の手順とスクリーンショットは、Android 16（One UI 8.0）搭載の Samsung Galaxy S22 から直接取得しています。OnePlus、Huawei、Xiaomi、Google Pixel など Samsung 以外の端末をお使いの場合は、端末の「設定」アプリで似た名前の項目を探してください。メニュー名はメーカーによって異なります。</p>
-</div>
+<p>アファーフを最大限に活用するための4つの簡単な Android 設定です。手早く済むものから順に並んでいます。</p>
 
 <nav class="toc" aria-label="このページの目次">
-  <a href="#lock">ロック後も維持</a>
-  <a href="#bluetooth">Bluetoothヘッドセット</a>
-  <a href="#battery">バックグラウンド電池</a>
-  <a href="#entire-screen">画面全体</a>
+  <a href="#entire-screen">1. 画面全体を共有</a>
+  <a href="#battery">2. バックグラウンド電池</a>
+  <a href="#lock">3. ロック後も維持</a>
+  <a href="#bluetooth">4. Bluetoothヘッドセット</a>
 </nav>
 
+<div class="oem-note">
+  <p><strong>Samsung Galaxy（One UI 9 / Android 17）:</strong> 以下の手順とスクリーンショットは、Android 17（One UI 9.0）搭載の Samsung Galaxy 端末から取得しています。OnePlus、Huawei、Xiaomi、Google Pixel など Samsung 以外の端末をお使いの場合は、端末の「設定」アプリで似た名前の項目を探してください。メニュー名はメーカーによって異なります。</p>
+</div>
+
+<section class="tip-section" id="entire-screen">
+  <h2>1. 開始時に「Share entire screen」を選ぶ</h2>
+  <p>開始（Start）を押して Android に共有対象を尋ねられたら、ドロップダウン（初期値は <strong>Share one app</strong>）をタップして <strong>Share entire screen</strong>（画面全体）を選んでください。これによりアプリを切り替えてもアファーフが動作し続けます。</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Share entire screen を強調表示した Android の画面共有ダイアログ" loading="lazy" width="540" height="630">
+  </div>
+</section>
+
+<section class="tip-section" id="battery">
+  <h2>2. バックグラウンドでアファーフを維持する</h2>
+  <p>Samsung のバッテリーセーバーにより、アプリ切り替え中にアファーフが一時停止または終了されることがあります。アファーフのアイコンを長押しして <strong>ⓘ</strong> をタップするか（または <strong>Settings → Apps → Afaaf</strong> を開き）、バッテリー使用量を「制限なし」に設定してください。</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>アファーフの <strong>アプリ情報（App info）</strong> 画面で <strong>使用状況（Usage）</strong> までスクロールし、<strong>バッテリー（Battery）</strong> をタップします。</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Battery を強調表示した Samsung のアファーフ App info 画面" loading="lazy" width="540" height="943">
+    </li>
+    <li class="step">
+      <p><strong>制限なし（Unrestricted）</strong> を選択します。</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Unrestricted を強調表示した Samsung のアファーフ Battery 画面" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
+</section>
+
 <section class="tip-section" id="lock">
-  <h2>1. 画面ロック後もアファーフを実行し続ける</h2>
+  <h2>3. 画面ロック後もアファーフを実行し続ける</h2>
   <p>Android では通常、端末をロックしたり保護された画面を開いたりすると画面共有が終了します。内蔵の開発者向けオプションをオンにすると、ロックとロック解除をまたいでも画面共有が有効なまま維持されます。</p>
 
   <div class="prereq">
@@ -67,15 +90,15 @@
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>設定（Settings）</strong>を開き、一番下までスクロールして <strong>端末情報（About phone）</strong> をタップします。</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="一番下までスクロールして About phone を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="一番下までスクロールして About phone を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>ソフトウェア情報（Software information）</strong> をタップします。</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information を強調表示した About phone 画面" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information を強調表示した About phone 画面" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>「Developer mode has been turned on」（開発者モードが有効になりました）と表示されるまで <strong>ビルド番号（Build number）</strong> を <strong>7回</strong> タップします（求められたら PIN を入力してください）。</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number を強調表示した Software information 画面" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number を強調表示した Software information 画面" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
@@ -84,11 +107,11 @@
   <ol class="steps cols-2">
     <li class="step">
       <p><strong>Settings</strong> の一番下に戻り、<strong>Developer options</strong> をタップします。</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="一番下までスクロールして Developer options を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="一番下までスクロールして Developer options を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
       <p><strong>Developer options</strong> 内を下へスクロールし、<strong>Turn off screen share protections</strong>（画面共有保護をオフにする）をオンにします。</p>
-      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Turn off screen share protections を強調表示した Developer options 画面" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Turn off screen share protections を強調表示した Developer options 画面" loading="lazy" width="540" height="915">
     </li>
   </ol>
 
@@ -98,7 +121,7 @@
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. 音楽フィルター（Music Filter）で Bluetooth ヘッドセットを使う</h2>
+  <h2>4. 音楽フィルター（Music Filter）で Bluetooth ヘッドセットを使う</h2>
 
   <div class="req-note">
     <p><strong>Bluetooth ヘッドセット・イヤホンをお使いの場合は必須:</strong> アファーフの音楽フィルター（Music Filter）で Bluetooth ヘッドホンを機能させるには、Bluetooth の絶対音量（absolute volume）を<strong>必ず</strong>オフにする必要があります。オフにしないと、元アプリのメディア音量を消音したときに Bluetooth ヘッドセット自体も無音になり、アファーフのフィルター処理された音声が聞こえません。</p>
@@ -106,57 +129,38 @@
 
   <div class="prereq">
     <h3>はじめに: 開発者向けオプション（Developer options）をオンにする</h3>
-    <p>セクション1ですでに Developer options をオンにしている場合は、この枠をスキップしてください。</p>
+    <p>セクション3ですでに Developer options をオンにしている場合は、この枠をスキップしてください。</p>
     <ol class="steps cols-3">
       <li class="step">
         <p><strong>設定（Settings）</strong>を開き、一番下までスクロールして <strong>端末情報（About phone）</strong> をタップします。</p>
-        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="一番下までスクロールして About phone を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="一番下までスクロールして About phone を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1029">
       </li>
       <li class="step">
         <p><strong>ソフトウェア情報（Software information）</strong> をタップします。</p>
-        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information を強調表示した About phone 画面" loading="lazy" width="540" height="568">
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information を強調表示した About phone 画面" loading="lazy" width="540" height="466">
       </li>
       <li class="step">
         <p>「Developer mode has been turned on」（開発者モードが有効になりました）と表示されるまで <strong>ビルド番号（Build number）</strong> を <strong>7回</strong> タップします（求められたら PIN を入力してください）。</p>
-        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number を強調表示した Software information 画面" loading="lazy" width="540" height="1044">
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number を強調表示した Software information 画面" loading="lazy" width="540" height="978">
       </li>
     </ol>
   </div>
 
   <h3>次に: 「Disable absolute volume」をオンにする</h3>
-  <ol class="steps cols-2">
+  <ol class="steps cols-3">
     <li class="step">
       <p><strong>Settings</strong> の一番下に戻り、<strong>Developer options</strong> をタップします。</p>
-      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="一番下までスクロールして Developer options を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1044">
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="一番下までスクロールして Developer options を強調表示した Samsung の Settings 画面" loading="lazy" width="540" height="1029">
     </li>
     <li class="step">
-      <p><strong>Developer options</strong> 内を下へスクロールして <strong>Disable absolute volume</strong>（絶対音量を無効にする）をオンにし、変更を反映させるために Bluetooth ヘッドセットを一度切断して再接続してください。</p>
-      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Disable absolute volume を強調表示した Developer options 画面" loading="lazy" width="540" height="1044">
+      <p><strong>ネットワーク（Networking）</strong> までスクロールして <strong>Bluetooth</strong> をタップします<em>（古い One UI バージョンではこの手順をスキップしてください — Disable absolute volume は Developer options 内に直接表示されます）</em>。</p>
+      <img class="step-shot" src="../img/tips/bt-1-dev-bluetooth.webp" alt="Developer options の Networking セクションで Bluetooth を強調表示した画面" loading="lazy" width="540" height="698">
+    </li>
+    <li class="step">
+      <p><strong>Disable absolute volume</strong>（絶対音量を無効にする）をオンにし、変更を反映させるために Bluetooth ヘッドセットを一度切断して再接続してください。</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Bluetooth 開発者向けオプションで Disable absolute volume を強調表示した画面" loading="lazy" width="540" height="652">
     </li>
   </ol>
-</section>
-
-<section class="tip-section" id="battery">
-  <h2>3. バックグラウンドでアファーフを維持する</h2>
-  <p>Samsung のバッテリーセーバーにより、アプリ切り替え中にアファーフが一時停止または終了されることがあります。アファーフのアイコンを長押しして <strong>ⓘ</strong> をタップするか（または <strong>Settings → Apps → Afaaf</strong> を開き）、バッテリー使用量を「制限なし」に設定してください。</p>
-  <ol class="steps cols-2">
-    <li class="step">
-      <p>アファーフの <strong>アプリ情報（App info）</strong> 画面で <strong>バッテリー（Battery）</strong> をタップします。</p>
-      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Battery を強調表示した Samsung のアファーフ App info 画面" loading="lazy" width="540" height="1044">
-    </li>
-    <li class="step">
-      <p><strong>制限なし（Unrestricted）</strong> を選択します。</p>
-      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Unrestricted を強調表示した Samsung のアファーフ Battery 画面" loading="lazy" width="540" height="1044">
-    </li>
-  </ol>
-</section>
-
-<section class="tip-section" id="entire-screen">
-  <h2>4. 開始時に「Share entire screen」を選ぶ</h2>
-  <p>開始（Start）を押して Android に共有対象を尋ねられたら、ドロップダウン（初期値は <strong>Share one app</strong>）をタップして <strong>Share entire screen</strong>（画面全体）を選んでください。これによりアプリを切り替えてもアファーフが動作し続けます。</p>
-  <div class="step-single">
-    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Share entire screen を強調表示した Android 16 の画面共有ダイアログ" loading="lazy" width="540" height="630">
-  </div>
 </section>
 </main>
 
