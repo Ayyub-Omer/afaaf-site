@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>راهنمای راه‌اندازی و نکته‌های عفاف</title>
-<meta name="description" content="تنظیمات اختیاری اندروید برای کارکرد روان‌تر عفاف: فعال ماندن پس از قفل شدن گوشی، کنترل نرم‌تر صدای هدفون بلوتوث، باتری بدون محدودیت و اشتراک‌گذاری کل صفحه.">
+<meta name="description" content="راهنمای راه‌اندازی تصویری عفاف برای گوشی‌های Samsung Galaxy (One UI / Android 16): فعال ماندن پس از قفل کردن گوشی، تنظیم ضروری صدای مطلق بلوتوث برای فیلتر موسیقی، باتری بدون محدودیت در پس‌زمینه و اشتراک‌گذاری کل صفحه.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">عفاف</a></p>
 <h1>راهنمای راه‌اندازی و نکته‌ها</h1>
-<p class="date">آخرین به‌روزرسانی: ۱۴ دسامبر ۲۰۲۶</p>
+<p class="date">آخرین به‌روزرسانی: ۲۵ دسامبر ۲۰۲۶</p>
 
-<p>تنظیمات اختیاری گوشی که کار با عفاف را در اندروید روان‌تر می‌کند. هر موردی را که نیاز دارید انجام دهید — هیچ‌کدام برای شروع فیلتر الزامی نیست.</p>
+<p>تنظیمات گام‌به‌گام گوشی برای گرفتن بهترین نتیجه از عفاف. بخش‌های مورد نیازتان را انتخاب کنید.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> همهٔ گام‌ها و تصاویر زیر مستقیماً از یک گوشی Samsung Galaxy S22 با Android 16 (One UI 8.0) گرفته شده‌اند. اگر از گوشی غیراز Samsung — مثل OnePlus، Huawei، Xiaomi یا Google Pixel — استفاده می‌کنید، لطفاً در تنظیمات گوشی خود به دنبال گزینه‌های هم‌نام یا مشابه بگردید؛ نام دقیق منوها بر اساس برند متفاوت است.</p>
+</div>
 
 <nav class="toc" aria-label="در این صفحه">
-  <a href="#lock">فعال پس از قفل</a>
-  <a href="#bluetooth">صدای بلوتوث</a>
+  <a href="#lock">فعال ماندن پس از قفل</a>
+  <a href="#bluetooth">هدفون بلوتوث</a>
   <a href="#battery">باتری پس‌زمینه</a>
   <a href="#entire-screen">کل صفحه</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>۱. فعال نگه داشتن عفاف پس از قفل کردن گوشی</h2>
-  <p>اندروید به‌طور پیش‌فرض هنگام قفل کردن گوشی یا باز کردن صفحه‌های محافظت‌شده، اشتراک‌گذاری صفحه را متوقف می‌کند. در اندروید ۱۵ و جدیدتر، یک گزینه داخلی در تنظیمات برنامه‌نویسان اشتراک‌گذاری صفحه را فعال نگه می‌دارد.</p>
+  <p>Android معمولاً هنگام قفل کردن گوشی یا باز کردن یک صفحهٔ محافظت‌شده، اشتراک‌گذاری صفحه را متوقف می‌کند. روشن کردن یک گزینهٔ داخلی توسعه‌دهنده باعث می‌شود اشتراک‌گذاری صفحه هنگام قفل و باز کردن قفل فعال بماند.</p>
 
-  <h3>مرحله ۱: فعال کردن گزینه‌های برنامه‌نویسان</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>تنظیمات ← درباره تلفن ← اطلاعات نرم‌افزار ← ۷ بار روی <strong>شماره ساخت</strong> (<span dir="ltr">Build number</span>) بزنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>تنظیمات ← درباره تلفن ← ۷ بار روی <strong>شماره ساخت</strong> (<span dir="ltr">Build number</span>) بزنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>تنظیمات ← درباره دستگاه ← نسخه ← ۷ بار روی <strong>شماره نسخه</strong> (<span dir="ltr">Version number</span>) بزنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>تنظیمات ← درباره تلفن ← ۷ بار روی <strong>نسخه سیستم‌عامل</strong> (یا <strong>نسخه MIUI</strong>) بزنید.</p>
-    </div>
+  <div class="prereq">
+    <h3>اول: گزینه‌های توسعه‌دهنده (Developer options) را روشن کنید</h3>
+    <p>این کار را فقط یک‌بار باید روی گوشی خود انجام دهید.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>تنظیمات (Settings)</strong> را باز کنید، به پایین بروید و روی <strong>دربارهٔ تلفن (About phone)</strong> بزنید.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="تنظیمات Samsung اسکرول‌شده به پایین با برجسته شدن About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>روی <strong>اطلاعات نرم‌افزار (Software information)</strong> بزنید.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="صفحهٔ About phone با برجسته شدن Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>روی <strong>شمارهٔ ساخت (Build number)</strong> <strong>۷ بار</strong> بزنید (اگر خواست، پین خود را وارد کنید) تا پیام «Developer mode has been turned on» (حالت توسعه‌دهنده روشن شد) را ببینید.</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="صفحهٔ Software information با برجسته شدن Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>مرحله ۲: روشن کردن «Disable screen share protections»</h3>
-  <p>وارد <strong>گزینه‌های برنامه‌نویسان</strong> (<span dir="ltr">Developer options</span>) شوید (سامسونگ: تنظیمات ← گزینه‌های برنامه‌نویسان؛ پیکسل: تنظیمات ← سیستم ← گزینه‌های برنامه‌نویسان؛ وان‌پلاس و شیائومی: تنظیمات ← تنظیمات بیشتر ← گزینه‌های برنامه‌نویسان) و <strong>Disable screen share protections</strong> را روشن کنید.</p>
+  <h3>بعد: «Turn off screen share protections» را روشن کنید</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>به پایین <strong>تنظیمات (Settings)</strong> برگردید و روی <strong>گزینه‌های توسعه‌دهنده (Developer options)</strong> بزنید.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="تنظیمات Samsung اسکرول‌شده به پایین با برجسته شدن Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>در <strong>Developer options</strong> به پایین بروید و <strong>Turn off screen share protections</strong> (خاموش کردن محافظت‌های اشتراک‌گذاری صفحه) را روشن کنید.</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="صفحهٔ Developer options با برجسته شدن Turn off screen share protections" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>نکته مهم:</strong> اندروید هنگام اشتراک‌گذاری صفحه دیگر کدهای یک‌بارمصرف، فیلدهای رمز عبور و صفحه‌های بانکی را خودکار پنهان نمی‌کند؛ بنابراین در صورت تمایل هنگام وارد کردن اطلاعات حساس عفاف را موقتاً متوقف کنید.</p>
+    <p><strong>نکته و مصالحه:</strong> Android دیگر به‌طور خودکار صفحه‌های حساس (مانند رمزهای یک‌بارمصرف/OTP، فیلدهای گذرواژه یا برنامه‌های بانکی) را هنگام اشتراک‌گذاری صفحه پنهان نمی‌کند؛ بنابراین در صورت تمایل، هنگام وارد کردن اطلاعات حساس عفاف را موقتاً متوقف کنید.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>۲. کنترل نرم‌تر صدای هدفون بلوتوث</h2>
-  <p>اگر هنگام روشن بودن فیلتر موسیقی، صدای هدفون بلوتوث ناگهانی کم یا زیاد می‌شود، همگام‌سازی صدا یا صدای مطلق را خاموش کنید:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>تنظیمات ← اتصالات ← بلوتوث ← ⋮ (تنظیمات پیشرفته) ← <strong>همگام‌سازی صدای رسانه</strong> (<span dir="ltr">Media volume sync</span>) را خاموش کنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>تنظیمات ← سیستم ← گزینه‌های برنامه‌نویسان ← <strong>غیرفعال کردن صدای مطلق</strong> (<span dir="ltr">Disable absolute volume</span>) را روشن کنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>تنظیمات ← بلوتوث ← <strong>همگام‌سازی صدای رسانه</strong> را خاموش کنید (یا در گزینه‌های برنامه‌نویسان، <strong>Disable absolute volume</strong> را روشن کنید).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>تنظیمات ← بلوتوث ← تنظیمات دستگاه ← <strong>صدای مطلق</strong> (<span dir="ltr">Absolute volume</span>) را خاموش کنید (یا در گزینه‌های برنامه‌نویسان، <strong>Disable absolute volume</strong> را روشن کنید).</p>
-    </div>
+  <h2>۲. استفاده از هدست بلوتوث با فیلتر موسیقی (Music Filter)</h2>
+
+  <div class="req-note">
+    <p><strong>الزامی برای هدفون و هندزفری بلوتوث:</strong> برای اینکه هدفون بلوتوث اصلاً با فیلتر موسیقی عفاف کار کند، صدای مطلق بلوتوث (Bluetooth absolute volume) <strong>باید</strong> خاموش باشد. بدون این کار، بی‌صدا کردن صدای رسانه در برنامهٔ مبدأ، هدفون بلوتوث شما را هم بی‌صدا می‌کند و صدای فیلترشدهٔ عفاف شنیده نمی‌شود.</p>
   </div>
+
+  <div class="prereq">
+    <h3>اول: گزینه‌های توسعه‌دهنده (Developer options) را روشن کنید</h3>
+    <p>اگر در بخش ۱ قبلاً Developer options را روشن کرده‌اید، از این کادر بگذرید.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>تنظیمات (Settings)</strong> را باز کنید، به پایین بروید و روی <strong>دربارهٔ تلفن (About phone)</strong> بزنید.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="تنظیمات Samsung اسکرول‌شده به پایین با برجسته شدن About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>روی <strong>اطلاعات نرم‌افزار (Software information)</strong> بزنید.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="صفحهٔ About phone با برجسته شدن Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>روی <strong>شمارهٔ ساخت (Build number)</strong> <strong>۷ بار</strong> بزنید (اگر خواست، پین خود را وارد کنید) تا پیام «Developer mode has been turned on» (حالت توسعه‌دهنده روشن شد) را ببینید.</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="صفحهٔ Software information با برجسته شدن Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>بعد: «Disable absolute volume» را روشن کنید</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>به پایین <strong>تنظیمات (Settings)</strong> برگردید و روی <strong>گزینه‌های توسعه‌دهنده (Developer options)</strong> بزنید.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="تنظیمات Samsung اسکرول‌شده به پایین با برجسته شدن Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>در <strong>Developer options</strong> به پایین بروید و <strong>Disable absolute volume</strong> (غیرفعال کردن صدای مطلق) را روشن کنید؛ سپس هدست بلوتوث خود را قطع و دوباره وصل کنید تا تغییر اعمال شود.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="صفحهٔ Developer options با برجسته شدن Disable absolute volume" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>۳. فعال نگه داشتن عفاف در پس‌زمینه</h2>
-  <p>ذخیره‌ساز باتری ممکن است هنگام جابه‌جایی بین برنامه‌ها عفاف را ببندد. آیکون عفاف را نگه دارید، <strong>اطلاعات برنامه</strong> (<span dir="ltr">App info</span>) را باز کنید و باتری را نامحدود کنید:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>اطلاعات برنامه ← باتری ← <strong>نامحدود</strong> (<span dir="ltr">Unrestricted</span>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>اطلاعات برنامه ← مصرف باتری برنامه ← اجازه استفاده در پس‌زمینه ← <strong>نامحدود</strong> (<span dir="ltr">Unrestricted</span>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>اطلاعات برنامه ← مصرف باتری ← <strong>اجازه فعالیت در پس‌زمینه</strong> را روشن کنید.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>اطلاعات برنامه ← ذخیره‌ساز باتری ← <strong>بدون محدودیت</strong> (<span dir="ltr">No restrictions</span>).</p>
-    </div>
-  </div>
+  <p>ذخیره‌ساز باتری Samsung ممکن است هنگام جابه‌جایی بین برنامه‌ها عفاف را متوقف کند یا ببندد. روی آیکون عفاف نگه دارید و <strong>ⓘ</strong> را بزنید (یا به <strong>Settings ← Apps ← Afaaf</strong> بروید)، سپس اجازهٔ مصرف باتری بدون محدودیت را بدهید:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>در صفحهٔ <strong>اطلاعات برنامه (App info)</strong> مربوط به عفاف، روی <strong>باتری (Battery)</strong> بزنید.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="صفحهٔ App info عفاف در Samsung با برجسته شدن Battery" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>گزینهٔ <strong>بدون محدودیت (Unrestricted)</strong> را انتخاب کنید.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="صفحهٔ Battery عفاف در Samsung با برجسته شدن Unrestricted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>۴. انتخاب «کل صفحه» هنگام شروع</h2>
-  <p>وقتی «شروع» را می‌زنید و پنجره اشتراک‌گذاری اندروید باز می‌شود، به‌جای یک برنامه، گزینه <strong>«کل صفحه»</strong> (<span dir="ltr">Entire screen</span>) را انتخاب کنید تا عفاف هنگام جابه‌جایی بین برنامه‌ها فعال بماند.</p>
+  <h2>۴. انتخاب «Share entire screen» هنگام شروع</h2>
+  <p>وقتی دکمهٔ شروع (Start) را می‌زنید و Android می‌پرسد چه چیزی به اشتراک گذاشته شود، روی منوی بازشو بزنید (به‌صورت پیش‌فرض روی <strong>Share one app</strong> است) و <strong>Share entire screen</strong> (اشتراک‌گذاری کل صفحه) را انتخاب کنید تا عفاف هنگام جابه‌جایی بین برنامه‌ها فعال بماند.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="پنجرهٔ اشتراک‌گذاری صفحه در Android 16 با برجسته شدن Share entire screen" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Panduan pengaturan &amp; tips Afaaf</title>
-<meta name="description" content="Pengaturan Android opsional agar Afaaf berjalan lebih lancar: tetap aktif setelah layar dikunci, volume headphone Bluetooth lebih halus, baterai tanpa batasan, dan bagikan seluruh layar.">
+<meta name="description" content="Panduan pengaturan bergambar Samsung Galaxy (One UI / Android 16) untuk Afaaf: tetap berjalan setelah ponsel dikunci, pengaturan volume absolut Bluetooth yang wajib untuk Filter Musik, baterai latar belakang tanpa batasan, dan berbagi seluruh layar.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Panduan pengaturan &amp; tips</h1>
-<p class="date">Terakhir diperbarui: 14 Desember 2026</p>
+<p class="date">Terakhir diperbarui: 25 Desember 2026</p>
 
-<p>Pengaturan ponsel opsional agar Afaaf berjalan lebih lancar di Android. Pilih yang Anda perlukan — tidak ada yang wajib untuk mulai memfilter.</p>
+<p>Langkah demi langkah pengaturan ponsel untuk memaksimalkan Afaaf. Pilih bagian yang Anda perlukan.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Semua langkah dan tangkapan layar di bawah ini diambil langsung dari Samsung Galaxy S22 dengan Android 16 (One UI 8.0). Jika Anda menggunakan ponsel non-Samsung — seperti OnePlus, Huawei, Xiaomi, atau Google Pixel — silakan cari pengaturan dengan nama serupa di aplikasi Pengaturan ponsel Anda; nama menu yang persis dapat berbeda menurut merek.</p>
+</div>
 
 <nav class="toc" aria-label="Di halaman ini">
-  <a href="#lock">Aktif saat dikunci</a>
-  <a href="#bluetooth">Volume Bluetooth</a>
+  <a href="#lock">Tetap aktif setelah dikunci</a>
+  <a href="#bluetooth">Headset Bluetooth</a>
   <a href="#battery">Baterai latar belakang</a>
   <a href="#entire-screen">Seluruh layar</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Menjaga Afaaf tetap berjalan setelah ponsel dikunci</h2>
-  <p>Secara bawaan, Android menghentikan berbagi layar saat ponsel dikunci atau saat membuka layar terlindungi. Di Android 15 ke atas, opsi pengembang bawaan menjaga berbagi layar tetap aktif.</p>
+  <p>Android biasanya menghentikan berbagi layar saat Anda mengunci ponsel atau membuka layar yang dilindungi. Mengaktifkan opsi pengembang bawaan membuat berbagi layar tetap aktif saat ponsel dikunci dan dibuka kembali.</p>
 
-  <h3>Langkah 1: Aktifkan Opsi pengembang</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Pengaturan → Tentang ponsel → Informasi perangkat lunak → ketuk <strong>Nomor versi</strong> (Build number) 7 kali.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Setelan → Tentang ponsel → ketuk <strong>Nomor build</strong> 7 kali.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Pengaturan → Tentang perangkat → Versi → ketuk <strong>Nomor versi</strong> 7 kali.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Setelan → Tentang telepon → ketuk <strong>Versi OS</strong> (atau <strong>Versi MIUI</strong>) 7 kali.</p>
-    </div>
+  <div class="prereq">
+    <h3>Pertama: aktifkan opsi pengembang (Developer options)</h3>
+    <p>Anda hanya perlu melakukan ini satu kali di ponsel Anda.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Buka <strong>Pengaturan (Settings)</strong>, gulir ke paling bawah, lalu ketuk <strong>Tentang ponsel (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Settings Samsung digulir ke paling bawah dengan About phone disorot" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Ketuk <strong>Informasi perangkat lunak (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Layar About phone dengan Software information disorot" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Ketuk <strong>Nomor versi (Build number)</strong> <strong>7 kali</strong> (masukkan PIN jika diminta) hingga muncul “Developer mode has been turned on” (Mode pengembang telah diaktifkan).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Layar Software information dengan Build number disorot" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>Langkah 2: Aktifkan “Disable screen share protections”</h3>
-  <p>Buka <strong>Opsi pengembang</strong> (Samsung: Pengaturan → Pilihan pengembang; Pixel: Setelan → Sistem → Opsi developer; OnePlus &amp; Xiaomi: Pengaturan → Pengaturan tambahan → Opsi pengembang) lalu aktifkan <strong>Disable screen share protections</strong> (Nonaktifkan perlindungan berbagi layar).</p>
+  <h3>Lalu: aktifkan “Turn off screen share protections”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Kembali ke bagian bawah <strong>Settings</strong> lalu ketuk <strong>Developer options</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Settings Samsung digulir ke paling bawah dengan Developer options disorot" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Gulir ke bawah di dalam <strong>Developer options</strong> lalu aktifkan <strong>Turn off screen share protections</strong> (matikan perlindungan berbagi layar).</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options dengan Turn off screen share protections disorot" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Konsekuensi:</strong> Android tidak lagi menyembunyikan kode OTP, kolom kata sandi, dan layar perbankan secara otomatis saat berbagi layar aktif, jadi jeda Afaaf saat memasukkan data sensitif jika diinginkan.</p>
+    <p><strong>Konsekuensi:</strong> Android akan berhenti menyembunyikan layar sensitif secara otomatis (seperti OTP, kolom kata sandi, atau aplikasi perbankan) selama berbagi layar; jadi jeda Afaaf saat memasukkan data sensitif jika Anda lebih suka demikian.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Volume headphone Bluetooth yang lebih halus</h2>
-  <p>Jika volume headphone Bluetooth melonjak tidak merata saat Filter musik aktif, matikan sinkronisasi volume atau volume absolut:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Pengaturan → Koneksi → Bluetooth → ⋮ (Pengaturan lanjutan) → matikan <strong>Sinkronisasi volume media</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Setelan → Sistem → Opsi developer → aktifkan <strong>Nonaktifkan volume absolut</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Pengaturan → Bluetooth → matikan <strong>Sinkronisasi volume media</strong> (atau Opsi pengembang → aktifkan <strong>Nonaktifkan volume absolut</strong>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Setelan → Bluetooth → pengaturan perangkat → matikan <strong>Volume absolut</strong> (atau Opsi pengembang → aktifkan <strong>Nonaktifkan volume absolut</strong>).</p>
-    </div>
+  <h2>2. Menggunakan headset Bluetooth dengan Filter Musik (Music Filter)</h2>
+
+  <div class="req-note">
+    <p><strong>Wajib untuk headset &amp; earbud Bluetooth:</strong> Volume absolut Bluetooth <strong>wajib</strong> dimatikan agar headphone Bluetooth bisa berfungsi dengan Filter Musik Afaaf sama sekali. Tanpa pengaturan ini, membisukan volume media aplikasi sumber juga akan membisukan headset Bluetooth Anda sehingga audio yang sudah difilter oleh Afaaf tidak dapat terdengar.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Pertama: aktifkan opsi pengembang (Developer options)</h3>
+    <p>Lewati kotak ini jika Anda sudah mengaktifkan Developer options di bagian 1.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Buka <strong>Pengaturan (Settings)</strong>, gulir ke paling bawah, lalu ketuk <strong>Tentang ponsel (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Settings Samsung digulir ke paling bawah dengan About phone disorot" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Ketuk <strong>Informasi perangkat lunak (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Layar About phone dengan Software information disorot" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Ketuk <strong>Nomor versi (Build number)</strong> <strong>7 kali</strong> (masukkan PIN jika diminta) hingga muncul “Developer mode has been turned on” (Mode pengembang telah diaktifkan).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Layar Software information dengan Build number disorot" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Lalu: aktifkan “Disable absolute volume”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Kembali ke bagian bawah <strong>Settings</strong> lalu ketuk <strong>Developer options</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Settings Samsung digulir ke paling bawah dengan Developer options disorot" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Gulir ke bawah di dalam <strong>Developer options</strong> lalu aktifkan <strong>Disable absolute volume</strong> (nonaktifkan volume absolut), kemudian putuskan dan sambungkan kembali headset Bluetooth Anda agar perubahan berlaku.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options dengan Disable absolute volume disorot" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Menjaga Afaaf tetap berjalan di latar belakang</h2>
-  <p>Penghemat baterai ponsel dapat menutup Afaaf saat Anda berpindah aplikasi. Tekan lama ikon Afaaf, buka <strong>Info aplikasi</strong>, lalu atur baterai tanpa batasan:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Info aplikasi → Baterai → <strong>Tidak dibatasi</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Info aplikasi → Penggunaan baterai aplikasi → Izinkan penggunaan latar belakang → <strong>Tidak dibatasi</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Info aplikasi → Penggunaan baterai → aktifkan <strong>Izinkan aktivitas latar belakang</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Info aplikasi → Penghemat baterai → <strong>Tidak ada pembatasan</strong>.</p>
-    </div>
-  </div>
+  <p>Penghemat baterai Samsung dapat menjeda atau menutup Afaaf saat Anda berpindah aplikasi. Tekan lama ikon Afaaf lalu ketuk <strong>ⓘ</strong> (atau buka <strong>Settings → Apps → Afaaf</strong>), kemudian izinkan penggunaan baterai tanpa batasan:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Di layar <strong>Info aplikasi (App info)</strong> Afaaf, ketuk <strong>Baterai (Battery)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Layar App info Afaaf di Samsung dengan Battery disorot" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Pilih <strong>Tidak dibatasi (Unrestricted)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Layar Battery Afaaf di Samsung dengan Unrestricted disorot" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Pilih “Seluruh layar” saat memulai</h2>
-  <p>Saat Anda menekan Mulai dan Android menampilkan dialog berbagi, pilih <strong>“Seluruh layar”</strong> (bukan satu aplikasi) agar Afaaf tetap aktif saat berpindah aplikasi.</p>
+  <h2>4. Pilih “Share entire screen” saat memulai</h2>
+  <p>Saat Anda menekan Mulai (Start) dan Android menanyakan apa yang akan dibagikan, ketuk menu tarik-turun (default-nya <strong>Share one app</strong>) dan pilih <strong>Share entire screen</strong> (bagikan seluruh layar) agar Afaaf tetap aktif saat Anda berpindah aplikasi.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Dialog berbagi layar Android 16 dengan Share entire screen disorot" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

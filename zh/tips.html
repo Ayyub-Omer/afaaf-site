@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afaaf 设置指南与提示</title>
-<meta name="description" content="让 Afaaf 在 Android 上更顺畅的可选设置：锁屏后保持运行、更顺滑的蓝牙耳机音量、后台电池无限制以及共享整个屏幕。">
+<meta name="description" content="附带截图的 Samsung Galaxy（One UI / Android 16）Afaaf 设置指南：锁屏后保持运行、音乐过滤必需的蓝牙绝对音量设置、后台电池不受限制以及共享整个屏幕。">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>设置指南与提示</h1>
-<p class="date">最后更新：2026年12月14日</p>
+<p class="date">最后更新：2026年12月25日</p>
 
-<p>以下为可选的手机设置，可让 Afaaf 在 Android 上运行更顺畅。按需选择即可，开始过滤并不强制要求这些设置。</p>
+<p>分步手机设置，帮助您充分发挥 Afaaf 的效果。按需选择所需章节即可。</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy（One UI 8 / Android 16）：</strong> 以下所有步骤和截图均直接取自运行 Android 16（One UI 8.0）的 Samsung Galaxy S22。如果您使用的是非三星手机——例如 OnePlus、Huawei、Xiaomi 或 Google Pixel——请在手机的“设置”（<strong>Settings</strong>）应用中查找名称相近的选项；具体菜单名称因品牌而异。</p>
+</div>
 
 <nav class="toc" aria-label="本页目录">
   <a href="#lock">锁屏后保持运行</a>
-  <a href="#bluetooth">蓝牙耳机音量</a>
+  <a href="#bluetooth">蓝牙耳机</a>
   <a href="#battery">后台电池设置</a>
-  <a href="#entire-screen">选择整个屏幕</a>
+  <a href="#entire-screen">共享整个屏幕</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. 锁屏后保持 Afaaf 运行</h2>
-  <p>默认情况下，锁屏或切换到受保护界面时，Android 会结束屏幕共享。在 Android 15 及更新版本中，系统内置的开发者选项可让屏幕共享保持开启。</p>
+  <p>通常情况下，锁屏或打开受保护页面时，Android 会结束屏幕共享。开启系统内置的开发者选项后，即使锁屏再解锁，屏幕共享也会保持激活状态。</p>
 
-  <h3>第 1 步：开启开发者选项</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>设置 → 关于手机 → 软件信息 → 连续点击<strong>版本号</strong> 7 次。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>设置 → 关于手机 → 连续点击<strong>版本号</strong> 7 次。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>设置 → 关于本机 → 版本信息 → 连续点击<strong>版本号</strong> 7 次。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>设置 → 我的设备 → 连续点击<strong>操作系统版本</strong>（或 <strong>MIUI 版本</strong>）7 次。</p>
-    </div>
+  <div class="prereq">
+    <h3>第一步：开启开发者选项（Developer options）</h3>
+    <p>每台手机只需操作一次。</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>打开<strong>设置</strong>（<strong>Settings</strong>），滑动到最底部，然后点按<strong>关于手机</strong>（<strong>About phone</strong>）。</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="滚动到底部的三星 Settings 界面，高亮显示 About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>点按<strong>软件信息</strong>（<strong>Software information</strong>）。</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 界面，高亮显示 Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>连续点按<strong>版本号</strong>（<strong>Build number</strong>）<strong>7 次</strong>（如有提示请输入 PIN 码），直到看到“Developer mode has been turned on”提示。</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 界面，高亮显示 Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>第 2 步：开启“停用屏幕共享保护”</h3>
-  <p>打开<strong>开发者选项</strong>（三星：设置 → 开发者选项；Pixel：设置 → 系统 → 开发者选项；一加与小米：设置 → 更多设置 → 开发者选项），开启<strong>停用屏幕共享保护</strong>（Disable screen share protections）。</p>
+  <h3>第二步：开启“Turn off screen share protections”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>返回<strong>设置</strong>（<strong>Settings</strong>）最底部，点按<strong>开发者选项</strong>（<strong>Developer options</strong>）。</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="滚动到底部的三星 Settings 界面，高亮显示 Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>在 <strong>Developer options</strong> 中向下滚动，开启 <strong>Turn off screen share protections</strong>（关闭屏幕共享保护）。</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options 界面，高亮显示 Turn off screen share protections" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>权衡说明：</strong> 开启后，屏幕共享期间 Android 将不再自动隐藏验证码（OTP）、密码输入框或银行界面；输入敏感信息时，如有需要可先暂停 Afaaf。</p>
+    <p><strong>权衡说明：</strong> 屏幕共享期间，Android 将不再自动隐藏敏感页面（例如验证码 OTP、密码输入框或银行应用）；如需输入敏感信息，您可以先暂停 Afaaf。</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. 更顺滑的蓝牙耳机音量控制</h2>
-  <p>若开启音乐过滤时蓝牙耳机音量跳变不均匀，请关闭绝对音量或媒体音量同步：</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>设置 → 连接 → 蓝牙 → ⋮（高级设置） → 关闭<strong>媒体音量同步</strong>。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>设置 → 系统 → 开发者选项 → 开启<strong>停用绝对音量功能</strong>。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>设置 → 蓝牙 → 关闭<strong>媒体音量同步</strong>（或开发者选项 → 开启<strong>停用绝对音量功能</strong>）。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>设置 → 蓝牙 → 耳机设备设置 → 关闭<strong>绝对音量</strong>（或开发者选项 → 开启<strong>停用绝对音量功能</strong>）。</p>
-    </div>
+  <h2>2. 搭配音乐过滤器使用蓝牙耳机</h2>
+
+  <div class="req-note">
+    <p><strong>蓝牙耳机和耳塞必选设置：</strong> <strong>必须</strong>关闭蓝牙绝对音量，蓝牙耳机才能配合 Afaaf 的音乐过滤器正常使用。否则，将源应用的媒体音量静音时也会同时将您的蓝牙耳机静音，导致无法听到 Afaaf 过滤后的音频。</p>
   </div>
+
+  <div class="prereq">
+    <h3>第一步：开启开发者选项（Developer options）</h3>
+    <p>如果您已在第 1 节中开启了开发者选项，可跳过此框。</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>打开<strong>设置</strong>（<strong>Settings</strong>），滑动到最底部，然后点按<strong>关于手机</strong>（<strong>About phone</strong>）。</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="滚动到底部的三星 Settings 界面，高亮显示 About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>点按<strong>软件信息</strong>（<strong>Software information</strong>）。</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone 界面，高亮显示 Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>连续点按<strong>版本号</strong>（<strong>Build number</strong>）<strong>7 次</strong>（如有提示请输入 PIN 码），直到看到“Developer mode has been turned on”提示。</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information 界面，高亮显示 Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>第二步：开启“Disable absolute volume”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>返回<strong>设置</strong>（<strong>Settings</strong>）最底部，点按<strong>开发者选项</strong>（<strong>Developer options</strong>）。</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="滚动到底部的三星 Settings 界面，高亮显示 Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>在 <strong>Developer options</strong> 中向下滚动，开启 <strong>Disable absolute volume</strong>（停用绝对音量功能），然后断开并重新连接您的蓝牙耳机，以使更改生效。</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options 界面，高亮显示 Disable absolute volume" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. 保持 Afaaf 在后台运行</h2>
-  <p>手机省电策略可能会在切换应用时关闭 Afaaf。长按 Afaaf 图标，进入<strong>应用信息</strong>并将电池设为无限制：</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>应用信息 → 电池 → <strong>不受限制</strong>。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>应用信息 → 应用电池用量 → 允许后台使用 → <strong>不受限制</strong>。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>应用信息 → 耗电管理 → 开启<strong>允许后台运行</strong>。</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>应用信息 → 省电策略 → <strong>无限制</strong>。</p>
-    </div>
-  </div>
+  <p>三星的省电功能可能会在您切换应用时暂停或关闭 Afaaf。长按 Afaaf 图标并点按 <strong>ⓘ</strong>（或打开 <strong>Settings → Apps → Afaaf</strong>），然后允许不受限制的电池使用：</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>在 Afaaf 的<strong>应用信息</strong>（<strong>App info</strong>）界面中，点按<strong>电池</strong>（<strong>Battery</strong>）。</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="三星 Afaaf App info 界面，高亮显示 Battery" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>选择<strong>不受限制</strong>（<strong>Unrestricted</strong>）。</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="三星 Afaaf Battery 界面，高亮显示 Unrestricted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. 开始时选择“整个屏幕”</h2>
-  <p>点击“开始”后，在 Android 弹出的共享窗口中选择<strong>“整个屏幕”</strong>（而不是单个应用），这样在切换应用时 Afaaf 也能持续生效。</p>
+  <h2>4. 开始时选择“Share entire screen”</h2>
+  <p>点击“开始”后，当 Android 询问要共享什么内容时，点按下拉菜单（默认为 <strong>Share one app</strong>），然后选择 <strong>Share entire screen</strong>（共享整个屏幕），这样在切换应用时 Afaaf 也会保持运行。</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 16 屏幕共享对话框，高亮显示 Share entire screen" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

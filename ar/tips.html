@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>دليل إعداد عفاف والنصائح</title>
-<meta name="description" content="إعدادات اختيارية لأندرويد تجعل عفاف أكثر سلاسة: البقاء قيد التشغيل بعد قفل الهاتف، تنعيم مستوى صوت سماعات البلوتوث، إزالة قيود البطارية، ومشاركة الشاشة بأكملها.">
+<meta name="description" content="دليل إعداد عفاف بالصور لهواتف Samsung Galaxy (One UI / Android 16): البقاء قيد التشغيل بعد قفل الهاتف، إعداد مستوى الصوت المطلق المطلوب لسماعات البلوتوث مع مرشح الموسيقى، بطارية الخلفية غير المقيدة، ومشاركة الشاشة بأكملها.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">عفاف</a></p>
 <h1>دليل الإعداد والنصائح</h1>
-<p class="date">آخر تحديث: 14 ديسمبر 2026</p>
+<p class="date">آخر تحديث: 25 ديسمبر 2026</p>
 
-<p>إعدادات اختيارية في الهاتف تجعل عفاف يعمل بسلاسة أكبر على أندرويد. اختر ما يناسبك منها — لا يلزم أيٌّ منها لبدء التصفية.</p>
+<p>خطوات إعداد الهاتف للاستفادة القصوى من عفاف. اختر الأقسام التي تحتاجها.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> جميع الخطوات ولقطات الشاشة أدناه مأخوذة مباشرة من هاتف Samsung Galaxy S22 يعمل بنظام Android 16 (One UI 8.0). إذا كنت تستخدم هاتفًا غير Samsung — مثل OnePlus أو Huawei أو Xiaomi أو Google Pixel — يُرجى البحث عن إعدادات مشابهة في تطبيق الإعدادات بهاتفك؛ فقد تختلف أسماء القوائم الدقيقة حسب الشركة المصنّعة.</p>
+</div>
 
 <nav class="toc" aria-label="في هذه الصفحة">
   <a href="#lock">البقاء بعد القفل</a>
-  <a href="#bluetooth">صوت البلوتوث</a>
+  <a href="#bluetooth">سماعات البلوتوث</a>
   <a href="#battery">بطارية الخلفية</a>
   <a href="#entire-screen">الشاشة بأكملها</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. إبقاء عفاف يعمل بعد قفل الهاتف</h2>
-  <p>يوقف أندرويد مشاركة الشاشة عادةً عند قفل الهاتف أو فتح شاشات محمية. في أندرويد 15 والأحدث، يتيح خيار مدمج في خيارات المطوّرين إبقاء مشاركة الشاشة نشطة.</p>
+  <p>يُنهي Android مشاركة الشاشة عادةً عند قفل الهاتف أو فتح شاشة محمية. يؤدي تفعيل أحد خيارات المطوّر المدمجة إلى إبقاء مشاركة الشاشة نشطة عند القفل وفتحه.</p>
 
-  <h3>الخطوة 1: تفعيل خيارات المطوّرين</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>الإعدادات ← حول الهاتف ← معلومات البرنامج ← اضغط على <strong>رقم الإصدار</strong> 7 مرات.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>الإعدادات ← حول الهاتف ← اضغط على <strong>رقم الإصدار</strong> 7 مرات.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>الإعدادات ← حول الجهاز ← الإصدار ← اضغط على <strong>رقم الإصدار</strong> 7 مرات.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>الإعدادات ← حول الهاتف ← اضغط على <strong>إصدار النظام</strong> (أو <strong>إصدار MIUI</strong>) 7 مرات.</p>
-    </div>
+  <div class="prereq">
+    <h3>أولًا: فعّل خيارات المطوّر (Developer options)</h3>
+    <p>تحتاج إلى فعل هذا مرة واحدة فقط على هاتفك.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>افتح <strong>الإعدادات (Settings)</strong>، ومرّر إلى الأسفل، ثم اضغط على <strong>حول الهاتف (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="إعدادات Samsung مع التمرير إلى الأسفل وإبراز About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>اضغط على <strong>معلومات البرنامج (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="شاشة About phone مع إبراز Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>اضغط على <strong>رقم الإصدار (Build number)</strong> <strong>7 مرات</strong> (وأدخل رمز PIN إذا طُلب منك) حتى تظهر رسالة «تم تفعيل وضع المطوّر» (Developer mode has been turned on).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="شاشة Software information مع إبراز Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>الخطوة 2: تفعيل «تعطيل حمايات مشاركة الشاشة»</h3>
-  <p>افتح <strong>خيارات المطوّرين</strong> (سامسونج: الإعدادات ← خيارات المطوّرين؛ بكسل: الإعدادات ← النظام ← خيارات المطوّرين؛ ون بلس وشاومي: الإعدادات ← الإعدادات الإضافية ← خيارات المطوّرين)، ثم فعّل <strong>تعطيل حمايات مشاركة الشاشة</strong> (<span dir="ltr">Disable screen share protections</span>).</p>
+  <h3>بعد ذلك: فعّل «Turn off screen share protections»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>ارجع إلى أسفل <strong>الإعدادات (Settings)</strong> واضغط على <strong>خيارات المطوّر (Developer options)</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="إعدادات Samsung مع التمرير إلى الأسفل وإبراز Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>مرّر للأسفل داخل <strong>خيارات المطوّر (Developer options)</strong> وفعّل <strong>إيقاف حمايات مشاركة الشاشة (Turn off screen share protections)</strong>.</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="شاشة Developer options مع إبراز Turn off screen share protections" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>تنبيه مهم:</strong> سيتوقف أندرويد عن إخفاء رموز التحقق وحقول كلمات المرور وشاشات البنوك تلقائيًا أثناء مشاركة الشاشة، لذا أوقف عفاف مؤقتًا عند إدخال بيانات حساسة إن فضّلت ذلك.</p>
+    <p><strong>ملاحظة مهمّة (المقايضة):</strong> سيتوقف Android عن إخفاء الشاشات الحساسة تلقائيًا (مثل رموز التحقق OTP، وحقول كلمات المرور، أو تطبيقات البنوك) أثناء مشاركة الشاشة، لذا أوقف عفاف مؤقتًا عند إدخال البيانات الحساسة إذا كنت تفضّل ذلك.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. تحكّم أكثر سلاسة في صوت سماعات البلوتوث</h2>
-  <p>إذا قفز مستوى صوت سماعات البلوتوث بشكل غير منتظم أثناء تشغيل حجب الموسيقى، فأوقف مزامنة الصوت أو مستوى الصوت المطلق:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>الإعدادات ← الاتصالات ← البلوتوث ← ⋮ (الإعدادات المتقدمة) ← أوقف <strong>مزامنة مستوى صوت الوسائط</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>الإعدادات ← النظام ← خيارات المطوّرين ← فعّل <strong>تعطيل مستوى الصوت المطلق</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>الإعدادات ← البلوتوث ← أوقف <strong>مزامنة مستوى صوت الوسائط</strong> (أو خيارات المطوّرين ← فعّل <strong>تعطيل مستوى الصوت المطلق</strong>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>الإعدادات ← البلوتوث ← إعدادات الجهاز ← أوقف <strong>مستوى الصوت المطلق</strong> (أو خيارات المطوّرين ← فعّل <strong>تعطيل مستوى الصوت المطلق</strong>).</p>
-    </div>
+  <h2>2. استخدام سماعات البلوتوث مع مرشح الموسيقى (Music Filter)</h2>
+
+  <div class="req-note">
+    <p><strong>مطلوب لسماعات الرأس وسماعات الأذن عبر البلوتوث:</strong> <strong>يجب</strong> إيقاف مستوى الصوت المطلق للبلوتوث (Bluetooth absolute volume) حتى تعمل سماعات البلوتوث مع مرشح الموسيقى في عفاف على الإطلاق. من دونه، يؤدي كتم صوت الوسائط في التطبيق الأصلي إلى كتم سماعة البلوتوث أيضًا، فلا يمكن سماع الصوت المُرشَّح من عفاف.</p>
   </div>
+
+  <div class="prereq">
+    <h3>أولًا: فعّل خيارات المطوّر (Developer options)</h3>
+    <p>تخطَّ هذا المربع إذا كنت قد فعّلت خيارات المطوّر بالفعل في القسم 1.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>افتح <strong>الإعدادات (Settings)</strong>، ومرّر إلى الأسفل، ثم اضغط على <strong>حول الهاتف (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="إعدادات Samsung مع التمرير إلى الأسفل وإبراز About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>اضغط على <strong>معلومات البرنامج (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="شاشة About phone مع إبراز Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>اضغط على <strong>رقم الإصدار (Build number)</strong> <strong>7 مرات</strong> (وأدخل رمز PIN إذا طُلب منك) حتى تظهر رسالة «تم تفعيل وضع المطوّر» (Developer mode has been turned on).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="شاشة Software information مع إبراز Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>بعد ذلك: فعّل «Disable absolute volume»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>ارجع إلى أسفل <strong>الإعدادات (Settings)</strong> واضغط على <strong>خيارات المطوّر (Developer options)</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="إعدادات Samsung مع التمرير إلى الأسفل وإبراز Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>مرّر للأسفل داخل <strong>خيارات المطوّر (Developer options)</strong> وفعّل <strong>تعطيل مستوى الصوت المطلق (Disable absolute volume)</strong>، ثم افصل سماعة البلوتوث وأعد توصيلها ليصبح التغيير نافذًا.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="شاشة Developer options مع إبراز Disable absolute volume" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. إبقاء عفاف يعمل في الخلفية</h2>
-  <p>قد تغلق أدوات توفير البطارية تطبيق عفاف أثناء التنقل بين التطبيقات. اضغط مطولًا على أيقونة عفاف وافتح <strong>معلومات التطبيق</strong>، ثم اضبط البطارية على غير مقيّد:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>معلومات التطبيق ← البطارية ← <strong>غير مقيّد</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>معلومات التطبيق ← استخدام بطارية التطبيق ← السماح بالاستخدام في الخلفية ← <strong>غير مقيّد</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>معلومات التطبيق ← استخدام البطارية ← فعّل <strong>السماح بالنشاط في الخلفية</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>معلومات التطبيق ← موفّر البطارية ← <strong>بدون قيود</strong>.</p>
-    </div>
-  </div>
+  <p>قد يقوم موفّر البطارية في Samsung بإيقاف عفاف مؤقتًا أو إغلاقه أثناء التنقل بين التطبيقات. اضغط مطوّلًا على أيقونة عفاف واضغط على <strong>ⓘ</strong> (أو افتح <strong>الإعدادات (Settings) ← التطبيقات (Apps) ← عفاف (Afaaf)</strong>)، ثم اسمح باستخدام البطارية دون قيود:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>في شاشة <strong>معلومات التطبيق (App info)</strong> الخاصة بعفاف، اضغط على <strong>البطارية (Battery)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="شاشة App info لتطبيق عفاف على Samsung مع إبراز Battery" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>اختر <strong>غير مقيد (Unrestricted)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="شاشة Battery لتطبيق عفاف على Samsung مع إبراز Unrestricted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. اختيار «الشاشة بأكملها» عند البدء</h2>
-  <p>عندما تضغط «ابدأ» وتظهر نافذة مشاركة الشاشة في أندرويد، اختر <strong>«الشاشة بأكملها»</strong> (وليس تطبيقًا واحدًا) ليبقى عفاف نشطًا أثناء تنقلك بين التطبيقات.</p>
+  <h2>4. اختيار «Share entire screen» عند البدء</h2>
+  <p>عند الضغط على زر البدء (Start) ويطلب Android تحديد ما تريد مشاركته، اضغط على القائمة المنسدلة (تكون افتراضيًا على <strong>Share one app</strong> — مشاركة تطبيق واحد) واختر <strong>Share entire screen</strong> (مشاركة الشاشة بأكملها) ليبقى عفاف نشطًا أثناء تنقلك بين التطبيقات.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="نافذة مشاركة الشاشة في Android 16 مع إبراز Share entire screen" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

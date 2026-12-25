@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Afaaf kurulum rehberi ve ipuçları</title>
-<meta name="description" content="Afaaf&#x27;ın Android&#x27;de daha akıcı çalışması için isteğe bağlı ayarlar: kilit sonrası aktif kalma, daha dengeli Bluetooth kulaklık sesi, arka plan pil ayarı ve tüm ekranı paylaşma.">
+<meta name="description" content="Afaaf için ekran görüntülü Samsung Galaxy (One UI / Android 16) kurulum rehberi: telefonu kilitledikten sonra çalışmaya devam etme, Müzik Filtresi için zorunlu Bluetooth mutlak ses ayarı, kısıtlanmamış arka plan pili ve tüm ekranı paylaşma.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Kurulum rehberi ve ipuçları</h1>
-<p class="date">Son güncelleme: 14 Aralık 2026</p>
+<p class="date">Son güncelleme: 25 Aralık 2026</p>
 
-<p>Afaaf'ın Android'de daha akıcı çalışmasını sağlayan isteğe bağlı telefon ayarları. İhtiyacınız olanları seçin — filtrelemeye başlamak için hiçbiri zorunlu değildir.</p>
+<p>Afaaf'tan en iyi şekilde yararlanmak için adım adım telefon ayarları. İhtiyacınız olan bölümleri seçin.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Aşağıdaki tüm adımlar ve ekran görüntüleri doğrudan Android 16 (One UI 8.0) çalıştıran bir Samsung Galaxy S22'den alınmıştır. Samsung dışında bir telefon kullanıyorsanız — örneğin OnePlus, Huawei, Xiaomi veya Google Pixel — lütfen telefonunuzun Ayarlar (<strong>Settings</strong>) uygulamasında benzer adlı seçenekleri arayın; tam menü adları markaya göre değişir.</p>
+</div>
 
 <nav class="toc" aria-label="Bu sayfada">
   <a href="#lock">Kilit sonrası aktif</a>
-  <a href="#bluetooth">Bluetooth sesi</a>
+  <a href="#bluetooth">Bluetooth kulaklıklar</a>
   <a href="#battery">Arka plan pili</a>
   <a href="#entire-screen">Tüm ekran</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Telefonu kilitledikten sonra Afaaf'ı açık tutma</h2>
-  <p>Android normalde telefonu kilitlediğinizde veya korumalı ekranlara geçtiğinizde ekran paylaşımını sonlandırır. Android 15 ve sonrasında Geliştirici seçeneklerindeki yerleşik ayar ekran paylaşımını aktif tutar.</p>
+  <p>Android normalde telefonu kilitlediğinizde veya korumalı bir ekran açtığınızda ekran paylaşımını sonlandırır. Yerleşik bir Geliştirici seçeneğini açmak, ekranı kilitleyip açtığınızda da ekran paylaşımını etkin tutar.</p>
 
-  <h3>Adım 1: Geliştirici seçeneklerini açın</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Ayarlar → Telefon hakkında → Yazılım bilgileri → <strong>Yapım numarası</strong> üzerine 7 kez dokunun.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Ayarlar → Telefon hakkında → <strong>Derleme numarası</strong> üzerine 7 kez dokunun.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Ayarlar → Cihaz hakkında → Sürüm → <strong>Sürüm numarası</strong> üzerine 7 kez dokunun.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Ayarlar → Telefon hakkında → <strong>OS sürümü</strong> (veya <strong>MIUI sürümü</strong>) üzerine 7 kez dokunun.</p>
-    </div>
+  <div class="prereq">
+    <h3>Önce: Geliştirici seçeneklerini (Developer options) açın</h3>
+    <p>Bunu telefonunuzda yalnızca bir kez yapmanız gerekir.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> (Ayarlar) uygulamasını açın, en alta kaydırın ve <strong>About phone</strong> (Telefon hakkında) öğesine dokunun.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> (Yazılım bilgileri) öğesine dokunun.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>“Developer mode has been turned on” mesajını görene kadar <strong>Build number</strong> (Yapım numarası) üzerine <strong>7 kez</strong> dokunun (istenirse PIN'inizi girin).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>Adım 2: “Ekran paylaşımı korumalarını devre dışı bırak” ayarını açın</h3>
-  <p><strong>Geliştirici seçenekleri</strong> menüsünü açın (Samsung: Ayarlar → Geliştirici seçenekleri; Pixel: Ayarlar → Sistem → Geliştirici seçenekleri; OnePlus ve Xiaomi: Ayarlar → Ek ayarlar → Geliştirici seçenekleri) ve <strong>Ekran paylaşımı korumalarını devre dışı bırak</strong> (<em>Disable screen share protections</em>) seçeneğini açın.</p>
+  <h3>Ardından: “Turn off screen share protections” ayarını açın</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> (Ayarlar) ekranının en altına geri dönün ve <strong>Developer options</strong> (Geliştirici seçenekleri) öğesine dokunun.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> içinde aşağı kaydırın ve <strong>Turn off screen share protections</strong> (Ekran paylaşımı korumalarını kapat) ayarını açın.</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options ekranında Turn off screen share protections vurgulanmış" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Önemli not:</strong> Ekran paylaşımı açıkken Android artık tek kullanımlık şifreleri (OTP), parola alanlarını ve bankacılık ekranlarını otomatik gizlemez; isterseniz hassas bilgi girerken Afaaf'ı geçici olarak duraklatın.</p>
+    <p><strong>Dikkat (Denge):</strong> Android, ekran paylaşımı sırasında hassas ekranları (örneğin OTP kodları, parola alanları veya bankacılık uygulamaları) otomatik olarak gizlemeyi bırakacaktır; isterseniz hassas bilgi girerken Afaaf'ı duraklatın.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Daha dengeli Bluetooth kulaklık sesi</h2>
-  <p>Müzik filtresi açıkken Bluetooth kulaklık ses düzeyi dengesiz atlıyorsa mutlak sesi veya medya sesi eşitlemesini kapatın:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Ayarlar → Bağlantılar → Bluetooth → ⋮ (Gelişmiş ayarlar) → <strong>Medya sesi senkronizasyonu</strong> ayarını kapatın.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Ayarlar → Sistem → Geliştirici seçenekleri → <strong>Mutlak sesi devre dışı bırak</strong> ayarını açın.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Ayarlar → Bluetooth → <strong>Medya sesi senkronizasyonu</strong> ayarını kapatın (veya Geliştirici seçenekleri → <strong>Mutlak sesi devre dışı bırak</strong> açın).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Ayarlar → Bluetooth → cihaz ayarları → <strong>Mutlak ses</strong> ayarını kapatın (veya Geliştirici seçenekleri → <strong>Mutlak sesi devre dışı bırak</strong> açın).</p>
-    </div>
+  <h2>2. Müzik Filtresi ile Bluetooth kulaklık kullanma</h2>
+
+  <div class="req-note">
+    <p><strong>Bluetooth kulaklık ve kulak içi kulaklıklar için zorunlu:</strong> Bluetooth kulaklıkların Afaaf'ın Müzik Filtresi ile hiç çalışabilmesi için Bluetooth mutlak ses (absolute volume) ayarının kapatılması <strong>zorunludur</strong>. Bu ayar yapılmazsa kaynak uygulamanın medya sesini kısmak Bluetooth kulaklığınızı da sessize alır ve Afaaf'ın filtrelediği ses duyulamaz.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Önce: Geliştirici seçeneklerini (Developer options) açın</h3>
+    <p>Geliştirici seçeneklerini 1. bölümde zaten açtıysanız bu kutuyu atlayın.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> (Ayarlar) uygulamasını açın, en alta kaydırın ve <strong>About phone</strong> (Telefon hakkında) öğesine dokunun.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve About phone vurgulanmış" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> (Yazılım bilgileri) öğesine dokunun.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone ekranında Software information vurgulanmış" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>“Developer mode has been turned on” mesajını görene kadar <strong>Build number</strong> (Yapım numarası) üzerine <strong>7 kez</strong> dokunun (istenirse PIN'inizi girin).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information ekranında Build number vurgulanmış" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Ardından: “Disable absolute volume” ayarını açın</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> (Ayarlar) ekranının en altına geri dönün ve <strong>Developer options</strong> (Geliştirici seçenekleri) öğesine dokunun.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings ekranı en alta kaydırılmış ve Developer options vurgulanmış" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> içinde aşağı kaydırın ve <strong>Disable absolute volume</strong> (Mutlak sesi devre dışı bırak) ayarını açın, ardından değişikliğin etkili olması için Bluetooth kulaklığınızın bağlantısını kesip yeniden bağlayın.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options ekranında Disable absolute volume vurgulanmış" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Afaaf'ı arka planda açık tutma</h2>
-  <p>Pil tasarrufu uygulamalar arasında geçerken Afaaf'ı kapatabilir. Afaaf simgesine basılı tutun, <strong>Uygulama bilgisi</strong> ekranını açın ve pil kullanımını kısıtlamasız yapın:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Uygulama bilgisi → Pil → <strong>Kısıtlanmamış</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Uygulama bilgisi → Uygulama pil kullanımı → Arka plan kullanımına izin ver → <strong>Kısıtlanmamış</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Uygulama bilgisi → Pil kullanımı → <strong>Arka plan etkinliğine izin ver</strong> seçeneğini açın.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Uygulama bilgisi → Pil tasarrufu → <strong>Kısıtlama yok</strong>.</p>
-    </div>
-  </div>
+  <p>Samsung'un pil tasarrufu, uygulamalar arasında geçiş yaparken Afaaf'ı duraklatabilir veya kapatabilir. Afaaf simgesine basılı tutun ve <strong>ⓘ</strong> öğesine dokunun (veya <strong>Settings → Apps → Afaaf</strong> yolunu açın), ardından kısıtlanmamış pil kullanımına izin verin:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Afaaf'ın <strong>App info</strong> (Uygulama bilgisi) ekranında <strong>Battery</strong> (Pil) öğesine dokunun.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung'da Afaaf App info ekranı ve vurgulanmış Battery öğesi" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Unrestricted</strong> (Kısıtlanmamış) seçeneğini belirleyin.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung'da Afaaf Battery ekranı ve vurgulanmış Unrestricted seçeneği" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Başlarken “Tüm ekran” seçin</h2>
-  <p>Başlat'a bastığınızda Android paylaşım penceresini gösterdiğinde tek bir uygulama yerine <strong>“Tüm ekran”</strong> seçeneğini seçin; böylece uygulamalar arasında geçerken Afaaf aktif kalır.</p>
+  <h2>4. Başlarken “Share entire screen” seçin</h2>
+  <p>Başlat'a bastığınızda Android neyin paylaşılacağını sorduğunda, açılır menüye (varsayılan olarak <strong>Share one app</strong>) dokunun ve uygulamalar arasında geçerken Afaaf'ın aktif kalması için <strong>Share entire screen</strong> (Tüm ekranı paylaş) seçeneğini belirleyin.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 16 ekran paylaşımı iletişim kutusunda Share entire screen vurgulanmış" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

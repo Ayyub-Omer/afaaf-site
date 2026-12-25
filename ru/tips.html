@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Руководство по настройке и советы Afaaf</title>
-<meta name="description" content="Необязательные настройки Android для более плавной работы Afaaf: работа после блокировки, плавная громкость Bluetooth-наушников, батарея без ограничений и трансляция всего экрана.">
+<meta name="description" content="Руководство по настройке Samsung Galaxy (One UI / Android 16) со скриншотами для Afaaf: работа после блокировки телефона, обязательная настройка абсолютной громкости Bluetooth для Музыкального фильтра, батарея без ограничений в фоне и трансляция всего экрана.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Руководство по настройке и советы</h1>
-<p class="date">Последнее обновление: 14 декабря 2026 г.</p>
+<p class="date">Последнее обновление: 25 декабря 2026 г.</p>
 
-<p>Необязательные настройки телефона, с которыми Afaaf работает на Android ещё плавнее. Используйте только нужные — для начала фильтрации ни одна из них не обязательна.</p>
+<p>Пошаговые настройки телефона, чтобы использовать Afaaf максимально эффективно. Выберите нужные разделы.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Все шаги и скриншоты ниже сделаны непосредственно на Samsung Galaxy S22 с Android 16 (One UI 8.0). Если у вас телефон другой марки — например, OnePlus, Huawei, Xiaomi или Google Pixel — найдите аналогичные пункты в приложении «Настройки» (<strong>Settings</strong>); точные названия меню зависят от производителя.</p>
+</div>
 
 <nav class="toc" aria-label="На этой странице">
   <a href="#lock">После блокировки</a>
-  <a href="#bluetooth">Громкость Bluetooth</a>
+  <a href="#bluetooth">Bluetooth-гарнитуры</a>
   <a href="#battery">Батарея в фоне</a>
   <a href="#entire-screen">Весь экран</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Как не останавливать Afaaf после блокировки телефона</h2>
-  <p>По умолчанию Android завершает трансляцию экрана при блокировке телефона или переходе на защищённые экраны. В Android 15 и новее встроенный параметр для разработчиков позволяет сохранять трансляцию активной.</p>
+  <p>Обычно Android завершает трансляцию экрана, когда вы блокируете телефон или открываете защищённый экран. Включение встроенного параметра для разработчиков позволяет сохранять трансляцию активной при блокировке и разблокировке.</p>
 
-  <h3>Шаг 1: Включите параметры разработчика</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Настройки → Сведения о телефоне → Сведения о ПО → нажмите 7 раз на <strong>Номер сборки</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Настройки → О телефоне → нажмите 7 раз на <strong>Номер сборки</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Настройки → Об устройстве → Версия → нажмите 7 раз на <strong>Номер версии</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Настройки → О телефоне → нажмите 7 раз на <strong>Версия ОС</strong> (или <strong>Версия MIUI</strong>).</p>
-    </div>
+  <div class="prereq">
+    <h3>Сначала: включите параметры разработчика (Developer options)</h3>
+    <p>Это нужно сделать на телефоне только один раз.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Откройте <strong>Settings</strong> (Настройки), прокрутите в самый низ и нажмите <strong>About phone</strong> (Сведения о телефоне).</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Нажмите <strong>Software information</strong> (Сведения о ПО).</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Нажмите <strong>Build number</strong> (Номер сборки) <strong>7 раз</strong> (при запросе введите PIN-код), пока не увидите сообщение «Developer mode has been turned on».</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>Шаг 2: Включите «Отключить защиту при демонстрации экрана»</h3>
-  <p>Откройте <strong>Параметры разработчика</strong> (Samsung: Настройки → Параметры разработчика; Pixel: Настройки → Система → Для разработчиков; OnePlus и Xiaomi: Настройки → Расширенные настройки → Для разработчиков) и включите <strong>Отключить защиту при демонстрации экрана</strong> (<em>Disable screen share protections</em>).</p>
+  <h3>Затем: включите «Turn off screen share protections»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Вернитесь в самый низ <strong>Settings</strong> (Настройки) и нажмите <strong>Developer options</strong> (Параметры разработчика).</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Прокрутите вниз в <strong>Developer options</strong> и включите <strong>Turn off screen share protections</strong> (Отключить защиту при демонстрации экрана).</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Экран Developer options с выделенным переключателем Turn off screen share protections" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Компромисс:</strong> Android перестанет автоматически скрывать одноразовые коды (OTP), поля паролей и экраны банков во время трансляции экрана, поэтому при вводе конфиденциальных данных можно временно поставить Afaaf на паузу.</p>
+    <p><strong>Компромисс:</strong> Android перестанет автоматически скрывать конфиденциальные экраны (например, одноразовые коды OTP, поля паролей или банковские приложения) во время трансляции экрана, поэтому при вводе личных данных при желании поставьте Afaaf на паузу.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Более плавная громкость Bluetooth-наушников</h2>
-  <p>Если при включённом Музыкальном фильтре громкость Bluetooth-наушников скачет неравномерно, отключите абсолютную громкость или синхронизацию громкости:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Настройки → Подключения → Bluetooth → ⋮ (Дополнительные настройки) → отключите <strong>Синхронизация громкости медиа</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Настройки → Система → Для разработчиков → включите <strong>Отключить абсолютный уровень громкости</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Настройки → Bluetooth → отключите <strong>Синхронизация громкости медиа</strong> (или Для разработчиков → включите <strong>Отключить абсолютный уровень громкости</strong>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Настройки → Bluetooth → настройки устройства → отключите <strong>Абсолютный уровень громкости</strong> (или Для разработчиков → включите <strong>Отключить абсолютный уровень громкости</strong>).</p>
-    </div>
+  <h2>2. Использование Bluetooth-гарнитур с Музыкальным фильтром</h2>
+
+  <div class="req-note">
+    <p><strong>Обязательно для Bluetooth-гарнитур и наушников:</strong> абсолютный уровень громкости Bluetooth <strong>необходимо</strong> отключить, чтобы Bluetooth-наушники вообще работали с Музыкальным фильтром Afaaf. Без этого отключение громкости медиа в исходном приложении также приглушает вашу Bluetooth-гарнитуру, и отфильтрованный звук Afaaf не будет слышен.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Сначала: включите параметры разработчика (Developer options)</h3>
+    <p>Пропустите этот блок, если вы уже включили параметры разработчика в разделе 1.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Откройте <strong>Settings</strong> (Настройки), прокрутите в самый низ и нажмите <strong>About phone</strong> (Сведения о телефоне).</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом About phone" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Нажмите <strong>Software information</strong> (Сведения о ПО).</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Экран About phone с выделенным пунктом Software information" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Нажмите <strong>Build number</strong> (Номер сборки) <strong>7 раз</strong> (при запросе введите PIN-код), пока не увидите сообщение «Developer mode has been turned on».</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Экран Software information с выделенным пунктом Build number" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Затем: включите «Disable absolute volume»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Вернитесь в самый низ <strong>Settings</strong> (Настройки) и нажмите <strong>Developer options</strong> (Параметры разработчика).</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Экран Samsung Settings, прокрученный вниз, с выделенным пунктом Developer options" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Прокрутите вниз в <strong>Developer options</strong> и включите <strong>Disable absolute volume</strong> (Отключить абсолютный уровень громкости), затем отключите и заново подключите Bluetooth-гарнитуру, чтобы изменение вступило в силу.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Экран Developer options с выделенным переключателем Disable absolute volume" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Стабильная работа Afaaf в фоновом режиме</h2>
-  <p>Энергосбережение телефона может закрывать Afaaf при переключении приложений. Удерживайте значок Afaaf, откройте <strong>О приложении</strong> и снимите ограничения батареи:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>О приложении → Батарея → <strong>Не ограничено</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>О приложении → Использование батареи приложением → Разрешить работу в фоне → <strong>Без ограничений</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>О приложении → Использование батареи → включите <strong>Разрешить фоновую активность</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>О приложении → Контроль активности → <strong>Нет ограничений</strong>.</p>
-    </div>
-  </div>
+  <p>Энергосбережение Samsung может приостанавливать или закрывать Afaaf при переключении между приложениями. Удерживайте значок Afaaf и нажмите <strong>ⓘ</strong> (или откройте <strong>Settings → Apps → Afaaf</strong>), затем разрешите использование батареи без ограничений:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>На экране <strong>App info</strong> (О приложении) для Afaaf нажмите <strong>Battery</strong> (Батарея).</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Экран App info для Afaaf на Samsung с выделенным пунктом Battery" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Выберите <strong>Unrestricted</strong> (Не ограничено).</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Экран Battery для Afaaf на Samsung с выделенным пунктом Unrestricted" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Выбирайте «Весь экран» при запуске</h2>
-  <p>Когда вы нажимаете «Начать» и появляется окно выбора Android, выберите <strong>«Весь экран»</strong> (а не одно приложение), чтобы Afaaf оставался активным при переключении между приложениями.</p>
+  <h2>4. Выбирайте «Share entire screen» при запуске</h2>
+  <p>Когда вы нажимаете «Начать» и Android спрашивает, чем поделиться, откройте выпадающий список (по умолчанию выбрано <strong>Share one app</strong>) и выберите <strong>Share entire screen</strong> (Весь экран), чтобы Afaaf оставался активным при переключении между приложениями.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Диалог трансляции экрана Android 16 с выделенным пунктом Share entire screen" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

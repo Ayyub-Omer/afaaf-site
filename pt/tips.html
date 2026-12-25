@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guia de configuração e dicas do Afaaf</title>
-<meta name="description" content="Ajustes opcionais do Android para o Afaaf: continuar ativo após bloquear a tela, volume Bluetooth mais suave, bateria sem restrições e compartilhar a tela inteira.">
+<meta name="description" content="Guia de configuração para Samsung Galaxy (One UI / Android 16) com capturas de tela para o Afaaf: continuar ativo após bloquear o celular, configuração obrigatória de volume absoluto Bluetooth para o Filtro de música, bateria irrestrita em segundo plano e compartilhamento da tela inteira.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Guia de configuração e dicas</h1>
-<p class="date">Última atualização: 14 de dezembro de 2026</p>
+<p class="date">Última atualização: 25 de dezembro de 2026</p>
 
-<p>Configurações opcionais do celular para deixar o Afaaf mais fluido no Android. Escolha apenas o que precisar — nenhuma é obrigatória para começar a filtrar.</p>
+<p>Configurações passo a passo do celular para aproveitar ao máximo o Afaaf. Escolha as seções que você precisa.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Todos os passos e capturas de tela abaixo foram tirados diretamente de um Samsung Galaxy S22 executando o Android 16 (One UI 8.0). Se você usa um celular que não seja Samsung — como OnePlus, Huawei, Xiaomi ou Google Pixel — procure configurações com nomes semelhantes no app Configurações (<strong>Settings</strong>) do seu aparelho; os nomes exatos dos menus variam conforme a marca.</p>
+</div>
 
 <nav class="toc" aria-label="Nesta página">
   <a href="#lock">Ativo após bloqueio</a>
-  <a href="#bluetooth">Volume Bluetooth</a>
+  <a href="#bluetooth">Fones Bluetooth</a>
   <a href="#battery">Bateria em segundo plano</a>
   <a href="#entire-screen">Tela inteira</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Manter o Afaaf ativo após bloquear o celular</h2>
-  <p>Por padrão, o Android encerra o compartilhamento de tela quando você bloqueia o celular ou abre telas protegidas. No Android 15 e superiores, uma opção de desenvolvedor mantém o compartilhamento ativo.</p>
+  <p>O Android normalmente encerra o compartilhamento de tela quando você bloqueia o celular ou abre uma tela protegida. Ativar uma opção nativa de desenvolvedor mantém o compartilhamento de tela ativo ao bloquear e desbloquear.</p>
 
-  <h3>Passo 1: Ative as Opções do desenvolvedor</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Configurações → Sobre o telefone → Informações do software → toque 7 vezes em <strong>Número de compilação</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Configurações → Sobre o telefone → toque 7 vezes em <strong>Número da versão</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Configurações → Sobre o dispositivo → Versão → toque 7 vezes em <strong>Número da versão</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Configurações → Sobre o telefone → toque 7 vezes em <strong>Versão do SO</strong> (ou <strong>Versão do MIUI</strong>).</p>
-    </div>
+  <div class="prereq">
+    <h3>Primeiro: ative as opções do desenvolvedor (Developer options)</h3>
+    <p>Você só precisa fazer isso uma vez no celular.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Abra <strong>Settings</strong> (Configurações), role até o final e toque em <strong>About phone</strong> (Sobre o telefone).</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Tela Settings da Samsung rolada até o final com About phone destacado" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Toque em <strong>Software information</strong> (Informações do software).</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Tela About phone com Software information destacado" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Toque em <strong>Build number</strong> (Número de compilação) <strong>7 vezes</strong> (digite seu PIN se solicitado) até ver “Developer mode has been turned on”.</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Tela Software information com Build number destacado" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>Passo 2: Ative “Desativar proteções de compartilhamento de tela”</h3>
-  <p>Abra <strong>Opções do desenvolvedor</strong> (Samsung: Configurações → Opções do desenvolvedor; Pixel: Configurações → Sistema → Opções do desenvolvedor; OnePlus e Xiaomi: Configurações → Configurações adicionais → Opções do desenvolvedor) e ative <strong>Desativar proteções de compartilhamento de tela</strong> (<em>Disable screen share protections</em>).</p>
+  <h3>Depois: ative “Turn off screen share protections”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Volte ao final de <strong>Settings</strong> (Configurações) e toque em <strong>Developer options</strong> (Opções do desenvolvedor).</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Tela Settings da Samsung rolada até o final com Developer options destacado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Role para baixo em <strong>Developer options</strong> e ative <strong>Turn off screen share protections</strong> (Desativar proteções de compartilhamento de tela).</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options mostrando Turn off screen share protections destacado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Contrapartida:</strong> o Android deixará de ocultar automaticamente códigos OTP, campos de senha e telas bancárias enquanto o compartilhamento estiver ativo; pause o Afaaf ao digitar dados sensíveis se preferir.</p>
+    <p><strong>Contrapartida:</strong> o Android deixará de ocultar automaticamente telas sensíveis (como códigos OTP, campos de senha ou aplicativos bancários) durante o compartilhamento de tela; pause o Afaaf ao digitar dados sensíveis, se preferir.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Volume mais suave em fones Bluetooth</h2>
-  <p>Se o volume dos fones Bluetooth der saltos irregulares com o Filtro de música ligado, desative o volume absoluto ou a sincronização de volume:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Configurações → Conexões → Bluetooth → ⋮ (Configurações avançadas) → desative <strong>Sincronização de volume de mídia</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Configurações → Sistema → Opções do desenvolvedor → ative <strong>Desativar volume absoluto</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Configurações → Bluetooth → desative <strong>Sincronização de volume de mídia</strong> (ou Opções do desenvolvedor → ative <strong>Desativar volume absoluto</strong>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Configurações → Bluetooth → configurações do dispositivo → desative <strong>Volume absoluto</strong> (ou Opções do desenvolvedor → ative <strong>Desativar volume absoluto</strong>).</p>
-    </div>
+  <h2>2. Usar fones Bluetooth com o Filtro de música</h2>
+
+  <div class="req-note">
+    <p><strong>Obrigatório para headsets e fones Bluetooth:</strong> o volume absoluto do Bluetooth <strong>precisa</strong> estar desativado para que fones de ouvido Bluetooth funcionem com o Filtro de música do Afaaf. Sem isso, silenciar o volume de mídia do aplicativo de origem também silencia o fone Bluetooth, impedindo que o áudio filtrado do Afaaf seja ouvido.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Primeiro: ative as opções do desenvolvedor (Developer options)</h3>
+    <p>Pule esta caixa se você já ativou as opções do desenvolvedor na seção 1.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Abra <strong>Settings</strong> (Configurações), role até o final e toque em <strong>About phone</strong> (Sobre o telefone).</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Tela Settings da Samsung rolada até o final com About phone destacado" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Toque em <strong>Software information</strong> (Informações do software).</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Tela About phone com Software information destacado" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Toque em <strong>Build number</strong> (Número de compilação) <strong>7 vezes</strong> (digite seu PIN se solicitado) até ver “Developer mode has been turned on”.</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Tela Software information com Build number destacado" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Depois: ative “Disable absolute volume”</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Volte ao final de <strong>Settings</strong> (Configurações) e toque em <strong>Developer options</strong> (Opções do desenvolvedor).</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Tela Settings da Samsung rolada até o final com Developer options destacado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Role para baixo em <strong>Developer options</strong> e ative <strong>Disable absolute volume</strong> (Desativar volume absoluto), depois desconecte e reconecte o fone Bluetooth para que a alteração entre em vigor.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options mostrando Disable absolute volume destacado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Manter o Afaaf ativo em segundo plano</h2>
-  <p>O otimizador de bateria pode fechar o Afaaf ao trocar de app. Pressione e segure o ícone do Afaaf, abra <strong>Informações do app</strong> e libere o uso de bateria:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Informações do app → Bateria → <strong>Não restrito</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Informações do app → Uso de bateria do app → Permitir uso em segundo plano → <strong>Irrestrito</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Informações do app → Uso da bateria → ative <strong>Permitir atividade em segundo plano</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Informações do app → Economia de bateria → <strong>Nenhuma restrição</strong>.</p>
-    </div>
-  </div>
+  <p>A economia de bateria da Samsung pode pausar ou fechar o Afaaf enquanto você alterna entre aplicativos. Pressione e segure o ícone do Afaaf e toque em <strong>ⓘ</strong> (ou abra <strong>Settings → Apps → Afaaf</strong>) e permita o uso irrestrito da bateria:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Na tela <strong>App info</strong> (Informações do app) do Afaaf, toque em <strong>Battery</strong> (Bateria).</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Tela App info do Afaaf na Samsung com Battery destacado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Selecione <strong>Unrestricted</strong> (Não restrito).</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Tela Battery do Afaaf na Samsung com Unrestricted destacado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Escolha “Tela inteira” ao iniciar</h2>
-  <p>Quando tocar em Iniciar e o Android mostrar o diálogo de compartilhamento, escolha <strong>“Tela inteira”</strong> (não um único app) para que o Afaaf continue ativo ao alternar entre aplicativos.</p>
+  <h2>4. Escolha “Share entire screen” ao iniciar</h2>
+  <p>Quando você tocar em Iniciar e o Android perguntar o que compartilhar, toque no menu suspenso (por padrão está em <strong>Share one app</strong>) e escolha <strong>Share entire screen</strong> (Compartilhar a tela inteira) para que o Afaaf continue ativo ao alternar entre aplicativos.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Caixa de diálogo de compartilhamento de tela do Android 16 com Share entire screen destacado" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

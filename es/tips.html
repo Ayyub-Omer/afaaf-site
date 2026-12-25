@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guía de configuración y consejos de Afaaf</title>
-<meta name="description" content="Ajustes opcionales de Android para que Afaaf funcione mejor: seguir activo al bloquear el teléfono, volumen Bluetooth más suave, batería sin restricciones y compartir toda la pantalla.">
+<meta name="description" content="Guía de configuración con capturas para Samsung Galaxy (One UI / Android 16): seguir activo tras bloquear el teléfono, ajuste obligatorio de volumen absoluto Bluetooth para el Filtro de música, batería sin restricciones en segundo plano y compartir toda la pantalla.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Afaaf</a></p>
 <h1>Guía de configuración y consejos</h1>
-<p class="date">Última actualización: 14 de diciembre de 2026</p>
+<p class="date">Última actualización: 25 de diciembre de 2026</p>
 
-<p>Ajustes opcionales del teléfono para que Afaaf funcione con más fluidez en Android. Usa solo los que necesites: ninguno es obligatorio para empezar a filtrar.</p>
+<p>Ajustes paso a paso del teléfono para aprovechar al máximo Afaaf. Elige las secciones que necesites.</p>
+
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Todos los pasos y capturas siguientes están tomados directamente de un Samsung Galaxy S22 con Android 16 (One UI 8.0). Si usas un teléfono que no sea Samsung — como OnePlus, Huawei, Xiaomi o Google Pixel — busca ajustes con nombres similares en la app Ajustes de tu teléfono; los nombres exactos de los menús varían según la marca.</p>
+</div>
 
 <nav class="toc" aria-label="En esta página">
-  <a href="#lock">Seguir tras bloqueo</a>
-  <a href="#bluetooth">Volumen Bluetooth</a>
+  <a href="#lock">Seguir activo tras bloquear</a>
+  <a href="#bluetooth">Auriculares Bluetooth</a>
   <a href="#battery">Batería en segundo plano</a>
   <a href="#entire-screen">Toda la pantalla</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Mantener Afaaf activo tras bloquear el teléfono</h2>
-  <p>Por defecto, Android detiene la compartición de pantalla cuando bloqueas el teléfono o pasas a pantallas protegidas. En Android 15 y versiones posteriores, una opción de desarrollador integrada mantiene activa la compartición.</p>
+  <p>Android normalmente detiene la pantalla compartida al bloquear el teléfono o abrir una pantalla protegida. Activar una opción de desarrollador integrada mantiene activa la pantalla compartida al bloquear y desbloquear.</p>
 
-  <h3>Paso 1: Activa las Opciones de desarrollador</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Ajustes → Acerca del teléfono → Información de software → toca 7 veces en <strong>Número de compilación</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Ajustes → Información del teléfono → toca 7 veces en <strong>Número de compilación</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Ajustes → Acerca del dispositivo → Versión → toca 7 veces en <strong>Número de versión</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Ajustes → Acerca del teléfono → toca 7 veces en <strong>Versión del SO</strong> (o <strong>Versión de MIUI</strong>).</p>
-    </div>
+  <div class="prereq">
+    <h3>Primero: activa las opciones de desarrollador (Developer options)</h3>
+    <p>Solo tienes que hacerlo una vez en tu teléfono.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Abre <strong>Ajustes (Settings)</strong>, desplázate hasta el final y toca <strong>Acerca del teléfono (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Ajustes de Samsung desplazado hasta el final con About phone resaltado" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Toca <strong>Información de software (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Pantalla About phone con Software information resaltado" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Toca <strong>Número de compilación (Build number)</strong> <strong>7 veces</strong> (introduce tu PIN si te lo pide) hasta ver «Developer mode has been turned on» (Se activó el modo de desarrollador).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Pantalla Software information con Build number resaltado" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>Paso 2: Activa «Desactivar protecciones de pantalla compartida»</h3>
-  <p>Abre <strong>Opciones de desarrollador</strong> (Samsung: Ajustes → Opciones de desarrollador; Pixel: Ajustes → Sistema → Opciones de desarrollador; OnePlus y Xiaomi: Ajustes → Ajustes adicionales → Opciones de desarrollador) y activa <strong>Desactivar protecciones de pantalla compartida</strong> (<em>Disable screen share protections</em>).</p>
+  <h3>Después: activa «Turn off screen share protections»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Vuelve al final de <strong>Ajustes (Settings)</strong> y toca <strong>Opciones de desarrollador (Developer options)</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Ajustes de Samsung desplazado hasta el final con Developer options resaltado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Desplázate hacia abajo en <strong>Developer options</strong> y activa <strong>Turn off screen share protections</strong> (Desactivar protecciones al compartir pantalla).</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options con Turn off screen share protections resaltado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Contrapartida:</strong> Android dejará de ocultar automáticamente códigos OTP, campos de contraseña y pantallas bancarias mientras compartas pantalla; pausa Afaaf al introducir datos sensibles si lo prefieres.</p>
+    <p><strong>Contrapartida:</strong> Android dejará de ocultar automáticamente las pantallas sensibles (como códigos OTP, campos de contraseña o apps bancarias) durante la compartición de pantalla, así que pausa Afaaf cuando introduzcas datos confidenciales si lo prefieres.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Volumen más suave en auriculares Bluetooth</h2>
-  <p>Si el volumen de los auriculares Bluetooth salta de forma irregular con el Filtro de música activado, desactiva el volumen absoluto o la sincronización de volumen:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Ajustes → Conexiones → Bluetooth → ⋮ (Ajustes avanzados) → desactiva <strong>Sincronizar volumen multimedia</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Ajustes → Sistema → Opciones de desarrollador → activa <strong>Inhabilitar volumen absoluto</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Ajustes → Bluetooth → desactiva <strong>Sincronizar volumen multimedia</strong> (o Opciones de desarrollador → activa <strong>Inhabilitar volumen absoluto</strong>).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Ajustes → Bluetooth → ajustes del dispositivo → desactiva <strong>Volumen absoluto</strong> (o Opciones de desarrollador → activa <strong>Inhabilitar volumen absoluto</strong>).</p>
-    </div>
+  <h2>2. Usar auriculares Bluetooth con el Filtro de música (Music Filter)</h2>
+
+  <div class="req-note">
+    <p><strong>Obligatorio para auriculares Bluetooth:</strong> El volumen absoluto de Bluetooth <strong>debe</strong> estar desactivado para que los auriculares Bluetooth funcionen con el Filtro de música de Afaaf. Sin ello, silenciar el volumen multimedia de la app de origen también silencia tus auriculares Bluetooth, por lo que no se podrá oír el audio filtrado de Afaaf.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Primero: activa las opciones de desarrollador (Developer options)</h3>
+    <p>Omite este recuadro si ya activaste Developer options en la sección 1.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p>Abre <strong>Ajustes (Settings)</strong>, desplázate hasta el final y toca <strong>Acerca del teléfono (About phone)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Ajustes de Samsung desplazado hasta el final con About phone resaltado" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p>Toca <strong>Información de software (Software information)</strong>.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Pantalla About phone con Software information resaltado" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>Toca <strong>Número de compilación (Build number)</strong> <strong>7 veces</strong> (introduce tu PIN si te lo pide) hasta ver «Developer mode has been turned on» (Se activó el modo de desarrollador).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Pantalla Software information con Build number resaltado" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Después: activa «Disable absolute volume»</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Vuelve al final de <strong>Ajustes (Settings)</strong> y toca <strong>Opciones de desarrollador (Developer options)</strong>.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Ajustes de Samsung desplazado hasta el final con Developer options resaltado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Desplázate hacia abajo en <strong>Developer options</strong> y activa <strong>Disable absolute volume</strong> (Desactivar volumen absoluto); luego desconecta y vuelve a conectar tus auriculares Bluetooth para que el cambio surta efecto.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options con Disable absolute volume resaltado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Mantener Afaaf activo en segundo plano</h2>
-  <p>El ahorro de batería puede cerrar Afaaf al cambiar de aplicación. Mantén pulsado el icono de Afaaf, abre <strong>Información de la aplicación</strong> y configura la batería sin restricciones:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Información de la aplicación → Batería → <strong>No restringido</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Información de la aplicación → Uso de batería de la app → Permitir uso en segundo plano → <strong>Sin restricciones</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Información de la aplicación → Uso de batería → activa <strong>Permitir actividad en segundo plano</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Información de la aplicación → Ahorro de batería → <strong>Sin restricciones</strong>.</p>
-    </div>
-  </div>
+  <p>El ahorro de batería de Samsung puede pausar o cerrar Afaaf al cambiar entre apps. Mantén pulsado el icono de Afaaf y toca <strong>ⓘ</strong> (o abre <strong>Settings → Apps → Afaaf</strong>), y luego permite el uso de batería sin restricciones:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>En la pantalla <strong>Información de la aplicación (App info)</strong> de Afaaf, toca <strong>Batería (Battery)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Pantalla App info de Afaaf en Samsung con Battery resaltado" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p>Selecciona <strong>Sin restricciones (Unrestricted)</strong>.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Pantalla Battery de Afaaf en Samsung con Unrestricted resaltado" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Elige «Toda la pantalla» al empezar</h2>
-  <p>Cuando pulses Iniciar y Android muestre el diálogo de compartición, elige <strong>«Toda la pantalla»</strong> (no una sola aplicación) para que Afaaf siga activo al cambiar de app.</p>
+  <h2>4. Elige «Share entire screen» al empezar</h2>
+  <p>Cuando pulses Iniciar (Start) y Android pregunte qué compartir, toca el menú desplegable (por defecto muestra <strong>Share one app</strong>) y elige <strong>Share entire screen</strong> (Compartir toda la pantalla) para que Afaaf siga activo al cambiar de app.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Cuadro de diálogo de pantalla compartida en Android 16 con Share entire screen resaltado" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

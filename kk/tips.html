@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Афаф баптау нұсқаулығы және кеңестер</title>
-<meta name="description" content="Афаф-тың Android-та бірқалыпты жұмыс істеуіне арналған қосымша баптаулар: құлыптаудан кейін белсенді қалу, Bluetooth дыбысы, фондық батарея және бүкіл экранды бөлісу.">
+<meta name="description" content="Афаф үшін скриншоттары бар Samsung Galaxy (One UI / Android 16) баптау нұсқаулығы: құлыптағаннан кейін жұмысын жалғастыру, Музыка сүзгісі үшін міндетті Bluetooth абсолютті дыбыс баптауы, шектеусіз фондық батарея және бүкіл экранды бөлісу.">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">Афаф</a></p>
 <h1>Баптау нұсқаулығы және кеңестер</h1>
-<p class="date">Соңғы жаңарту: 2026 жылғы 14 желтоқсан</p>
+<p class="date">Соңғы жаңарту: 2026 жылғы 25 желтоқсан</p>
 
-<p>Афаф-тың Android-та ыңғайлырақ жұмыс істеуіне көмектесетін қосымша телефон баптаулары. Қажеттісін ғана таңдаңыз — сүзуді бастау үшін ешқайсысы міндетті емес.</p>
+<p>Афаф-ты барынша тиімді пайдалануға арналған қадамдық телефон баптаулары. Өзіңізге қажетті бөлімдерді таңдаңыз.</p>
 
-<nav class="toc" aria-label="Осы бетте">
-  <a href="#lock">Құлыптан кейін</a>
-  <a href="#bluetooth">Bluetooth дыбысы</a>
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> Төмендегі барлық қадамдар мен скриншоттар тікелей Android 16 (One UI 8.0) жүйесіндегі Samsung Galaxy S22 телефонынан алынған. Егер Samsung емес телефонды — мысалы, OnePlus, Huawei, Xiaomi немесе Google Pixel — пайдалансаңыз, телефоныңыздың Баптаулар қолданбасынан атауы ұқсас баптауларды іздеңіз; мәзір атаулары брендке қарай өзгереді.</p>
+</div>
+
+<nav class="toc" aria-label="Бұл бетте">
+  <a href="#lock">Құлыптаудан кейін қосулы</a>
+  <a href="#bluetooth">Bluetooth құлақаспаптар</a>
   <a href="#battery">Фондық батарея</a>
   <a href="#entire-screen">Бүкіл экран</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. Телефонды құлыптағаннан кейін Афаф-ты өшірмеу</h2>
-  <p>Әдепкі бойынша Android телефонды құлыптағанда немесе қорғалған экрандарға өткенде экранды бөлісуді тоқтатады. Android 15 және одан жаңа нұсқаларда Әзірлеуші параметрлеріндегі опция экран бөлісуді белсенді ұстайды.</p>
+  <p>Әдетте телефонды құлыптағанда немесе қорғалған экранды ашқанда Android экранмен бөлісуді тоқтатады. Кірістірілген әзірлеуші опциясын қосу экранмен бөлісуді құлыптау мен құлпын ашу кезінде белсенді күйде сақтайды.</p>
 
-  <h3>1-қадам: Әзірлеуші параметрлерін қосыңыз</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Параметрлер → Телефон туралы → БҚ туралы ақпарат → <strong>Құрастыру нөмірі</strong> үстінен 7 рет түртіңіз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Параметрлер → Телефон туралы → <strong>Құрастыру нөмірі</strong> үстінен 7 рет түртіңіз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Параметрлер → Құрылғы туралы → Нұсқа → <strong>Нұсқа нөмірі</strong> үстінен 7 рет түртіңіз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Параметрлер → Телефон туралы → <strong>ОЖ нұсқасы</strong> (немесе <strong>MIUI нұсқасы</strong>) үстінен 7 рет түртіңіз.</p>
-    </div>
+  <div class="prereq">
+    <h3>Алдымен: әзірлеуші опцияларын (Developer options) қосыңыз</h3>
+    <p>Бұны телефоныңызда бір рет қана орындасаңыз жеткілікті.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> (Баптаулар) қолданбасын ашып, ең төменге сырғытыңыз да, <strong>About phone</strong> (Телефон туралы) тармағын басыңыз.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Төменге сырғытылып, About phone ерекшеленген Samsung Settings экраны" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> (Бағдарламалық жасақтама туралы ақпарат) тармағын басыңыз.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information ерекшеленген About phone экраны" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>«Developer mode has been turned on» хабарламасы шыққанша <strong>Build number</strong> (Құрастыру нөмірі) тармағын <strong>7 рет</strong> басыңыз (сұралса, PIN кодыңызды енгізіңіз).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number ерекшеленген Software information экраны" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>2-қадам: «Disable screen share protections» опциясын қосыңыз</h3>
-  <p><strong>Әзірлеуші параметрлерін</strong> ашыңыз (Samsung: Параметрлер → Әзірлеуші параметрлері; Pixel: Параметрлер → Жүйе → Әзірлеуші параметрлері; OnePlus және Xiaomi: Параметрлер → Қосымша параметрлер → Әзірлеуші параметрлері) және <strong>Disable screen share protections</strong> (Экранды бөлісу қорғанысын өшіру) опциясын қосыңыз.</p>
+  <h3>Содан кейін: «Turn off screen share protections» опциясын қосыңыз</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> бөлімінің ең төменіне оралып, <strong>Developer options</strong> тармағын басыңыз.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Төменге сырғытылып, Developer options ерекшеленген Samsung Settings экраны" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> ішінде төмен сырғытып, <strong>Turn off screen share protections</strong> (экранмен бөлісу қорғанысын өшіру) опциясын қосыңыз.</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Turn off screen share protections ерекшеленген Developer options экраны" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>Ескерту:</strong> Экранды бөлісу кезінде Android бір реттік кодтарды (OTP), құпиясөз өрістерін және банк экрандарын автоматты түрде жасырмайды; қаласаңыз, құпия деректер енгізерде Афаф-ты уақытша кідіртіңіз.</p>
+    <p><strong>Ымыра (Tradeoff):</strong> Экранмен бөлісу кезінде Android құпия экрандарды (мысалы, OTP кодтарын, құпиясөз өрістерін немесе банк қолданбаларын) автоматты түрде жасыруды тоқтатады; сондықтан қаласаңыз, құпия деректерді енгізерде Афаф-ты уақытша кідіртіп қойыңыз.</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. Bluetooth құлақаспап дыбысын бірқалыпты ету</h2>
-  <p>Музыка сүзгісі қосулы кезде Bluetooth құлақаспап дыбысы біркелкі өзгермесе, абсолютті дыбысты немесе дыбыс синхрондауын өшіріңіз:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Параметрлер → Қосылымдар → Bluetooth → ⋮ (Қосымша параметрлер) → <strong>Медиа дыбысын синхрондау</strong> опциясын өшіріңіз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Параметрлер → Жүйе → Әзірлеуші параметрлері → <strong>Абсолютті дыбысты өшіру</strong> опциясын қосыңыз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Параметрлер → Bluetooth → <strong>Медиа дыбысын синхрондау</strong> опциясын өшіріңіз (немесе Әзірлеуші параметрлері → <strong>Абсолютті дыбысты өшіру</strong> қосыңыз).</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Параметрлер → Bluetooth → құрылғы параметрлері → <strong>Абсолютті дыбыс</strong> опциясын өшіріңіз (немесе Әзірлеуші параметрлері → <strong>Абсолютті дыбысты өшіру</strong> қосыңыз).</p>
-    </div>
+  <h2>2. Bluetooth құлақаспаптарды Музыка сүзгісімен (Music Filter) пайдалану</h2>
+
+  <div class="req-note">
+    <p><strong>Bluetooth құлақаспаптар үшін міндетті:</strong> Bluetooth құлақаспаптар Афаф-тың Музыка сүзгісімен мүлде жұмыс істеуі үшін Bluetooth абсолютті дыбыс деңгейі (absolute volume) <strong>міндетті түрде</strong> өшірілуі керек. Онсыз бастапқы қолданбаның медиа дыбысын өшіргенде Bluetooth құлақаспабыңыздың да дыбысы өшіп, Афаф сүзген дыбыс естілмей қалады.</p>
   </div>
+
+  <div class="prereq">
+    <h3>Алдымен: әзірлеуші опцияларын (Developer options) қосыңыз</h3>
+    <p>1-бөлімде Developer options опциясын қосып қойған болсаңыз, бұл блокты өткізіп жіберіңіз.</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> (Баптаулар) қолданбасын ашып, ең төменге сырғытыңыз да, <strong>About phone</strong> (Телефон туралы) тармағын басыңыз.</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Төменге сырғытылып, About phone ерекшеленген Samsung Settings экраны" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> (Бағдарламалық жасақтама туралы ақпарат) тармағын басыңыз.</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="Software information ерекшеленген About phone экраны" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p>«Developer mode has been turned on» хабарламасы шыққанша <strong>Build number</strong> (Құрастыру нөмірі) тармағын <strong>7 рет</strong> басыңыз (сұралса, PIN кодыңызды енгізіңіз).</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Build number ерекшеленген Software information экраны" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>Содан кейін: «Disable absolute volume» опциясын қосыңыз</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> бөлімінің ең төменіне оралып, <strong>Developer options</strong> тармағын басыңыз.</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Төменге сырғытылып, Developer options ерекшеленген Samsung Settings экраны" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> ішінде төмен сырғытып, <strong>Disable absolute volume</strong> (абсолютті дыбысты өшіру) опциясын қосыңыз, содан кейін өзгеріс күшіне енуі үшін Bluetooth құлақаспабыңызды ажыратып қайта жалғаңыз.</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Disable absolute volume ерекшеленген Developer options экраны" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. Афаф-ты фондық режимде белсенді сақтау</h2>
-  <p>Батареяны үнемдеу режимі қолданбалар арасында ауысқанда Афаф-ты жауып тастауы мүмкін. Афаф белгішесін басып тұрып, <strong>Қолданба туралы</strong> бөлімін ашып, батарея шектеуін алыңыз:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Қолданба туралы → Батарея → <strong>Шектеусіз</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Қолданба туралы → Қолданбаның батареяны пайдалануы → Фондық пайдалануға рұқсат ету → <strong>Шектеусіз</strong>.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Қолданба туралы → Батареяны пайдалану → <strong>Фондық белсенділікке рұқсат ету</strong> опциясын қосыңыз.</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Қолданба туралы → Батареяны үнемдеу → <strong>Шектеу жоқ</strong>.</p>
-    </div>
-  </div>
+  <p>Samsung батарея үнемдеу режимі қолданбалар арасында ауысқанда Афаф-ты кідіртуі немесе жабуы мүмкін. Афаф белгішесін басып тұрып <strong>ⓘ</strong> басыңыз (немесе <strong>Settings → Apps → Afaaf</strong> ашыңыз), содан кейін шектеусіз батарея пайдалануға рұқсат беріңіз:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>Афаф-тың <strong>App info</strong> (Қолданба туралы) экранында <strong>Battery</strong> (Батарея) тармағын басыңыз.</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung құрылғысында Battery ерекшеленген Афаф App info экраны" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Unrestricted</strong> (Шектеусіз) таңдаңыз.</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung құрылғысында Unrestricted ерекшеленген Афаф Battery экраны" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. Бастағанда «Бүкіл экран» таңдаңыз</h2>
-  <p>Бастау түймесін басқанда Android бөлісу терезесін көрсетсе, бір қолданбаны емес, <strong>«Бүкіл экран»</strong> опциясын таңдаңыз — сонда қолданбалар арасында ауысқанда Афаф белсенді қалады.</p>
+  <h2>4. Бастағанда «Share entire screen» таңдаңыз</h2>
+  <p>Бастау (Start) түймесін басқанда Android нені бөлісу керегін сұраса, ашылмалы тізімді (әдепкі бойынша <strong>Share one app</strong>) басып, <strong>Share entire screen</strong> (Бүкіл экранды бөлісу) таңдаңыз — сонда қолданбалар арасында ауысқанда Афаф белсенді қалады.</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Share entire screen ерекшеленген Android 16 экранмен бөлісу терезесі" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 

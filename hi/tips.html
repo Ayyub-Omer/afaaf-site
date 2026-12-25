@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>अफ़ाफ़ सेटअप गाइड और सुझाव</title>
-<meta name="description" content="Android पर अफ़ाफ़ को और सुचारू बनाने के लिए वैकल्पिक सेटिंग्स: फ़ोन लॉक के बाद चालू रखना, Bluetooth हेडफ़ोन वॉल्यूम, बैकग्राउंड बैटरी और पूरी स्क्रीन शेयर करना।">
+<meta name="description" content="अफ़ाफ़ के लिए स्क्रीनशॉट सहित Samsung Galaxy (One UI / Android 16) सेटअप गाइड: फ़ोन लॉक करने के बाद भी चालू रहना, म्यूज़िक फ़िल्टर के लिए ज़रूरी ब्लूटूथ एब्सोल्यूट वॉल्यूम सेटिंग, बिना पाबंदी वाली बैकग्राउंड बैटरी और पूरी स्क्रीन शेयर करना।">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <!--HREFLANG-->
@@ -42,98 +42,121 @@
 <!--/LANGSWITCH-->
 <p class="muted"><a href="index.html">अफ़ाफ़</a></p>
 <h1>सेटअप गाइड और सुझाव</h1>
-<p class="date">अंतिम अपडेट: 14 दिसंबर 2026</p>
+<p class="date">अंतिम अपडेट: 25 दिसंबर 2026</p>
 
-<p>वैकल्पिक फ़ोन सेटिंग्स जो Android पर अफ़ाफ़ को और सुचारू बनाती हैं। जो ज़रूरी लगें वही चुनें — फ़िल्टरिंग शुरू करने के लिए इनमें से कोई भी अनिवार्य नहीं है।</p>
+<p>अफ़ाफ़ से बेहतरीन अनुभव पाने के लिए चरण-दर-चरण फ़ोन सेटिंग्स। अपनी ज़रूरत के हिस्से चुनें।</p>
 
-<nav class="toc" aria-label="इस पृष्ठ पर">
-  <a href="#lock">लॉक के बाद चालू</a>
-  <a href="#bluetooth">ब्लूटूथ वॉल्यूम</a>
+<div class="oem-note">
+  <p><strong>Samsung Galaxy (One UI 8 / Android 16):</strong> नीचे दिए गए सभी चरण और स्क्रीनशॉट सीधे Android 16 (One UI 8.0) वाले Samsung Galaxy S22 से लिए गए हैं। यदि आप Samsung के अलावा कोई अन्य फ़ोन — जैसे OnePlus, Huawei, Xiaomi, या Google Pixel — इस्तेमाल करते हैं, तो कृपया अपने फ़ोन के Settings ऐप में मिलते-जुलते नाम वाली सेटिंग्स देखें; ब्रांड के अनुसार मेनू के सटीक नाम अलग हो सकते हैं।</p>
+</div>
+
+<nav class="toc" aria-label="इस पेज पर">
+  <a href="#lock">लॉक के बाद चालू रखें</a>
+  <a href="#bluetooth">ब्लूटूथ हेडसेट</a>
   <a href="#battery">बैकग्राउंड बैटरी</a>
   <a href="#entire-screen">पूरी स्क्रीन</a>
 </nav>
 
 <section class="tip-section" id="lock">
   <h2>1. फ़ोन लॉक करने के बाद भी अफ़ाफ़ को चालू रखना</h2>
-  <p>सामान्य रूप से जब आप फ़ोन लॉक करते हैं या सुरक्षित स्क्रीन खोलते हैं, तो Android स्क्रीन शेयरिंग बंद कर देता है। Android 15 और उसके बाद के संस्करणों में एक बिल्ट-इन डेवलपर विकल्प स्क्रीन शेयरिंग को सक्रिय रखता है।</p>
+  <p>फ़ोन लॉक करने या किसी सुरक्षित स्क्रीन को खोलने पर Android आमतौर पर स्क्रीन शेयरिंग बंद कर देता है। एक बिल्ट-इन डेवलपर विकल्प चालू करने से लॉक और अनलॉक करने पर भी स्क्रीन शेयरिंग सक्रिय रहती है।</p>
 
-  <h3>चरण 1: डेवलपर विकल्प (Developer options) चालू करें</h3>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Settings → About phone → Software information → <strong>Build number</strong> पर 7 बार टैप करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Settings → About phone → <strong>Build number</strong> पर 7 बार टैप करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Settings → About device → Version → <strong>Version number</strong> पर 7 बार टैप करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Settings → About phone → <strong>OS version</strong> (या <strong>MIUI version</strong>) पर 7 बार टैप करें।</p>
-    </div>
+  <div class="prereq">
+    <h3>पहले: Developer options चालू करें</h3>
+    <p>आपको अपने फ़ोन पर यह केवल एक बार करना होगा।</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> खोलें, नीचे तक स्क्रॉल करें और <strong>About phone</strong> पर टैप करें।</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings सबसे नीचे स्क्रॉल किया हुआ और About phone हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> पर टैप करें।</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone स्क्रीन पर Software information हाइलाइट किया गया" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p><strong>Build number</strong> पर <strong>7 बार</strong> टैप करें (पूछे जाने पर अपना PIN दर्ज करें) जब तक आपको “Developer mode has been turned on” दिखाई न दे।</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information स्क्रीन पर Build number हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
   </div>
 
-  <h3>चरण 2: “Disable screen share protections” चालू करें</h3>
-  <p><strong>Developer options</strong> खोलें (Samsung: Settings → Developer options; Pixel: Settings → System → Developer options; OnePlus और Xiaomi: Settings → Additional settings → Developer options) और <strong>Disable screen share protections</strong> चालू करें।</p>
+  <h3>फिर: “Turn off screen share protections” चालू करें</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> में वापस सबसे नीचे जाएँ और <strong>Developer options</strong> पर टैप करें।</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings सबसे नीचे स्क्रॉल किया हुआ और Developer options हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> में नीचे स्क्रॉल करें और <strong>Turn off screen share protections</strong> चालू करें।</p>
+      <img class="step-shot" src="../img/tips/lock-disable-protections.webp" alt="Developer options में Turn off screen share protections हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 
   <div class="tip-note">
-    <p><strong>ध्यान दें:</strong> स्क्रीन शेयरिंग चालू रहने पर Android OTP, पासवर्ड फ़ील्ड और बैंकिंग स्क्रीन को अपने-आप छिपाना बंद कर देगा, इसलिए चाहें तो संवेदनशील जानकारी दर्ज करते समय अफ़ाफ़ को थोड़ी देर रोक दें।</p>
+    <p><strong>व्यापार-बंद (Tradeoff):</strong> स्क्रीन शेयरिंग के दौरान Android संवेदनशील स्क्रीन (जैसे OTP, पासवर्ड फ़ील्ड या बैंकिंग ऐप) को अपने आप छिपाना बंद कर देगा; इसलिए यदि आप चाहें, तो संवेदनशील जानकारी दर्ज करते समय अफ़ाफ़ को रोक (pause) दें।</p>
   </div>
 </section>
 
 <section class="tip-section" id="bluetooth">
-  <h2>2. ब्लूटूथ हेडफ़ोन का अधिक सहज वॉल्यूम</h2>
-  <p>यदि म्यूज़िक फ़िल्टर चालू रहने पर ब्लूटूथ हेडफ़ोन का वॉल्यूम असमान रूप से बदलता है, तो एब्सोल्यूट वॉल्यूम या वॉल्यूम सिंक बंद करें:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>Settings → Connections → Bluetooth → ⋮ (Advanced settings) → <strong>Media volume sync</strong> बंद करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>Settings → System → Developer options → <strong>Disable absolute volume</strong> चालू करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>Settings → Bluetooth → <strong>Media volume sync</strong> बंद करें (या Developer options → <strong>Disable absolute volume</strong> चालू करें)।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>Settings → Bluetooth → डिवाइस सेटिंग्स → <strong>Absolute volume</strong> बंद करें (या Developer options → <strong>Disable absolute volume</strong> चालू करें)।</p>
-    </div>
+  <h2>2. Music Filter के साथ ब्लूटूथ हेडसेट का उपयोग करें</h2>
+
+  <div class="req-note">
+    <p><strong>ब्लूटूथ हेडसेट और ईयरबड्स के लिए आवश्यक:</strong> अफ़ाफ़ के Music Filter के साथ ब्लूटूथ हेडफ़ोन काम करने के लिए Bluetooth absolute volume को बंद करना <strong>अनिवार्य</strong> है। इसके बिना, स्रोत ऐप का मीडिया वॉल्यूम शांत करने पर आपका ब्लूटूथ हेडसेट भी म्यूट हो जाता है, जिससे अफ़ाफ़ का फ़िल्टर किया गया ऑडियो सुनाई नहीं देता।</p>
   </div>
+
+  <div class="prereq">
+    <h3>पहले: Developer options चालू करें</h3>
+    <p>यदि आपने अनुभाग 1 में Developer options पहले ही चालू कर लिए हैं, तो इस बॉक्स को छोड़ दें।</p>
+    <ol class="steps cols-3">
+      <li class="step">
+        <p><strong>Settings</strong> खोलें, नीचे तक स्क्रॉल करें और <strong>About phone</strong> पर टैप करें।</p>
+        <img class="step-shot" src="../img/tips/dev-1-about-phone.webp" alt="Samsung Settings सबसे नीचे स्क्रॉल किया हुआ और About phone हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+      </li>
+      <li class="step">
+        <p><strong>Software information</strong> पर टैप करें।</p>
+        <img class="step-shot" src="../img/tips/dev-2-software-info.webp" alt="About phone स्क्रीन पर Software information हाइलाइट किया गया" loading="lazy" width="540" height="568">
+      </li>
+      <li class="step">
+        <p><strong>Build number</strong> पर <strong>7 बार</strong> टैप करें (पूछे जाने पर अपना PIN दर्ज करें) जब तक आपको “Developer mode has been turned on” दिखाई न दे।</p>
+        <img class="step-shot" src="../img/tips/dev-3-build-number.webp" alt="Software information स्क्रीन पर Build number हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+      </li>
+    </ol>
+  </div>
+
+  <h3>फिर: “Disable absolute volume” चालू करें</h3>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p><strong>Settings</strong> में वापस सबसे नीचे जाएँ और <strong>Developer options</strong> पर टैप करें।</p>
+      <img class="step-shot" src="../img/tips/dev-4-open-dev-options.webp" alt="Samsung Settings सबसे नीचे स्क्रॉल किया हुआ और Developer options हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Developer options</strong> में नीचे स्क्रॉल करें और <strong>Disable absolute volume</strong> चालू करें, फिर बदलाव लागू होने के लिए अपने ब्लूटूथ हेडसेट को डिस्कनेक्ट करके दोबारा कनेक्ट करें।</p>
+      <img class="step-shot" src="../img/tips/bt-disable-absolute-volume.webp" alt="Developer options में Disable absolute volume हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="battery">
   <h2>3. बैकग्राउंड में अफ़ाफ़ को चालू रखना</h2>
-  <p>बैटरी सेवर ऐप बदलते समय अफ़ाफ़ को बंद कर सकता है। अफ़ाफ़ आइकन को दबाए रखें, <strong>App info</strong> खोलें और बैटरी उपयोग को असीमित करें:</p>
-  <div class="cards">
-    <div class="card">
-      <div class="oem"><h4>Samsung Galaxy</h4><span>One UI</span></div>
-      <p>App info → Battery → <strong>Unrestricted</strong>।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Google Pixel</h4><span>Stock Android</span></div>
-      <p>App info → App battery usage → Allow background usage → <strong>Unrestricted</strong>।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>OnePlus</h4><span>OxygenOS</span></div>
-      <p>App info → Battery usage → <strong>Allow background activity</strong> चालू करें।</p>
-    </div>
-    <div class="card">
-      <div class="oem"><h4>Xiaomi</h4><span>HyperOS</span></div>
-      <p>App info → Battery saver → <strong>No restrictions</strong>।</p>
-    </div>
-  </div>
+  <p>ऐप बदलते समय Samsung का बैटरी सेवर अफ़ाफ़ को रोक या बंद कर सकता है। अफ़ाफ़ आइकन को दबाकर रखें और <strong>ⓘ</strong> पर टैप करें (या <strong>Settings → Apps → Afaaf</strong> खोलें), फिर बिना प्रतिबंध के बैटरी उपयोग की अनुमति दें:</p>
+  <ol class="steps cols-2">
+    <li class="step">
+      <p>अफ़ाफ़ की <strong>App info</strong> स्क्रीन पर <strong>Battery</strong> पर टैप करें।</p>
+      <img class="step-shot" src="../img/tips/bat-1-app-info.webp" alt="Samsung पर अफ़ाफ़ की App info स्क्रीन में Battery हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+    <li class="step">
+      <p><strong>Unrestricted</strong> चुनें।</p>
+      <img class="step-shot" src="../img/tips/bat-2-unrestricted.webp" alt="Samsung पर अफ़ाफ़ की Battery स्क्रीन में Unrestricted हाइलाइट किया गया" loading="lazy" width="540" height="1044">
+    </li>
+  </ol>
 </section>
 
 <section class="tip-section" id="entire-screen">
-  <h2>4. शुरू करते समय “पूरी स्क्रीन” चुनें</h2>
-  <p>जब आप शुरू दबाएं और Android का शेयरिंग डायलॉग दिखे, तो किसी एक ऐप के बजाय <strong>“Entire screen”</strong> (पूरी स्क्रीन) चुनें ताकि ऐप बदलते समय अफ़ाफ़ सक्रिय रहे।</p>
+  <h2>4. शुरू करते समय “Share entire screen” चुनें</h2>
+  <p>जब आप Start दबाते हैं और Android पूछता है कि क्या शेयर करना है, तो ड्रॉपडाउन पर टैप करें (यह डिफ़ॉल्ट रूप से <strong>Share one app</strong> पर होता है) और <strong>Share entire screen</strong> चुनें ताकि ऐप बदलते समय भी अफ़ाफ़ सक्रिय रहे।</p>
+  <div class="step-single">
+    <img class="step-shot" src="../img/tips/share-entire-screen.webp" alt="Android 16 स्क्रीन शेयरिंग डायलॉग में Share entire screen हाइलाइट किया गया" loading="lazy" width="540" height="630">
+  </div>
 </section>
 </main>
 
